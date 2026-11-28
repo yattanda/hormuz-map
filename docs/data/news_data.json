@@ -1,7 +1,37 @@
 {
-  "updated": "2026年11月28日 07:49 日本時間JST",
+  "updated": "2026年11月29日 07:24 日本時間JST",
   "staleNotice": "",
   "latest": [
+    {
+      "id": "latest-centcom-denial-1128",
+      "title": "イラン海軍司令官が空母攻撃・タンカー奪還・米国の通航料を主張——CENTCOMは「空母は攻撃されていない・通航料はない」と否定",
+      "body": "CNBC（11/28）は、イラン海軍司令官のAmir Shahram IraniがTasnim経由で、開戦初日（2/28）にUSS Abraham Lincolnを攻撃したこと、「2隻のタンカーを盗まれたが、海軍の特殊部隊が取り戻した」こと、米国が海峡を通る船から「数百万ドル」を徴収していることを述べたと伝える。CENTCOMはXで「Iran no longer has a navy. The entire situation the Iranian military commander described is another fabricated lie.」「The Abraham Lincoln Carrier Strike Group was well defended and never struck by Iran」「there is no toll for passing ships」と述べた。タンカー奪還の主張は11/27にShafaq Newsが伝えたものと同じ系統で、船名・日時・場所は示されていない。",
+      "sourceLabel": "CNBC（11/28）",
+      "date": "2026年11月28日（現地）",
+      "label": "軍事",
+      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "isLatest": true
+    },
+    {
+      "id": "latest-ukmto225-1128",
+      "title": "UKMTO警報225・アデン湾で貨物船が武装者に乗り込まれる——のち武装者は離船、乗組員は無事",
+      "body": "UKMTO公式の警報225（Hijack）は、11/28 06:30 UTC（15:30 JST）、イエメンのBalhafの南西64海里で、貨物船の船長が許可のない武装した者に乗り込まれたと報告したと伝える。続報は、武装者が船を離れ、乗組員は無事で、船は次の寄港地へ向かっているとする。公式の本文に船名・武装者の身元の記載はない。アデン湾の事案で、ホルムズ海峡の通航とは別。",
+      "sourceLabel": "UKMTO公式・Gulf News（11/28）",
+      "date": "2026年11月28日（現地）",
+      "label": "海上",
+      "url": "https://gulfnews.com/world/gulf/armed-men-leave-hijacked-cargo-ship-off-yemen-crew-safe-1.500764383",
+      "isLatest": false
+    },
+    {
+      "id": "latest-kpler-1124",
+      "title": "Kpler：ホルムズ海峡の原油の総通過量は11/24までの7日平均で日量925万バレル——戦前の約54%",
+      "body": "The National（11/27）は、Kplerのデータで、ホルムズ海峡の原油の総通過量（total Hormuz clearance）が11/24までの7日間に日量平均925万バレルで、戦前の水準（日量1,714万バレル）の約54%だったと伝える。速報値で改定され得る。戦前の算定期間は記事に明記がない。AISで捕捉した船の数（PortWatch）とは集計の方法が異なる。",
+      "sourceLabel": "The National（11/27）",
+      "date": "2026年11月27日（現地）",
+      "label": "原油・市場",
+      "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/",
+      "isLatest": false
+    },
     {
       "id": "latest-centcom-1126",
       "title": "米軍がイランの港を出た貨物船Pacific Archerを航行不能に——封鎖再開後6隻目、進路変更は158隻",
@@ -10,40 +40,36 @@
       "date": "2026年11月27日（現地）",
       "label": "海上",
       "url": "https://www.pbs.org/newshour/world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
-      "isLatest": true
-    },
-    {
-      "id": "latest-oil-1127",
-      "title": "原油11/27の終値はブレント1月物95.44ドル・WTI1月物83.08ドル——ブレントは週で約3%上昇",
-      "body": "11/27（金）の終値はブレント1月物が95.44ドル（前日比−1.13ドル、−1.2%）、WTI1月物が83.08ドル（前日比−0.60ドル、−0.7%）。Reuters（AOL掲載）は「US West Texas Intermediate crude futures settled at $83.08 a barrel, down 60 cents, or 0.7%」と書き、Bloomberg系のRigzoneは「Brent for January settlement fell 1.2% to settle at $95.44 a barrel in New York」「WTI for January delivery dipped 0.7% to settle at $83.08 a barrel」と書く。Reutersは、ブレントが週で約3%上昇しWTIは0.9%下落したと伝える。OPEC+は11/29の会合で2027年1〜3月の生産目標を据え置く見通し（Reuters）。",
-      "sourceLabel": "Reuters（AOL掲載）・Rigzone（Bloomberg配信・11/27）",
-      "date": "2026年11月27日（現地）",
-      "label": "原油・市場",
-      "url": "https://www.rigzone.com/news/wire/oil_swings_with_rising_me_attacks_in_focus-27-nov-2026-185191-article/",
-      "isLatest": false
-    },
-    {
-      "id": "latest-ukmto-1126",
-      "title": "UKMTO警報223・Khasabの東18海里で出る向きのタンカーが飛翔体を受ける——警報222はドバイ西方でタンカー付近の爆発（被害なし）",
-      "body": "UKMTO公式の警報223（Attack・11/26 21:01 JST発行）は、Khasabの東18海里で、海峡を出る向きのタンカーが正体不明の飛翔体を受けたと現地当局の報告として伝え、乗組員の安否は確認され環境への影響の報告はない。公式の本文に発生時刻の記載はなく、Reuters配信（BOE Report）は発生を水曜（11/25）と書く。警報222（Suspicious Activity・11/26 07:55 JST発行）は、ドバイの西50海里でタンカーの近くで爆発が起き、船と環境への被害はないと伝える。船名・攻撃主体はどちらも不明。IRGCは別に、機雷でタンカー2隻が炎上したと主張したが、独立した確認はない（Arab News）。",
-      "sourceLabel": "UKMTO公式・Reuters配信（BOE Report）・Arab News（11/26）",
-      "date": "2026年11月26日（現地）",
-      "label": "海上",
-      "url": "https://boereport.com/2026/11/26/tanker-struck-by-projectile-while-transiting-strait-of-hormuz-ukmto-says/",
-      "isLatest": false
-    },
-    {
-      "id": "latest-gulf-attacks-1126",
-      "title": "湾岸の施設への攻撃で死者——クウェートでイタリア人2人、サウジ・ジャザンの製油所でネパール人労働者1人",
-      "body": "Arab News（11/26）は、サウジのエネルギー省の発表として、南西部ジャザンの製油所が「hostile aerial projectile」に当たって火災が起き、一部の操業が停止し、ネパール人労働者1人が死亡、国籍の異なる数人が負傷したと伝える（同記事は見出しでフーシ派の攻撃と書く）。同記事は、クウェートでもイタリア人労働者2人が施設への攻撃で死亡し、イランの責任とされているとも書く。ロイター（Yahoo転載）によれば、クウェート国防省はイランの攻撃と述べ、イラン軍は関与を否定した。",
-      "sourceLabel": "Arab News・Reuters（Yahoo転載）（11/26）",
-      "date": "2026年11月26日（現地）",
-      "label": "攻撃",
-      "url": "https://www.arabnews.com/saudi-arabia/houthi-attack-on-saudi-arabias-jazan-refinery-kills-nepali-worker-3014153",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-an-lincoln-1128",
+      "titleJa": "【Arab News】米軍、イラン側の空母Abraham Lincoln攻撃の主張を否定",
+      "titleEn": "Arab News (Nov 28): US military rejects Iranian claims of attack on aircraft carrier Abraham Lincoln",
+      "title": "【Arab News】米軍、イラン側の空母Abraham Lincoln攻撃の主張を否定",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年11月28日（現地）",
+      "summary": "Arab Newsは、イランの軍司令官が空母Abraham Lincolnを攻撃したと主張したのに対し、米中央軍（CENTCOM）がXへの投稿でこれを退けたと伝える。CENTCOMの投稿の引用には、海峡を通る船から料金を取っているという主張への反論も含まれる。",
+      "url": "https://www.arabnews.com/middle-east/us-military-rejects-iranian-claims-of-attack-on-aircraft-carrier-abraham-lincoln-3014347",
+      "isLatest": true
+    },
+    {
+      "id": "osint-an-yemen-army-1128",
+      "titleJa": "【Arab News】イエメン政府軍「779回の作戦でフーシ派87人を殺害」と主張——期間の記載なし・独立した検証なし",
+      "titleEn": "Arab News (Nov 28): Yemeni army reports 779 operations against Houthis, claims 87 fighters killed",
+      "title": "【Arab News】イエメン政府軍「779回の作戦でフーシ派87人を殺害」と主張——期間の記載なし・独立した検証なし",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年11月28日（現地）",
+      "summary": "Arab Newsは、イエメン政府軍が複数の戦線でフーシ派に対する779回の作戦を行い、指揮官・戦闘員87人を殺害したと主張したと伝える。期間の記載はなく、独立した検証もない。",
+      "url": "https://www.arabnews.com/middle-east/yemeni-army-reports-779-operations-against-houthis-claims-87-fighters-killed-3014398",
+      "isLatest": false
+    },
     {
       "id": "osint-aj-mecca-1127",
       "titleJa": "【Al Jazeera】パキスタン・サウジ・トルコがフーシ派の攻撃を非難、サウジの安全を支える取り組みを強めると表明",
@@ -55,7 +81,7 @@
       "date": "2026年11月27日（現地）",
       "summary": "Al Jazeeraは、メッカ共同防衛協定（8/7署名）の3か国が、イスラマバードでの戦略政治・防衛委員会の後、サウジの都市・石油施設・海運へのフーシ派の攻撃を非難し、支援を強める決意を改めて示したと伝える。具体的な措置は発表されていない。サウジ当局によれば、9/23以降の死者は少なくとも26人（うち23人が空港への攻撃）という。",
       "url": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-aawsat-irgc-1127",
@@ -2636,6 +2662,41 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年11月29日",
+      "items": [
+        {
+          "id": "latest-oil-1127",
+          "title": "原油11/27の終値はブレント1月物95.44ドル・WTI1月物83.08ドル——ブレントは週で約3%上昇",
+          "body": "11/27（金）の終値はブレント1月物が95.44ドル（前日比−1.13ドル、−1.2%）、WTI1月物が83.08ドル（前日比−0.60ドル、−0.7%）。Reuters（AOL掲載）は「US West Texas Intermediate crude futures settled at $83.08 a barrel, down 60 cents, or 0.7%」と書き、Bloomberg系のRigzoneは「Brent for January settlement fell 1.2% to settle at $95.44 a barrel in New York」「WTI for January delivery dipped 0.7% to settle at $83.08 a barrel」と書く。Reutersは、ブレントが週で約3%上昇しWTIは0.9%下落したと伝える。OPEC+は11/29の会合で2027年1〜3月の生産目標を据え置く見通し（Reuters）。",
+          "sourceLabel": "Reuters（AOL掲載）・Rigzone（Bloomberg配信・11/27）",
+          "date": "2026年11月27日（現地）",
+          "label": "原油・市場",
+          "url": "https://www.rigzone.com/news/wire/oil_swings_with_rising_me_attacks_in_focus-27-nov-2026-185191-article/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-ukmto-1126",
+          "title": "UKMTO警報223・Khasabの東18海里で出る向きのタンカーが飛翔体を受ける——警報222はドバイ西方でタンカー付近の爆発（被害なし）",
+          "body": "UKMTO公式の警報223（Attack・11/26 21:01 JST発行）は、Khasabの東18海里で、海峡を出る向きのタンカーが正体不明の飛翔体を受けたと現地当局の報告として伝え、乗組員の安否は確認され環境への影響の報告はない。公式の本文に発生時刻の記載はなく、Reuters配信（BOE Report）は発生を水曜（11/25）と書く。警報222（Suspicious Activity・11/26 07:55 JST発行）は、ドバイの西50海里でタンカーの近くで爆発が起き、船と環境への被害はないと伝える。船名・攻撃主体はどちらも不明。IRGCは別に、機雷でタンカー2隻が炎上したと主張したが、独立した確認はない（Arab News）。",
+          "sourceLabel": "UKMTO公式・Reuters配信（BOE Report）・Arab News（11/26）",
+          "date": "2026年11月26日（現地）",
+          "label": "海上",
+          "url": "https://boereport.com/2026/11/26/tanker-struck-by-projectile-while-transiting-strait-of-hormuz-ukmto-says/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-gulf-attacks-1126",
+          "title": "湾岸の施設への攻撃で死者——クウェートでイタリア人2人、サウジ・ジャザンの製油所でネパール人労働者1人",
+          "body": "Arab News（11/26）は、サウジのエネルギー省の発表として、南西部ジャザンの製油所が「hostile aerial projectile」に当たって火災が起き、一部の操業が停止し、ネパール人労働者1人が死亡、国籍の異なる数人が負傷したと伝える（同記事は見出しでフーシ派の攻撃と書く）。同記事は、クウェートでもイタリア人労働者2人が施設への攻撃で死亡し、イランの責任とされているとも書く。ロイター（Yahoo転載）によれば、クウェート国防省はイランの攻撃と述べ、イラン軍は関与を否定した。",
+          "sourceLabel": "Arab News・Reuters（Yahoo転載）（11/26）",
+          "date": "2026年11月26日（現地）",
+          "label": "攻撃",
+          "url": "https://www.arabnews.com/saudi-arabia/houthi-attack-on-saudi-arabias-jazan-refinery-kills-nepali-worker-3014153",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年11月28日",
       "items": [

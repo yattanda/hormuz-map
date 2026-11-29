@@ -4344,6 +4344,34 @@
           "sourceLabel": "The National（11/27）"
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "2026/11/30 07:14",
+      "blockadeDay": 276,
+      "summary": "【重大更新】前回分の裏取り：継続11件（警報205〜224の攻撃主体・船名・発生時刻、IRGCの機雷等の主張の裏付け、警報224と貨物船の関係、11/26のブレント終値〈Reuters系96.57ドル・2出典目の独立性に疑義〉、Kharg島の船団の出港、空母の到着日、ラス・タヌラ・ホデイダ港・リヤドの塔の被害、クウェート攻撃の死因と抗議の本文、イエメン政府軍の主張。UKMTO公式の取得・RSS・主要媒体の検索を試したが独立した確認なし）・IRGCとイラン側が11/29〜30にタンカー計3隻の機雷接触・炎上を主張（船名・時刻なし・UKMTOに対応する警報なし・Tasnim・Anadolu・Rudaw）・JMICが11/29の更新で11/1以降ホルムズ海峡で17隻のタンカーが被弾・直近72時間は新たな攻撃の確認なし・イラン側の機雷の主張は公的機関が確認していないと報告（Asharq Al-Awsat・JMICの原文は未確認）・サウジ主導連合が11/29にラス・イサ港のフーシ派関連5目標を攻撃したと発表（被害の独立した確認なし・Arab News）・フーシ派がジッダ港などサウジの紅海の港を標的にすると予告（被害の記載なし・CNBC）・パキスタン軍が約100人をサウジに派遣（Al Jazeera）・Washington Postがイランの米軍攻撃へのStarlink使用を報じSpaceXは「証拠はない」と否定・国防総省はCENTCOMの報告の記録はないと述べた（CNBC・Al Jazeera・Jerusalem Post）・UKMTO公式に11/28以降の新しい警報なし（11/30 07:14 JST取得・最新は警報225）・原油は11/30（月）朝に新しい終値なし（11/27終値ブレント1月物95.44ドル・WTI1月物83.08ドルを再確認・ブレント1月物は11/30が最終日で期近は2月物に移る）・11/26のブレントの終値はReuters系が96.57ドルと伝えるが2出典目の独立性を確認できず据え置き・通航はPortWatchで11/16〜11/22に1日平均2.7隻（新しい週次の値なし）・日本関係船は新規の発表なし（残り4隻）・危機276日目・ニュース更新・現地メディア視点を更新・ルート表（旧ルート・ルートB）更新・地図の軍事レイヤーを見直し（機雷の警戒海域の説明を更新）",
+      "relatedNews": [
+        {
+          "title": "IRGC・イラン側がタンカー計3隻の機雷接触・炎上を主張——船名・時刻は示されず、UKMTOに新しい警報なし",
+          "url": "https://www.aa.com.tr/en/middle-east/iran-says-third-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4142383",
+          "sourceLabel": "Anadolu（11/30）"
+        },
+        {
+          "title": "JMIC：11/1以降ホルムズ海峡でタンカー17隻が被弾——直近72時間は新たな攻撃の確認なし",
+          "url": "https://english.aawsat.com/world/5347031-jmic-17-tankers-hit-strait-hormuz-november",
+          "sourceLabel": "Asharq Al-Awsat（11/29）"
+        },
+        {
+          "title": "サウジ主導連合がラス・イサ港の5目標を攻撃と発表——フーシ派はジッダ港などを標的にすると予告",
+          "url": "https://www.arabnews.com/middle-east/coalition-says-it-struck-houthi-targets-in-yemen-after-attempted-attacks-on-civilians-3014523",
+          "sourceLabel": "Arab News（11/29）"
+        },
+        {
+          "title": "Washington Post「イランがStarlinkを米軍への攻撃支援に使った」と報道——SpaceXは「証拠はない」と否定",
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+          "sourceLabel": "CNBC（11/29）"
+        }
+      ]
     }
   ]
 }

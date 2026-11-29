@@ -1,49 +1,75 @@
 {
-  "updated": "2026年11月29日 07:24 日本時間JST",
+  "updated": "2026年11月30日 07:14 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-centcom-denial-1128",
-      "title": "イラン海軍司令官が空母攻撃・タンカー奪還・米国の通航料を主張——CENTCOMは「空母は攻撃されていない・通航料はない」と否定",
-      "body": "CNBC（11/28）は、イラン海軍司令官のAmir Shahram IraniがTasnim経由で、開戦初日（2/28）にUSS Abraham Lincolnを攻撃したこと、「2隻のタンカーを盗まれたが、海軍の特殊部隊が取り戻した」こと、米国が海峡を通る船から「数百万ドル」を徴収していることを述べたと伝える。CENTCOMはXで「Iran no longer has a navy. The entire situation the Iranian military commander described is another fabricated lie.」「The Abraham Lincoln Carrier Strike Group was well defended and never struck by Iran」「there is no toll for passing ships」と述べた。タンカー奪還の主張は11/27にShafaq Newsが伝えたものと同じ系統で、船名・日時・場所は示されていない。",
-      "sourceLabel": "CNBC（11/28）",
-      "date": "2026年11月28日（現地）",
-      "label": "軍事",
-      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "id": "latest-irgc3-1130",
+      "title": "IRGC・イラン側がタンカー計3隻の機雷接触・炎上を主張——船名・時刻は示されず、UKMTOに新しい警報なし",
+      "body": "Tasnim（11/29）は、IRGCが11/29未明に、Khasab港の北で1隻（原油200万バレル超のスーパータンカーとされる）が機雷に触れて爆発し、2隻目が海峡東部で炎上したと述べたと伝える。Anadolu（11/30）は、イラン側が3隻目のタンカーがオマーンのUmm Al Ghanam島の沖約2kmで機雷に触れて炎上したと述べたと伝える。船名・旗国・乗組員の状況・時刻は示されておらず、UKMTO公式に11/28以降の新しい警報はなく、独立した確認はない。JMICは、イラン側が主張する機雷被害は公的機関・各国政府のいずれからも確認されていないと述べる（Asharq Al-Awsat）。",
+      "sourceLabel": "Anadolu（11/30）",
+      "date": "2026年11月30日（現地）",
+      "label": "海上",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-says-third-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4142383",
       "isLatest": true
     },
     {
-      "id": "latest-ukmto225-1128",
-      "title": "UKMTO警報225・アデン湾で貨物船が武装者に乗り込まれる——のち武装者は離船、乗組員は無事",
-      "body": "UKMTO公式の警報225（Hijack）は、11/28 06:30 UTC（15:30 JST）、イエメンのBalhafの南西64海里で、貨物船の船長が許可のない武装した者に乗り込まれたと報告したと伝える。続報は、武装者が船を離れ、乗組員は無事で、船は次の寄港地へ向かっているとする。公式の本文に船名・武装者の身元の記載はない。アデン湾の事案で、ホルムズ海峡の通航とは別。",
-      "sourceLabel": "UKMTO公式・Gulf News（11/28）",
-      "date": "2026年11月28日（現地）",
+      "id": "latest-jmic17-1129",
+      "title": "JMIC：11/1以降ホルムズ海峡でタンカー17隻が被弾——直近72時間は新たな攻撃の確認なし",
+      "body": "Asharq Al-Awsat（11/29）は、合同海事情報センター（JMIC）が日曜（11/29）に出した助言の更新で、11/1以降にホルムズ海峡で17隻のタンカーが被弾したと述べたと伝える（原文は「Seventeen tankers have been struck in the Strait of Hormuz since Nov. 1」）。被弾と機雷接触の内訳は記事にない。同じ更新は、直近72時間は確認された攻撃・妨害がなく、脅威レベルは「severe」のままで、米国支援の通航は11/26〜28に1日平均約36隻だったと述べる（記事の要約。JMICの原文は未確認）。",
+      "sourceLabel": "Asharq Al-Awsat（11/29）",
+      "date": "2026年11月29日（現地）",
       "label": "海上",
-      "url": "https://gulfnews.com/world/gulf/armed-men-leave-hijacked-cargo-ship-off-yemen-crew-safe-1.500764383",
+      "url": "https://english.aawsat.com/world/5347031-jmic-17-tankers-hit-strait-hormuz-november",
       "isLatest": false
     },
     {
-      "id": "latest-kpler-1124",
-      "title": "Kpler：ホルムズ海峡の原油の総通過量は11/24までの7日平均で日量925万バレル——戦前の約54%",
-      "body": "The National（11/27）は、Kplerのデータで、ホルムズ海峡の原油の総通過量（total Hormuz clearance）が11/24までの7日間に日量平均925万バレルで、戦前の水準（日量1,714万バレル）の約54%だったと伝える。速報値で改定され得る。戦前の算定期間は記事に明記がない。AISで捕捉した船の数（PortWatch）とは集計の方法が異なる。",
-      "sourceLabel": "The National（11/27）",
-      "date": "2026年11月27日（現地）",
-      "label": "原油・市場",
-      "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/",
+      "id": "latest-rasisa-1129",
+      "title": "サウジ主導連合がラス・イサ港の5目標を攻撃と発表——フーシ派はジッダ港などを標的にすると予告",
+      "body": "Arab News（11/29）は、サウジ主導連合の報道官が日曜夕方、ラス・イサ港のフーシ派の作戦能力や重要資源に関わる5目標を攻撃したと発表したと伝える（被害の規模・死傷者は示されていない）。連合はほかに、ミサイル・ドローンの発射に使う19目標と、サアダ・サナア・アムランの16目標を破壊したと述べた。ジッダ港の被害は確認されていない。いずれも当事者の発表で、独立した検証はない。",
+      "sourceLabel": "Arab News（11/29）",
+      "date": "2026年11月29日（現地）",
+      "label": "軍事",
+      "url": "https://www.arabnews.com/middle-east/coalition-says-it-struck-houthi-targets-in-yemen-after-attempted-attacks-on-civilians-3014523",
       "isLatest": false
     },
     {
-      "id": "latest-centcom-1126",
-      "title": "米軍がイランの港を出た貨物船Pacific Archerを航行不能に——封鎖再開後6隻目、進路変更は158隻",
-      "body": "CENTCOMは11/27、11/26にオマーン湾で、バンダルアッバスを出港したパラオ籍のばら積み船M/V Pacific Archerを、米軍機が精密誘導弾で船尾を撃って航行不能にしたと発表した。APは、推進が止まり民間の乗組員は無事だったとCENTCOMが述べたと伝える。封鎖再開後の無力化は6隻目で、指示に従って進路を変えた商船は158隻（Maritime Executive）。APは、4月の封鎖開始以降では少なくとも15隻目の公表と書き、数える範囲が異なる。UKMTO公式の警報224（オマーン湾・貨物船と軍が関わる事案）と海域・船種は整合するが、同じ事案とした報道は確認できていない。",
-      "sourceLabel": "AP（PBS転載）・Maritime Executive（11/27）",
-      "date": "2026年11月27日（現地）",
-      "label": "海上",
-      "url": "https://www.pbs.org/newshour/world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
+      "id": "latest-starlink-1129",
+      "title": "Washington Post「イランがStarlinkを米軍への攻撃支援に使った」と報道——SpaceXは「証拠はない」と否定",
+      "body": "CNBC（11/29）は、Washington Postが土曜（11/28）に、事情に詳しい4人の話として、イランがStarlinkを米軍に対する軍事作戦の支援に使ったと報じたと伝える。SpaceXはXで「we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces」と述べ、報道を「patently false」として撤回を求めた。国防総省の報道官は、この件でCENTCOMの報告が長官室に送られた記録はないと述べた。Washington Postの本文は未確認で、真偽は確定していない。",
+      "sourceLabel": "CNBC（11/29）",
+      "date": "2026年11月29日（現地）",
+      "label": "軍事",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-anadolu-3rdtanker-1130",
+      "titleJa": "【Anadolu】イラン側、3隻目のタンカーがUmm Al Ghanam島沖で機雷に触れ炎上と主張",
+      "titleEn": "Anadolu (Nov 30): Iran says third oil tanker caught fire after hitting mine in Strait of Hormuz",
+      "title": "【Anadolu】イラン側、3隻目のタンカーがUmm Al Ghanam島沖で機雷に触れ炎上と主張",
+      "country": "トルコ",
+      "media": "Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "date": "2026年11月30日（現地）",
+      "summary": "Anadolu（トルコ国営）は、イラン側が、3隻目のタンカーがオマーンのUmm Al Ghanam島の沖約2kmで機雷に触れて炎上したと述べたと伝える。記事は、同日にIRGCが別の2隻の機雷接触を主張したことにも触れる。独立した確認は示されていない。",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-says-third-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4142383",
+      "isLatest": true
+    },
+    {
+      "id": "osint-aljazeera-starlink-1129",
+      "titleJa": "【Al Jazeera】SpaceX、イランのStarlink使用の報道を「全くの誤り」と否定",
+      "titleEn": "Al Jazeera (Nov 29): 'Patently false': SpaceX denies claims that Iran used Starlink to attack US",
+      "title": "【Al Jazeera】SpaceX、イランのStarlink使用の報道を「全くの誤り」と否定",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年11月29日（現地）",
+      "summary": "Al Jazeeraは、Washington Postが、イランが米軍への攻撃でStarlinkを使ったと報じたのに対し、SpaceXが「patently false」と否定し、撤回と謝罪を求めたと伝える。国防総省はReutersに、この件でCENTCOMの報告を把握していないと述べた。Washington Postは情報源を匿名の2人と書くと、Al Jazeeraは伝える。",
+      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
+      "isLatest": false
+    },
     {
       "id": "osint-an-lincoln-1128",
       "titleJa": "【Arab News】米軍、イラン側の空母Abraham Lincoln攻撃の主張を否定",
@@ -55,7 +81,7 @@
       "date": "2026年11月28日（現地）",
       "summary": "Arab Newsは、イランの軍司令官が空母Abraham Lincolnを攻撃したと主張したのに対し、米中央軍（CENTCOM）がXへの投稿でこれを退けたと伝える。CENTCOMの投稿の引用には、海峡を通る船から料金を取っているという主張への反論も含まれる。",
       "url": "https://www.arabnews.com/middle-east/us-military-rejects-iranian-claims-of-attack-on-aircraft-carrier-abraham-lincoln-3014347",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-an-yemen-army-1128",
@@ -2662,6 +2688,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年11月30日",
+      "items": [
+        {
+          "id": "latest-centcom-denial-1128",
+          "title": "イラン海軍司令官が空母攻撃・タンカー奪還・米国の通航料を主張——CENTCOMは「空母は攻撃されていない・通航料はない」と否定",
+          "body": "CNBC（11/28）は、イラン海軍司令官のAmir Shahram IraniがTasnim経由で、開戦初日（2/28）にUSS Abraham Lincolnを攻撃したこと、「2隻のタンカーを盗まれたが、海軍の特殊部隊が取り戻した」こと、米国が海峡を通る船から「数百万ドル」を徴収していることを述べたと伝える。CENTCOMはXで「Iran no longer has a navy. The entire situation the Iranian military commander described is another fabricated lie.」「The Abraham Lincoln Carrier Strike Group was well defended and never struck by Iran」「there is no toll for passing ships」と述べた。タンカー奪還の主張は11/27にShafaq Newsが伝えたものと同じ系統で、船名・日時・場所は示されていない。",
+          "sourceLabel": "CNBC（11/28）",
+          "date": "2026年11月28日（現地）",
+          "label": "軍事",
+          "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+          "isLatest": false
+        },
+        {
+          "id": "latest-ukmto225-1128",
+          "title": "UKMTO警報225・アデン湾で貨物船が武装者に乗り込まれる——のち武装者は離船、乗組員は無事",
+          "body": "UKMTO公式の警報225（Hijack）は、11/28 06:30 UTC（15:30 JST）、イエメンのBalhafの南西64海里で、貨物船の船長が許可のない武装した者に乗り込まれたと報告したと伝える。続報は、武装者が船を離れ、乗組員は無事で、船は次の寄港地へ向かっているとする。公式の本文に船名・武装者の身元の記載はない。アデン湾の事案で、ホルムズ海峡の通航とは別。",
+          "sourceLabel": "UKMTO公式・Gulf News（11/28）",
+          "date": "2026年11月28日（現地）",
+          "label": "海上",
+          "url": "https://gulfnews.com/world/gulf/armed-men-leave-hijacked-cargo-ship-off-yemen-crew-safe-1.500764383",
+          "isLatest": false
+        },
+        {
+          "id": "latest-kpler-1124",
+          "title": "Kpler：ホルムズ海峡の原油の総通過量は11/24までの7日平均で日量925万バレル——戦前の約54%",
+          "body": "The National（11/27）は、Kplerのデータで、ホルムズ海峡の原油の総通過量（total Hormuz clearance）が11/24までの7日間に日量平均925万バレルで、戦前の水準（日量1,714万バレル）の約54%だったと伝える。速報値で改定され得る。戦前の算定期間は記事に明記がない。AISで捕捉した船の数（PortWatch）とは集計の方法が異なる。",
+          "sourceLabel": "The National（11/27）",
+          "date": "2026年11月27日（現地）",
+          "label": "原油・市場",
+          "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-centcom-1126",
+          "title": "米軍がイランの港を出た貨物船Pacific Archerを航行不能に——封鎖再開後6隻目、進路変更は158隻",
+          "body": "CENTCOMは11/27、11/26にオマーン湾で、バンダルアッバスを出港したパラオ籍のばら積み船M/V Pacific Archerを、米軍機が精密誘導弾で船尾を撃って航行不能にしたと発表した。APは、推進が止まり民間の乗組員は無事だったとCENTCOMが述べたと伝える。封鎖再開後の無力化は6隻目で、指示に従って進路を変えた商船は158隻（Maritime Executive）。APは、4月の封鎖開始以降では少なくとも15隻目の公表と書き、数える範囲が異なる。UKMTO公式の警報224（オマーン湾・貨物船と軍が関わる事案）と海域・船種は整合するが、同じ事案とした報道は確認できていない。",
+          "sourceLabel": "AP（PBS転載）・Maritime Executive（11/27）",
+          "date": "2026年11月27日（現地）",
+          "label": "海上",
+          "url": "https://www.pbs.org/newshour/world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年11月29日",
       "items": [

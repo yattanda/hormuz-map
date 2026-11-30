@@ -1,49 +1,62 @@
 {
-  "updated": "2026年11月30日 07:14 日本時間JST",
+  "updated": "2026年12月1日 07:45 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-irgc3-1130",
-      "title": "IRGC・イラン側がタンカー計3隻の機雷接触・炎上を主張——船名・時刻は示されず、UKMTOに新しい警報なし",
-      "body": "Tasnim（11/29）は、IRGCが11/29未明に、Khasab港の北で1隻（原油200万バレル超のスーパータンカーとされる）が機雷に触れて爆発し、2隻目が海峡東部で炎上したと述べたと伝える。Anadolu（11/30）は、イラン側が3隻目のタンカーがオマーンのUmm Al Ghanam島の沖約2kmで機雷に触れて炎上したと述べたと伝える。船名・旗国・乗組員の状況・時刻は示されておらず、UKMTO公式に11/28以降の新しい警報はなく、独立した確認はない。JMICは、イラン側が主張する機雷被害は公的機関・各国政府のいずれからも確認されていないと述べる（Asharq Al-Awsat）。",
-      "sourceLabel": "Anadolu（11/30）",
+      "id": "latest-ukmto226-1130",
+      "title": "UKMTO警報226〜228：海峡でタンカー2隻とタグボート1隻が飛翔体を受ける——11/27〜28発生・11/30に遅れて報告",
+      "body": "UKMTO公式は11/30、警報226〜228を出した。226は11/28 21:00 UTCにLimahの北東13海里で出る向きのタンカーが、227は11/28 23:00 UTCにDibbaの北東10海里でタグボートが、228は11/27 20:18 UTCにKhasabの北6海里で出る向きのタンカーが、いずれも「unknown projectile」で被弾した。死傷者・環境被害の報告はなく、公式の本文に船名・攻撃主体の記載はない。Middle East Eyeも同じ内容を伝える。船名をサウジのVLCC「Dorra」とする二次媒体の報道があるが、主要媒体では確認できていない。",
+      "sourceLabel": "Middle East Eye（11/30）・UKMTO公式",
       "date": "2026年11月30日（現地）",
       "label": "海上",
-      "url": "https://www.aa.com.tr/en/middle-east/iran-says-third-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4142383",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-two-tankers-struck-transiting-through-strait-hormuz",
       "isLatest": true
     },
     {
-      "id": "latest-jmic17-1129",
-      "title": "JMIC：11/1以降ホルムズ海峡でタンカー17隻が被弾——直近72時間は新たな攻撃の確認なし",
-      "body": "Asharq Al-Awsat（11/29）は、合同海事情報センター（JMIC）が日曜（11/29）に出した助言の更新で、11/1以降にホルムズ海峡で17隻のタンカーが被弾したと述べたと伝える（原文は「Seventeen tankers have been struck in the Strait of Hormuz since Nov. 1」）。被弾と機雷接触の内訳は記事にない。同じ更新は、直近72時間は確認された攻撃・妨害がなく、脅威レベルは「severe」のままで、米国支援の通航は11/26〜28に1日平均約36隻だったと述べる（記事の要約。JMICの原文は未確認）。",
-      "sourceLabel": "Asharq Al-Awsat（11/29）",
-      "date": "2026年11月29日（現地）",
-      "label": "海上",
-      "url": "https://english.aawsat.com/world/5347031-jmic-17-tankers-hit-strait-hormuz-november",
+      "id": "latest-usv-1129",
+      "title": "CENTCOM：機雷を敷設しようとしたイランの無人水上艇を11/29に破壊——主要航路に機雷はないと説明",
+      "body": "gCaptain（11/30）は、CENTCOMが11/29、ホルムズ海峡で機雷を敷設しようとしたイランの無人水上艇を攻撃したと発表したと伝える（原文は「CENTCOM forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29.」）。Marine Logは、米軍機の精密誘導弾が機雷の敷設前に艇を破壊したと伝える。発生時刻と正確な位置は示されておらず、IRGCが主張した機雷接触との関係は不明。gCaptainは、イラン側の主張を公的機関はまだ独立に裏付けていないと書く。",
+      "sourceLabel": "gCaptain（11/30）",
+      "date": "2026年11月30日（現地）",
+      "label": "軍事",
+      "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/",
       "isLatest": false
     },
     {
-      "id": "latest-rasisa-1129",
-      "title": "サウジ主導連合がラス・イサ港の5目標を攻撃と発表——フーシ派はジッダ港などを標的にすると予告",
-      "body": "Arab News（11/29）は、サウジ主導連合の報道官が日曜夕方、ラス・イサ港のフーシ派の作戦能力や重要資源に関わる5目標を攻撃したと発表したと伝える（被害の規模・死傷者は示されていない）。連合はほかに、ミサイル・ドローンの発射に使う19目標と、サアダ・サナア・アムランの16目標を破壊したと述べた。ジッダ港の被害は確認されていない。いずれも当事者の発表で、独立した検証はない。",
-      "sourceLabel": "Arab News（11/29）",
-      "date": "2026年11月29日（現地）",
-      "label": "軍事",
-      "url": "https://www.arabnews.com/middle-east/coalition-says-it-struck-houthi-targets-in-yemen-after-attempted-attacks-on-civilians-3014523",
+      "id": "latest-khamis-1130",
+      "title": "サウジ南西部ハミス・ムシャイトのガス施設に無人機——連合は限定的な火災、フーシ派は大規模な火災と主張",
+      "body": "Arab News（11/30）は、サウジ主導連合の報道官が月曜（11/30）の夕方、ハミス・ムシャイトの民間のガス施設がフーシ派の無人機による攻撃（未遂）を受け、小さな火災が起きたが負傷者はなく操業に影響はないと述べたと伝える。Xinhuaによると、フーシ派は同施設に直撃して大規模な火災を起こしたと主張しており、説明が食い違う。フーシ派はジッダ港への攻撃も主張したが、サウジ当局は確認も論評もしておらず、独立した検証はない（The Defense Post）。",
+      "sourceLabel": "Arab News（11/30）",
+      "date": "2026年11月30日（現地）",
+      "label": "攻撃",
+      "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662",
       "isLatest": false
     },
     {
-      "id": "latest-starlink-1129",
-      "title": "Washington Post「イランがStarlinkを米軍への攻撃支援に使った」と報道——SpaceXは「証拠はない」と否定",
-      "body": "CNBC（11/29）は、Washington Postが土曜（11/28）に、事情に詳しい4人の話として、イランがStarlinkを米軍に対する軍事作戦の支援に使ったと報じたと伝える。SpaceXはXで「we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces」と述べ、報道を「patently false」として撤回を求めた。国防総省の報道官は、この件でCENTCOMの報告が長官室に送られた記録はないと述べた。Washington Postの本文は未確認で、真偽は確定していない。",
-      "sourceLabel": "CNBC（11/29）",
-      "date": "2026年11月29日（現地）",
-      "label": "軍事",
-      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "id": "latest-trump-israel-1130",
+      "title": "トランプ氏「イスラエルは新政権が決まるまで対イラン攻撃を控えるべき」——Axios取材での発言",
+      "body": "The National（11/30）は、トランプ米大統領がAxiosの取材（日曜）で、イスラエルの対イラン攻撃について「You have to find out who the government is before you go on a strike against Iran」と述べたと伝える。イスラエルは総選挙の後で新政権が成立していない。ネタニヤフ首相に攻撃の「青信号」は出していないとの報道は二次情報で、Axiosの原文は未確認。",
+      "sourceLabel": "The National（11/30）",
+      "date": "2026年11月30日（現地）",
+      "label": "外交",
+      "url": "https://www.thenationalnews.com/news/us/2026/11/30/trump-netanyahu-iran-strikes/",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-arabnews-khamis-1130",
+      "titleJa": "【Arab News】ハミス・ムシャイトのガス施設にフーシ派の無人機、連合は限定的な火災と発表",
+      "titleEn": "Arab News (Nov 30): Houthi drone attack sparks fire at Saudi gas plant",
+      "title": "【Arab News】ハミス・ムシャイトのガス施設にフーシ派の無人機、連合は限定的な火災と発表",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年11月30日（現地）",
+      "summary": "Arab News（サウジ）は、サウジ主導連合の報道官が、南西部ハミス・ムシャイトの民間のガス施設がフーシ派の無人機による攻撃（未遂）を受け、小さな火災が起きたが負傷者はなく操業に影響はないと述べたと伝える。フーシ派側の主張は記事に含まれず、被害の説明は別の媒体（Xinhua）で食い違う。",
+      "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662",
+      "isLatest": true
+    },
     {
       "id": "osint-anadolu-3rdtanker-1130",
       "titleJa": "【Anadolu】イラン側、3隻目のタンカーがUmm Al Ghanam島沖で機雷に触れ炎上と主張",
@@ -55,7 +68,7 @@
       "date": "2026年11月30日（現地）",
       "summary": "Anadolu（トルコ国営）は、イラン側が、3隻目のタンカーがオマーンのUmm Al Ghanam島の沖約2kmで機雷に触れて炎上したと述べたと伝える。記事は、同日にIRGCが別の2隻の機雷接触を主張したことにも触れる。独立した確認は示されていない。",
       "url": "https://www.aa.com.tr/en/middle-east/iran-says-third-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4142383",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-aljazeera-starlink-1129",
@@ -2688,6 +2701,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月1日",
+      "items": [
+        {
+          "id": "latest-irgc3-1130",
+          "title": "IRGC・イラン側がタンカー計3隻の機雷接触・炎上を主張——船名・時刻は示されず、UKMTOに新しい警報なし",
+          "body": "Tasnim（11/29）は、IRGCが11/29未明に、Khasab港の北で1隻（原油200万バレル超のスーパータンカーとされる）が機雷に触れて爆発し、2隻目が海峡東部で炎上したと述べたと伝える。Anadolu（11/30）は、イラン側が3隻目のタンカーがオマーンのUmm Al Ghanam島の沖約2kmで機雷に触れて炎上したと述べたと伝える。船名・旗国・乗組員の状況・時刻は示されておらず、UKMTO公式に11/28以降の新しい警報はなく、独立した確認はない。JMICは、イラン側が主張する機雷被害は公的機関・各国政府のいずれからも確認されていないと述べる（Asharq Al-Awsat）。",
+          "sourceLabel": "Anadolu（11/30）",
+          "date": "2026年11月30日（現地）",
+          "label": "海上",
+          "url": "https://www.aa.com.tr/en/middle-east/iran-says-third-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4142383",
+          "isLatest": false
+        },
+        {
+          "id": "latest-jmic17-1129",
+          "title": "JMIC：11/1以降ホルムズ海峡でタンカー17隻が被弾——直近72時間は新たな攻撃の確認なし",
+          "body": "Asharq Al-Awsat（11/29）は、合同海事情報センター（JMIC）が日曜（11/29）に出した助言の更新で、11/1以降にホルムズ海峡で17隻のタンカーが被弾したと述べたと伝える（原文は「Seventeen tankers have been struck in the Strait of Hormuz since Nov. 1」）。被弾と機雷接触の内訳は記事にない。同じ更新は、直近72時間は確認された攻撃・妨害がなく、脅威レベルは「severe」のままで、米国支援の通航は11/26〜28に1日平均約36隻だったと述べる（記事の要約。JMICの原文は未確認）。",
+          "sourceLabel": "Asharq Al-Awsat（11/29）",
+          "date": "2026年11月29日（現地）",
+          "label": "海上",
+          "url": "https://english.aawsat.com/world/5347031-jmic-17-tankers-hit-strait-hormuz-november",
+          "isLatest": false
+        },
+        {
+          "id": "latest-rasisa-1129",
+          "title": "サウジ主導連合がラス・イサ港の5目標を攻撃と発表——フーシ派はジッダ港などを標的にすると予告",
+          "body": "Arab News（11/29）は、サウジ主導連合の報道官が日曜夕方、ラス・イサ港のフーシ派の作戦能力や重要資源に関わる5目標を攻撃したと発表したと伝える（被害の規模・死傷者は示されていない）。連合はほかに、ミサイル・ドローンの発射に使う19目標と、サアダ・サナア・アムランの16目標を破壊したと述べた。ジッダ港の被害は確認されていない。いずれも当事者の発表で、独立した検証はない。",
+          "sourceLabel": "Arab News（11/29）",
+          "date": "2026年11月29日（現地）",
+          "label": "軍事",
+          "url": "https://www.arabnews.com/middle-east/coalition-says-it-struck-houthi-targets-in-yemen-after-attempted-attacks-on-civilians-3014523",
+          "isLatest": false
+        },
+        {
+          "id": "latest-starlink-1129",
+          "title": "Washington Post「イランがStarlinkを米軍への攻撃支援に使った」と報道——SpaceXは「証拠はない」と否定",
+          "body": "CNBC（11/29）は、Washington Postが土曜（11/28）に、事情に詳しい4人の話として、イランがStarlinkを米軍に対する軍事作戦の支援に使ったと報じたと伝える。SpaceXはXで「we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces」と述べ、報道を「patently false」として撤回を求めた。国防総省の報道官は、この件でCENTCOMの報告が長官室に送られた記録はないと述べた。Washington Postの本文は未確認で、真偽は確定していない。",
+          "sourceLabel": "CNBC（11/29）",
+          "date": "2026年11月29日（現地）",
+          "label": "軍事",
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年11月30日",
       "items": [

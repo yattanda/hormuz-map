@@ -1,49 +1,72 @@
 {
-  "updated": "2026年12月1日 07:45 日本時間JST",
+  "updated": "2026年12月2日 08:05 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-ukmto226-1130",
-      "title": "UKMTO警報226〜228：海峡でタンカー2隻とタグボート1隻が飛翔体を受ける——11/27〜28発生・11/30に遅れて報告",
-      "body": "UKMTO公式は11/30、警報226〜228を出した。226は11/28 21:00 UTCにLimahの北東13海里で出る向きのタンカーが、227は11/28 23:00 UTCにDibbaの北東10海里でタグボートが、228は11/27 20:18 UTCにKhasabの北6海里で出る向きのタンカーが、いずれも「unknown projectile」で被弾した。死傷者・環境被害の報告はなく、公式の本文に船名・攻撃主体の記載はない。Middle East Eyeも同じ内容を伝える。船名をサウジのVLCC「Dorra」とする二次媒体の報道があるが、主要媒体では確認できていない。",
-      "sourceLabel": "Middle East Eye（11/30）・UKMTO公式",
-      "date": "2026年11月30日（現地）",
+      "id": "latest-irgc3-1201",
+      "title": "IRGC「12/1未明にタンカー2隻が機雷に触れて爆発、さらに1隻が炎上」と主張——船名・時刻は示されず、UKMTOに新しい警報なし",
+      "body": "UPI（12/1）は、イランの軍当局者が、ホルムズ海峡近くで3隻のタンカーが機雷に触れたと主張したと伝え、船名と船籍は示されていないとする。Arab News（12/1）は、IRGC海軍が、ムサンダム半島の東で2隻が機雷に触れて爆発したと述べたと伝え、Middle East Eye（12/1）は、3隻目がムサンダム半島の北の海域で機雷に触れて炎上したと述べたと伝える。UKMTO公式に12/1 07:45 JST以降の新しい警報はなく、機雷接触の事実は公的機関に確認されていない。11/29〜30の主張とは別の日の主張。",
+      "sourceLabel": "UPI（12/1）",
+      "date": "2026年12月1日（現地）",
       "label": "海上",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-two-tankers-struck-transiting-through-strait-hormuz",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/01/iran-hormuz-strait-oil-tankers-mines/9231796155567/",
       "isLatest": true
     },
     {
-      "id": "latest-usv-1129",
-      "title": "CENTCOM：機雷を敷設しようとしたイランの無人水上艇を11/29に破壊——主要航路に機雷はないと説明",
-      "body": "gCaptain（11/30）は、CENTCOMが11/29、ホルムズ海峡で機雷を敷設しようとしたイランの無人水上艇を攻撃したと発表したと伝える（原文は「CENTCOM forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29.」）。Marine Logは、米軍機の精密誘導弾が機雷の敷設前に艇を破壊したと伝える。発生時刻と正確な位置は示されておらず、IRGCが主張した機雷接触との関係は不明。gCaptainは、イラン側の主張を公的機関はまだ独立に裏付けていないと書く。",
-      "sourceLabel": "gCaptain（11/30）",
-      "date": "2026年11月30日（現地）",
-      "label": "軍事",
-      "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/",
-      "isLatest": false
-    },
-    {
-      "id": "latest-khamis-1130",
-      "title": "サウジ南西部ハミス・ムシャイトのガス施設に無人機——連合は限定的な火災、フーシ派は大規模な火災と主張",
-      "body": "Arab News（11/30）は、サウジ主導連合の報道官が月曜（11/30）の夕方、ハミス・ムシャイトの民間のガス施設がフーシ派の無人機による攻撃（未遂）を受け、小さな火災が起きたが負傷者はなく操業に影響はないと述べたと伝える。Xinhuaによると、フーシ派は同施設に直撃して大規模な火災を起こしたと主張しており、説明が食い違う。フーシ派はジッダ港への攻撃も主張したが、サウジ当局は確認も論評もしておらず、独立した検証はない（The Defense Post）。",
-      "sourceLabel": "Arab News（11/30）",
-      "date": "2026年11月30日（現地）",
+      "id": "latest-yemen-troops-1201",
+      "title": "フーシ派のミサイルがサウジ南部のイエメン政府軍部隊を攻撃——死者は60人以上（AFP配信）・31人（Xinhua）と報じられる",
+      "body": "France 24（AFP配信・12/1）は、イエメン軍筋3人がAFPに、フーシ派がサウジ南部アシール地方の国境近くのAl-Thuwaylah村にあるイエメン政府軍の部隊をミサイル3発で攻撃し、少なくとも60人が死亡、150人以上が負傷したと語ったと伝える。Xinhua（12/1）は、軍筋の話として月曜（11/30）深夜の攻撃で死者が31人に増え、100人以上が負傷したと伝え、フーシ派の軍筋が攻撃を認めたとも書く。死者数は媒体ごとに異なり確定しておらず、Xinhuaは、イエメン・サウジ両政府の公式発表はないと伝える。",
+      "sourceLabel": "France 24（AFP配信・12/1）・Xinhua（12/1）",
+      "date": "2026年12月1日（現地）",
       "label": "攻撃",
-      "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662",
-      "isLatest": false
+      "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border"
     },
     {
-      "id": "latest-trump-israel-1130",
-      "title": "トランプ氏「イスラエルは新政権が決まるまで対イラン攻撃を控えるべき」——Axios取材での発言",
-      "body": "The National（11/30）は、トランプ米大統領がAxiosの取材（日曜）で、イスラエルの対イラン攻撃について「You have to find out who the government is before you go on a strike against Iran」と述べたと伝える。イスラエルは総選挙の後で新政権が成立していない。ネタニヤフ首相に攻撃の「青信号」は出していないとの報道は二次情報で、Axiosの原文は未確認。",
-      "sourceLabel": "The National（11/30）",
-      "date": "2026年11月30日（現地）",
+      "id": "latest-oil-1201",
+      "title": "原油は12/1に約5%上昇——ブレント2月物94.79ドル・WTI1月物86.41ドル、海峡での船舶攻撃への懸念",
+      "body": "Rigzone（Bloomberg配信・12/1）は、ブレント2月物が4.8%上昇して94.79ドル、WTI1月物が4.9%上昇して86.41ドルで引けたと伝える。Reuters（Euronext掲載・12/1）も、ブレントが4.35ドル（4.81%）高の94.79ドル、WTIが4.01ドル（4.87%）高の86.41ドルで終え、ホルムズ海峡での船舶攻撃への懸念から約5%上がったと伝える。WTIの86.41ドルはinvestingLiveとも一致する。",
+      "sourceLabel": "Rigzone（Bloomberg配信・12/1）・Reuters（Euronext掲載）",
+      "date": "2026年12月1日（米国時間）",
+      "label": "原油・市場",
+      "url": "https://www.rigzone.com/news/wire/oil_surges_as_middle_east_risks_intensify-01-dec-2026-185213-article/"
+    },
+    {
+      "id": "latest-qalibaf-1201",
+      "title": "ガリバフ国会議長「封鎖が続けば船上・埠頭・パイプラインの石油を攻撃対象にする」とOilPriceが伝える",
+      "body": "OilPrice（12/1）は、イランのガリバフ国会議長が火曜（12/1）にテヘランで、米国の海上封鎖が続けば、船上・埠頭・パイプラインの石油を攻撃対象にすると述べたと伝える。発言であり、攻撃の発生ではない。他の主要媒体による同日の確認は未確認。",
+      "sourceLabel": "OilPrice（12/1）",
+      "date": "2026年12月1日（現地）",
       "label": "外交",
-      "url": "https://www.thenationalnews.com/news/us/2026/11/30/trump-netanyahu-iran-strikes/",
-      "isLatest": false
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html"
     }
   ],
   "osint": [
+    {
+      "id": "osint-anadolu-launchers-1202",
+      "titleJa": "【Anadolu】サウジ主導連合「イエメンで弾道ミサイル発射台2基を破壊」と発表——場所の記載なし・連合側の主張のみ",
+      "titleEn": "Anadolu (Dec 2): Saudi-led coalition says it destroyed 2 ballistic missile launchers in Yemen",
+      "title": "【Anadolu】サウジ主導連合「イエメンで弾道ミサイル発射台2基を破壊」と発表——場所の記載なし・連合側の主張のみ",
+      "country": "トルコ",
+      "media": "Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "date": "2026年12月2日（現地）",
+      "summary": "Anadolu（トルコ）は、イエメンのサウジ主導連合が水曜（12/2）早朝、弾道ミサイル発射台2基を破壊したと発表したと伝える。場所は記事に書かれておらず、連合側の主張のみで、独立した検証は示されていない。",
+      "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-2-ballistic-missile-launchers-in-yemen/4144694",
+      "isLatest": true
+    },
+    {
+      "id": "osint-arabnews-yemen576-1201",
+      "titleJa": "【Arab News】イエメン政府軍「12/1に576回の攻撃・約78人を殺傷」と主張——独立した検証なし",
+      "titleEn": "Arab News (Dec 1): Yemeni army reports 576 strikes on Houthi targets",
+      "title": "【Arab News】イエメン政府軍「12/1に576回の攻撃・約78人を殺傷」と主張——独立した検証なし",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年12月1日（現地）",
+      "summary": "Arab News（サウジ）は、イエメン政府軍が火曜（12/1）、タイズ・マアリブ・ジャウフ・ラヒジ・ダレ・シャブワなどの前線でフーシ派の拠点に576回の攻撃を行い、指揮官と戦闘員の約78人を殺傷したと述べたと伝える。独立した検証は記事に示されていない。",
+      "url": "https://www.arabnews.com/middle-east/yemeni-army-reports-576-strikes-on-houthi-targets-accuses-militia-of-attacking-civilians-3014805",
+      "isLatest": false
+    },
     {
       "id": "osint-arabnews-khamis-1130",
       "titleJa": "【Arab News】ハミス・ムシャイトのガス施設にフーシ派の無人機、連合は限定的な火災と発表",
@@ -55,7 +78,7 @@
       "date": "2026年11月30日（現地）",
       "summary": "Arab News（サウジ）は、サウジ主導連合の報道官が、南西部ハミス・ムシャイトの民間のガス施設がフーシ派の無人機による攻撃（未遂）を受け、小さな火災が起きたが負傷者はなく操業に影響はないと述べたと伝える。フーシ派側の主張は記事に含まれず、被害の説明は別の媒体（Xinhua）で食い違う。",
       "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-anadolu-3rdtanker-1130",
@@ -2701,6 +2724,47 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月2日",
+      "items": [
+        {
+          "id": "latest-ukmto226-1130",
+          "title": "UKMTO警報226〜228：海峡でタンカー2隻とタグボート1隻が飛翔体を受ける——11/27〜28発生・11/30に遅れて報告",
+          "body": "UKMTO公式は11/30、警報226〜228を出した。226は11/28 21:00 UTCにLimahの北東13海里で出る向きのタンカーが、227は11/28 23:00 UTCにDibbaの北東10海里でタグボートが、228は11/27 20:18 UTCにKhasabの北6海里で出る向きのタンカーが、いずれも「unknown projectile」で被弾した。死傷者・環境被害の報告はなく、公式の本文に船名・攻撃主体の記載はない。Middle East Eyeも同じ内容を伝える。船名をサウジのVLCC「Dorra」とする二次媒体の報道があるが、主要媒体では確認できていない。",
+          "sourceLabel": "Middle East Eye（11/30）・UKMTO公式",
+          "date": "2026年11月30日（現地）",
+          "label": "海上",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-two-tankers-struck-transiting-through-strait-hormuz"
+        },
+        {
+          "id": "latest-usv-1129",
+          "title": "CENTCOM：機雷を敷設しようとしたイランの無人水上艇を11/29に破壊——主要航路に機雷はないと説明",
+          "body": "gCaptain（11/30）は、CENTCOMが11/29、ホルムズ海峡で機雷を敷設しようとしたイランの無人水上艇を攻撃したと発表したと伝える（原文は「CENTCOM forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29.」）。Marine Logは、米軍機の精密誘導弾が機雷の敷設前に艇を破壊したと伝える。発生時刻と正確な位置は示されておらず、IRGCが主張した機雷接触との関係は不明。gCaptainは、イラン側の主張を公的機関はまだ独立に裏付けていないと書く。",
+          "sourceLabel": "gCaptain（11/30）",
+          "date": "2026年11月30日（現地）",
+          "label": "軍事",
+          "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/"
+        },
+        {
+          "id": "latest-khamis-1130",
+          "title": "サウジ南西部ハミス・ムシャイトのガス施設に無人機——連合は限定的な火災、フーシ派は大規模な火災と主張",
+          "body": "Arab News（11/30）は、サウジ主導連合の報道官が月曜（11/30）の夕方、ハミス・ムシャイトの民間のガス施設がフーシ派の無人機による攻撃（未遂）を受け、小さな火災が起きたが負傷者はなく操業に影響はないと述べたと伝える。Xinhuaによると、フーシ派は同施設に直撃して大規模な火災を起こしたと主張しており、説明が食い違う。フーシ派はジッダ港への攻撃も主張したが、サウジ当局は確認も論評もしておらず、独立した検証はない（The Defense Post）。",
+          "sourceLabel": "Arab News（11/30）",
+          "date": "2026年11月30日（現地）",
+          "label": "攻撃",
+          "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662"
+        },
+        {
+          "id": "latest-trump-israel-1130",
+          "title": "トランプ氏「イスラエルは新政権が決まるまで対イラン攻撃を控えるべき」——Axios取材での発言",
+          "body": "The National（11/30）は、トランプ米大統領がAxiosの取材（日曜）で、イスラエルの対イラン攻撃について「You have to find out who the government is before you go on a strike against Iran」と述べたと伝える。イスラエルは総選挙の後で新政権が成立していない。ネタニヤフ首相に攻撃の「青信号」は出していないとの報道は二次情報で、Axiosの原文は未確認。",
+          "sourceLabel": "The National（11/30）",
+          "date": "2026年11月30日（現地）",
+          "label": "外交",
+          "url": "https://www.thenationalnews.com/news/us/2026/11/30/trump-netanyahu-iran-strikes/"
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月1日",
       "items": [

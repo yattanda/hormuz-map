@@ -4400,6 +4400,34 @@
           "sourceLabel": "The National（11/30）"
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2026/12/02 08:05",
+      "blockadeDay": 278,
+      "summary": "【重大更新】前回分の裏取り：継続9件（警報205〜224の攻撃主体・船名・発生時刻、IRGCの機雷等の主張の裏付け〈12/1の新しい主張も独立した確認なし〉、警報224と貨物船の関係、Kharg島の船団の出港、ラス・タヌラ・ホデイダ港・リヤドの塔の被害、クウェート攻撃の死因と抗議の本文、イエメン政府軍の主張〈12/1の576回の攻撃の主張も当事者のみ〉。UKMTO公式の取得・RSS・主要媒体の検索を試したが独立した確認なし）・打ち切り1件（空母の到着日・発生から14日・新しい資料なし）・IRGCが12/1未明にタンカー計3隻の機雷接触・炎上を主張（船名・船籍・時刻なし・UKMTOに対応する警報なし・Arab News・Middle East Eye・UPI）・インド海運相がリベリア籍のMT LEADERへのドローン攻撃を公表（二次的な媒体のみ・UKMTO警報228との関係は不明・Siasat）・フーシ派のミサイルがサウジ南部アシール地方のイエメン政府軍部隊を攻撃（死者は60人以上〈AFP配信のFrance 24〉・31人〈Xinhua〉と報じられ両政府の公式発表なし）・ガリバフ国会議長が封鎖が続けば石油を攻撃対象にすると述べたとOilPriceが伝える・原油は12/1終値でブレント2月物94.79ドル（+4.35ドル）・WTI1月物86.41ドル（+4.01ドル）をReuters系・Bloomberg系（Rigzone）・investingLiveで確認し約5%上昇・UKMTO公式に12/1 07:45 JST以降の新しい警報なし（12/2 07:57 JST取得・最新は警報228）・通航はPortWatchで11/23〜11/29に1日平均1.7隻（札を更新）・日本関係船は新規の発表なし（残り4隻）・危機278日目・ニュース更新・現地メディア視点を更新・ルート表（旧ルート・ルートB）更新・地図の軍事レイヤーを見直し（機雷の警戒海域の説明を更新）",
+      "relatedNews": [
+        {
+          "title": "IRGC「12/1未明にタンカー2隻が機雷に触れて爆発、さらに1隻が炎上」と主張——船名・時刻は示されず、UKMTOに新しい警報なし",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/01/iran-hormuz-strait-oil-tankers-mines/9231796155567/",
+          "sourceLabel": "UPI（12/1）"
+        },
+        {
+          "title": "フーシ派のミサイルがサウジ南部のイエメン政府軍部隊を攻撃——死者は60人以上（AFP配信）・31人（Xinhua）と報じられる",
+          "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
+          "sourceLabel": "France 24（AFP配信・12/1）・Xinhua（12/1）"
+        },
+        {
+          "title": "原油は12/1に約5%上昇——ブレント2月物94.79ドル・WTI1月物86.41ドル、海峡での船舶攻撃への懸念",
+          "url": "https://www.rigzone.com/news/wire/oil_surges_as_middle_east_risks_intensify-01-dec-2026-185213-article/",
+          "sourceLabel": "Rigzone（Bloomberg配信・12/1）・Reuters（Euronext掲載）"
+        },
+        {
+          "title": "ガリバフ国会議長「封鎖が続けば船上・埠頭・パイプラインの石油を攻撃対象にする」とOilPriceが伝える",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html",
+          "sourceLabel": "OilPrice（12/1）"
+        }
+      ]
     }
   ]
 }

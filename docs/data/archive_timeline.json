@@ -4428,6 +4428,34 @@
           "sourceLabel": "OilPrice（12/1）"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "2026/12/03 07:45",
+      "blockadeDay": 279,
+      "summary": "【重大更新】前回分の裏取り：解消2件（クウェート攻撃の死因と抗議の本文〈陸軍の調査結果をCBS News・Euronewsが報道・報告書は未公開〉・MT LEADERの被弾〈gCaptainが12/1の無人機攻撃と伝える〉）・継続8件（警報205〜229の攻撃主体・船名・発生時刻〈LeaderとUKMTO警報226〜228の関係を含む〉、IRGCの機雷等の主張の裏付け〈12/2の続報も独立した確認なし〉、警報224と貨物船の関係、Kharg島の船団の出港、ラス・タヌラ・ホデイダ港・リヤドの塔の被害、イエメン政府軍の主張、サウジ南部の死者数、ガリバフ氏の12/1の発言の原文。UKMTO公式の取得・RSS・主要媒体の検索を試したが独立した確認なし）・UKMTO公式が警報229を出し、12/2に海峡を出る向きのLNGタンカーが未確認の飛翔体を受けた（乗組員は無事・被害は不明・船名は海運相の発表でGlasgow・UKMTO公式・gCaptain・Arab News）・IRGCが12/1夜〜12/2にも機雷接触を主張（報じられる隻数は2隻〈Middle East Eye〉・3隻〈Al Jazeera〉・5隻〈Jerusalem Post〉で異なり、船名なし・UKMTOに対応する警報なし）・トランプ氏が「もはや合意は必要ない」と述べ、ガリバフ国会議長が「ペルシャ湾から輸出できなければ誰もできない」と述べた（Al Jazeera）・米陸軍の調査で、クウェートの米兵6人が死亡した3/1の無人機は探知されなかったと報じられた（報告書は未公開・CBS News・Euronews）・原油は12/2終値でブレント2月物95.33ドル（+0.54ドル）・WTI1月物86.99ドル（+0.58ドル）をNewsquawk・Rigzone〈Bloomberg配信〉で確認・UKMTO公式に12/2 22:12 JST以降の新しい警報なし（12/3 07:35 JST取得・最新は警報229）・通航はPortWatchで新しい週次の値なし（札は前回のまま）・日本関係船は新規の発表なし（残り4隻）・危機279日目・ニュース更新・現地メディア視点を更新・ルート表（旧ルート・ルートB）更新・地図の軍事レイヤーを見直し（動きなし）",
+      "relatedNews": [
+        {
+          "title": "UKMTO警報229：海峡を出るLNGタンカーが未確認の飛翔体を受ける——乗組員は無事・被害は不明・船名はインド海運相の発表でGlasgow",
+          "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
+          "sourceLabel": "gCaptain（12/2）・UKMTO公式"
+        },
+        {
+          "title": "IRGC「12/1夜〜12/2にもタンカーが機雷に触れた」と主張——報じられる隻数は2〜5隻と媒体で異なり、船名なし・UKMTOに対応する警報なし",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz",
+          "sourceLabel": "Middle East Eye（12/2）"
+        },
+        {
+          "title": "原油は12/2に小幅高——ブレント2月物95.33ドル・WTI1月物86.99ドル、海峡での船舶攻撃の報道が続く",
+          "url": "https://www.rigzone.com/news/wire/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article/",
+          "sourceLabel": "Rigzone（Bloomberg配信・12/2）・Newsquawk"
+        },
+        {
+          "title": "トランプ氏「もはや合意は必要ない」・ガリバフ氏「ペルシャ湾から輸出できなければ誰もできない」",
+          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+          "sourceLabel": "Al Jazeera（12/2）"
+        }
+      ]
     }
   ]
 }

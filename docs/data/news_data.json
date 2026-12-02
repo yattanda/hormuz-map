@@ -1,46 +1,62 @@
 {
-  "updated": "2026年12月2日 08:05 日本時間JST",
+  "updated": "2026年12月3日 07:45 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-irgc3-1201",
-      "title": "IRGC「12/1未明にタンカー2隻が機雷に触れて爆発、さらに1隻が炎上」と主張——船名・時刻は示されず、UKMTOに新しい警報なし",
-      "body": "UPI（12/1）は、イランの軍当局者が、ホルムズ海峡近くで3隻のタンカーが機雷に触れたと主張したと伝え、船名と船籍は示されていないとする。Arab News（12/1）は、IRGC海軍が、ムサンダム半島の東で2隻が機雷に触れて爆発したと述べたと伝え、Middle East Eye（12/1）は、3隻目がムサンダム半島の北の海域で機雷に触れて炎上したと述べたと伝える。UKMTO公式に12/1 07:45 JST以降の新しい警報はなく、機雷接触の事実は公的機関に確認されていない。11/29〜30の主張とは別の日の主張。",
-      "sourceLabel": "UPI（12/1）",
-      "date": "2026年12月1日（現地）",
+      "id": "latest-ukmto229-1202",
+      "title": "UKMTO警報229：海峡を出るLNGタンカーが未確認の飛翔体を受ける——乗組員は無事・被害は不明・船名はインド海運相の発表でGlasgow",
+      "body": "UKMTO公式の警報229（Attack）は12/2 13:12 UTCの発行で、海峡を出る向きのLNGタンカーがunknown projectileを受け、乗組員は無事、被害と環境への影響は不明とする。公式の本文に発生時刻と船名の記載はない。gCaptain（12/2）は、インドのソノワル海運相の発表として、船はリベリア籍のLNG船Glasgowで、インド人2人を含む乗組員全員が無事だと伝え、攻撃主体は特定されていないとする。Arab News（AFP配信）も船名をMT GLASGOWとする。",
+      "sourceLabel": "gCaptain（12/2）・UKMTO公式",
+      "date": "2026年12月2日（現地）",
       "label": "海上",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/01/iran-hormuz-strait-oil-tankers-mines/9231796155567/",
+      "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
       "isLatest": true
     },
     {
-      "id": "latest-yemen-troops-1201",
-      "title": "フーシ派のミサイルがサウジ南部のイエメン政府軍部隊を攻撃——死者は60人以上（AFP配信）・31人（Xinhua）と報じられる",
-      "body": "France 24（AFP配信・12/1）は、イエメン軍筋3人がAFPに、フーシ派がサウジ南部アシール地方の国境近くのAl-Thuwaylah村にあるイエメン政府軍の部隊をミサイル3発で攻撃し、少なくとも60人が死亡、150人以上が負傷したと語ったと伝える。Xinhua（12/1）は、軍筋の話として月曜（11/30）深夜の攻撃で死者が31人に増え、100人以上が負傷したと伝え、フーシ派の軍筋が攻撃を認めたとも書く。死者数は媒体ごとに異なり確定しておらず、Xinhuaは、イエメン・サウジ両政府の公式発表はないと伝える。",
-      "sourceLabel": "France 24（AFP配信・12/1）・Xinhua（12/1）",
-      "date": "2026年12月1日（現地）",
-      "label": "攻撃",
-      "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border"
+      "id": "latest-irgc-1202",
+      "title": "IRGC「12/1夜〜12/2にもタンカーが機雷に触れた」と主張——報じられる隻数は2〜5隻と媒体で異なり、船名なし・UKMTOに対応する警報なし",
+      "body": "Middle East Eye（12/2）は、IRGC海軍が火曜（12/1）深夜に2隻が機雷に触れて爆発・火災になったと述べたと伝える（1隻はKhasab港の近く、もう1隻は海峡東部）。Al Jazeera（12/2）は3隻、Jerusalem Post（12/2）は火曜に5隻（声明3件と火曜夜の2件）とIRGCが述べたと伝える。どの媒体も船名を示さず、独立した確認はない。重複を除いた総数は示さない。UKMTO公式に対応する警報はない。",
+      "sourceLabel": "Middle East Eye（12/2）",
+      "date": "2026年12月2日（現地）",
+      "label": "海上",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz",
+      "isLatest": false
     },
     {
-      "id": "latest-oil-1201",
-      "title": "原油は12/1に約5%上昇——ブレント2月物94.79ドル・WTI1月物86.41ドル、海峡での船舶攻撃への懸念",
-      "body": "Rigzone（Bloomberg配信・12/1）は、ブレント2月物が4.8%上昇して94.79ドル、WTI1月物が4.9%上昇して86.41ドルで引けたと伝える。Reuters（Euronext掲載・12/1）も、ブレントが4.35ドル（4.81%）高の94.79ドル、WTIが4.01ドル（4.87%）高の86.41ドルで終え、ホルムズ海峡での船舶攻撃への懸念から約5%上がったと伝える。WTIの86.41ドルはinvestingLiveとも一致する。",
-      "sourceLabel": "Rigzone（Bloomberg配信・12/1）・Reuters（Euronext掲載）",
-      "date": "2026年12月1日（米国時間）",
+      "id": "latest-oil-1202",
+      "title": "原油は12/2に小幅高——ブレント2月物95.33ドル・WTI1月物86.99ドル、海峡での船舶攻撃の報道が続く",
+      "body": "Newsquawk（12/2）は、ブレント2月物（G7）が0.54ドル高の95.33ドル、WTI1月物（F7）が0.58ドル高の86.99ドルで引けたと伝える。Rigzone（Bloomberg配信）も、ブレント2月物95.33ドル・WTI1月物86.99ドルで一致する。海峡での爆発の報道とIRGCの機雷接触の主張のなか、値動きは不安定だったとNewsquawkは伝える。",
+      "sourceLabel": "Rigzone（Bloomberg配信・12/2）・Newsquawk",
+      "date": "2026年12月2日（米国時間）",
       "label": "原油・市場",
-      "url": "https://www.rigzone.com/news/wire/oil_surges_as_middle_east_risks_intensify-01-dec-2026-185213-article/"
+      "url": "https://www.rigzone.com/news/wire/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article/",
+      "isLatest": false
     },
     {
-      "id": "latest-qalibaf-1201",
-      "title": "ガリバフ国会議長「封鎖が続けば船上・埠頭・パイプラインの石油を攻撃対象にする」とOilPriceが伝える",
-      "body": "OilPrice（12/1）は、イランのガリバフ国会議長が火曜（12/1）にテヘランで、米国の海上封鎖が続けば、船上・埠頭・パイプラインの石油を攻撃対象にすると述べたと伝える。発言であり、攻撃の発生ではない。他の主要媒体による同日の確認は未確認。",
-      "sourceLabel": "OilPrice（12/1）",
-      "date": "2026年12月1日（現地）",
+      "id": "latest-trump-1202",
+      "title": "トランプ氏「もはや合意は必要ない」・ガリバフ氏「ペルシャ湾から輸出できなければ誰もできない」",
+      "body": "Al Jazeera（12/2）は、トランプ米大統領が「We don’t think we need an agreement any longer」「We’re not looking for an agreement in any way, shape or form」と述べたと伝える。同記事は、イランのガリバフ国会議長が12/2の記者会見で「If we are not going to export oil in the Persian Gulf, nobody else can export oil either」と述べたとも伝える。いずれも発言であり、行動の発生ではない。",
+      "sourceLabel": "Al Jazeera（12/2）",
+      "date": "2026年12月2日（現地）",
       "label": "外交",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html"
+      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+      "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-aljazeera-trump-1202",
+      "titleJa": "【Al Jazeera】トランプ氏「もはや合意は必要ない」・イランは湾岸の石油輸出を脅す——いずれも発言",
+      "titleEn": "Al Jazeera (Dec 2): Iran threatens Gulf oil exports as Trump says he's not looking for a deal",
+      "title": "【Al Jazeera】トランプ氏「もはや合意は必要ない」・イランは湾岸の石油輸出を脅す——いずれも発言",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年12月2日（現地）",
+      "summary": "Al Jazeera（カタール）は、トランプ米大統領が12/2に「We’re not looking for an agreement in any way, shape or form」と述べ、イランのガリバフ国会議長が「If we are not going to export oil in the Persian Gulf, nobody else can export oil either」と述べたと伝える。あわせて、IRGCが火曜に3隻が機雷に触れたと述べたとも伝えるが、独立した確認は示されていない。",
+      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+      "isLatest": true
+    },
     {
       "id": "osint-anadolu-launchers-1202",
       "titleJa": "【Anadolu】サウジ主導連合「イエメンで弾道ミサイル発射台2基を破壊」と発表——場所の記載なし・連合側の主張のみ",
@@ -52,7 +68,7 @@
       "date": "2026年12月2日（現地）",
       "summary": "Anadolu（トルコ）は、イエメンのサウジ主導連合が水曜（12/2）早朝、弾道ミサイル発射台2基を破壊したと発表したと伝える。場所は記事に書かれておらず、連合側の主張のみで、独立した検証は示されていない。",
       "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-2-ballistic-missile-launchers-in-yemen/4144694",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-arabnews-yemen576-1201",
@@ -2724,6 +2740,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月3日",
+      "items": [
+        {
+          "id": "latest-irgc3-1201",
+          "title": "IRGC「12/1未明にタンカー2隻が機雷に触れて爆発、さらに1隻が炎上」と主張——船名・時刻は示されず、UKMTOに新しい警報なし",
+          "body": "UPI（12/1）は、イランの軍当局者が、ホルムズ海峡近くで3隻のタンカーが機雷に触れたと主張したと伝え、船名と船籍は示されていないとする。Arab News（12/1）は、IRGC海軍が、ムサンダム半島の東で2隻が機雷に触れて爆発したと述べたと伝え、Middle East Eye（12/1）は、3隻目がムサンダム半島の北の海域で機雷に触れて炎上したと述べたと伝える。UKMTO公式に12/1 07:45 JST以降の新しい警報はなく、機雷接触の事実は公的機関に確認されていない。11/29〜30の主張とは別の日の主張。",
+          "sourceLabel": "UPI（12/1）",
+          "date": "2026年12月1日（現地）",
+          "label": "海上",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/01/iran-hormuz-strait-oil-tankers-mines/9231796155567/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-yemen-troops-1201",
+          "title": "フーシ派のミサイルがサウジ南部のイエメン政府軍部隊を攻撃——死者は60人以上（AFP配信）・31人（Xinhua）と報じられる",
+          "body": "France 24（AFP配信・12/1）は、イエメン軍筋3人がAFPに、フーシ派がサウジ南部アシール地方の国境近くのAl-Thuwaylah村にあるイエメン政府軍の部隊をミサイル3発で攻撃し、少なくとも60人が死亡、150人以上が負傷したと語ったと伝える。Xinhua（12/1）は、軍筋の話として月曜（11/30）深夜の攻撃で死者が31人に増え、100人以上が負傷したと伝え、フーシ派の軍筋が攻撃を認めたとも書く。死者数は媒体ごとに異なり確定しておらず、Xinhuaは、イエメン・サウジ両政府の公式発表はないと伝える。",
+          "sourceLabel": "France 24（AFP配信・12/1）・Xinhua（12/1）",
+          "date": "2026年12月1日（現地）",
+          "label": "攻撃",
+          "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
+          "isLatest": false
+        },
+        {
+          "id": "latest-oil-1201",
+          "title": "原油は12/1に約5%上昇——ブレント2月物94.79ドル・WTI1月物86.41ドル、海峡での船舶攻撃への懸念",
+          "body": "Rigzone（Bloomberg配信・12/1）は、ブレント2月物が4.8%上昇して94.79ドル、WTI1月物が4.9%上昇して86.41ドルで引けたと伝える。Reuters（Euronext掲載・12/1）も、ブレントが4.35ドル（4.81%）高の94.79ドル、WTIが4.01ドル（4.87%）高の86.41ドルで終え、ホルムズ海峡での船舶攻撃への懸念から約5%上がったと伝える。WTIの86.41ドルはinvestingLiveとも一致する。",
+          "sourceLabel": "Rigzone（Bloomberg配信・12/1）・Reuters（Euronext掲載）",
+          "date": "2026年12月1日（米国時間）",
+          "label": "原油・市場",
+          "url": "https://www.rigzone.com/news/wire/oil_surges_as_middle_east_risks_intensify-01-dec-2026-185213-article/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-qalibaf-1201",
+          "title": "ガリバフ国会議長「封鎖が続けば船上・埠頭・パイプラインの石油を攻撃対象にする」とOilPriceが伝える",
+          "body": "OilPrice（12/1）は、イランのガリバフ国会議長が火曜（12/1）にテヘランで、米国の海上封鎖が続けば、船上・埠頭・パイプラインの石油を攻撃対象にすると述べたと伝える。発言であり、攻撃の発生ではない。他の主要媒体による同日の確認は未確認。",
+          "sourceLabel": "OilPrice（12/1）",
+          "date": "2026年12月1日（現地）",
+          "label": "外交",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月2日",
       "items": [

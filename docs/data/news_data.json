@@ -1,49 +1,88 @@
 {
-  "updated": "2026年12月3日 07:45 日本時間JST",
+  "updated": "2026年12月4日 07:31 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-ukmto229-1202",
-      "title": "UKMTO警報229：海峡を出るLNGタンカーが未確認の飛翔体を受ける——乗組員は無事・被害は不明・船名はインド海運相の発表でGlasgow",
-      "body": "UKMTO公式の警報229（Attack）は12/2 13:12 UTCの発行で、海峡を出る向きのLNGタンカーがunknown projectileを受け、乗組員は無事、被害と環境への影響は不明とする。公式の本文に発生時刻と船名の記載はない。gCaptain（12/2）は、インドのソノワル海運相の発表として、船はリベリア籍のLNG船Glasgowで、インド人2人を含む乗組員全員が無事だと伝え、攻撃主体は特定されていないとする。Arab News（AFP配信）も船名をMT GLASGOWとする。",
-      "sourceLabel": "gCaptain（12/2）・UKMTO公式",
-      "date": "2026年12月2日（現地）",
+      "id": "latest-irgc-mine-1203",
+      "title": "IRGC「12/3にもタンカー1隻が機雷に触れて爆発・炎上」と主張——船名・被害は示されず、第三者の確認なし",
+      "body": "Asharq Al-Awsat（12/3）は、IRGCが木曜（12/3）、石油タンカー1隻が機雷に触れて爆発し炎上したと述べたと伝える（船名や詳細は示されていない）。IRGCは、船が許可のない南側の航路を米軍機の保護下でひそかに出ようとしたと主張した。Gulf News（12/3）は、船は特定されておらず、主張は独立して確認されていないと伝える。UKMTO公式に12/2 22:12 JST以降の新しい警報はない。",
+      "sourceLabel": "Asharq Al-Awsat（12/3）・Gulf News（12/3）",
+      "date": "2026年12月3日（現地）",
       "label": "海上",
-      "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
+      "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz",
       "isLatest": true
     },
     {
-      "id": "latest-irgc-1202",
-      "title": "IRGC「12/1夜〜12/2にもタンカーが機雷に触れた」と主張——報じられる隻数は2〜5隻と媒体で異なり、船名なし・UKMTOに対応する警報なし",
-      "body": "Middle East Eye（12/2）は、IRGC海軍が火曜（12/1）深夜に2隻が機雷に触れて爆発・火災になったと述べたと伝える（1隻はKhasab港の近く、もう1隻は海峡東部）。Al Jazeera（12/2）は3隻、Jerusalem Post（12/2）は火曜に5隻（声明3件と火曜夜の2件）とIRGCが述べたと伝える。どの媒体も船名を示さず、独立した確認はない。重複を除いた総数は示さない。UKMTO公式に対応する警報はない。",
-      "sourceLabel": "Middle East Eye（12/2）",
-      "date": "2026年12月2日（現地）",
-      "label": "海上",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz",
-      "isLatest": false
-    },
-    {
-      "id": "latest-oil-1202",
-      "title": "原油は12/2に小幅高——ブレント2月物95.33ドル・WTI1月物86.99ドル、海峡での船舶攻撃の報道が続く",
-      "body": "Newsquawk（12/2）は、ブレント2月物（G7）が0.54ドル高の95.33ドル、WTI1月物（F7）が0.58ドル高の86.99ドルで引けたと伝える。Rigzone（Bloomberg配信）も、ブレント2月物95.33ドル・WTI1月物86.99ドルで一致する。海峡での爆発の報道とIRGCの機雷接触の主張のなか、値動きは不安定だったとNewsquawkは伝える。",
-      "sourceLabel": "Rigzone（Bloomberg配信・12/2）・Newsquawk",
-      "date": "2026年12月2日（米国時間）",
+      "id": "latest-oil-1203",
+      "title": "原油は12/3に利益確定で下落——ブレント2月物92.94ドル・WTI1月物84.36ドル",
+      "body": "Rigzone（Bloomberg配信・12/3）は、ブレント2月物が2.5%下がって92.94ドル、WTI1月物が3%下がって84.36ドルで引けたと伝え、2日続伸のあとの利益確定の売りが薄い商いのなかで出たとする。Newsquawkも同じ終値を示した。",
+      "sourceLabel": "Rigzone（Bloomberg配信・12/3）・Newsquawk",
+      "date": "2026年12月3日（米国時間）",
       "label": "原油・市場",
-      "url": "https://www.rigzone.com/news/wire/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article/",
+      "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
       "isLatest": false
     },
     {
-      "id": "latest-trump-1202",
-      "title": "トランプ氏「もはや合意は必要ない」・ガリバフ氏「ペルシャ湾から輸出できなければ誰もできない」",
-      "body": "Al Jazeera（12/2）は、トランプ米大統領が「We don’t think we need an agreement any longer」「We’re not looking for an agreement in any way, shape or form」と述べたと伝える。同記事は、イランのガリバフ国会議長が12/2の記者会見で「If we are not going to export oil in the Persian Gulf, nobody else can export oil either」と述べたとも伝える。いずれも発言であり、行動の発生ではない。",
-      "sourceLabel": "Al Jazeera（12/2）",
-      "date": "2026年12月2日（現地）",
-      "label": "外交",
-      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+      "id": "latest-centcom163-1203",
+      "title": "CENTCOM「12/3時点で商船163隻を引き返させた」——封鎖の継続を強調",
+      "body": "Middle East Eye（12/3）は、CENTCOMが「As of Dec. 3, U.S. forces have turned around 163 commercial vessels to ensure compliance」と述べたと伝える。Iran Internationalも同じ163隻を伝え、駆逐艦2隻の哨戒と封鎖の継続を述べたとする。累計の起点は両記事に書かれていない。CENTCOM公式の原文は未確認。",
+      "sourceLabel": "Middle East Eye（12/3）・Iran International（12/3）",
+      "date": "2026年12月3日（現地）",
+      "label": "軍事",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-163-vessels-redirected-under-iran-blockade",
+      "isLatest": false
+    },
+    {
+      "id": "latest-riyadh-tower-1203",
+      "title": "リヤドの高層ビルにフーシ派ミサイルの破片・4人負傷——サウジ民間防衛庁が発表",
+      "body": "Al Jazeera（12/3）は、サウジ民間防衛庁が木曜（12/3）、防空部隊が迎撃したフーシ派のミサイルの破片が落ち、サウジ人2人とエジプト人2人が負傷し、Taawanyah Towerの上層階に穴が開いたと発表したと伝える。",
+      "sourceLabel": "Al Jazeera（12/3）",
+      "date": "2026年12月3日（現地）",
+      "label": "攻撃",
+      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-aljazeera-riyadh-1203",
+      "titleJa": "【Al Jazeera】リヤドのビルにフーシ派ミサイルの破片、4人負傷——サウジ民間防衛庁が発表",
+      "titleEn": "Al Jazeera (Dec 3): Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+      "title": "【Al Jazeera】リヤドのビルにフーシ派ミサイルの破片、4人負傷——サウジ民間防衛庁が発表",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年12月3日（現地）",
+      "summary": "Al Jazeera（カタール）は、サウジ民間防衛庁が木曜（12/3）、防空部隊が迎撃したフーシ派のミサイルの破片が落ち、サウジ人2人とエジプト人2人が負傷したと発表したと伝える。破片はTaawanyah Towerの上層階に穴を開けた。",
+      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+      "isLatest": true
+    },
+    {
+      "id": "osint-aawsat-mine-1203",
+      "titleJa": "【Asharq Al-Awsat】IRGC「許可のない南側の航路でタンカー1隻が機雷に触れて爆発」——船名なし・独立した確認なし",
+      "titleEn": "Asharq Al-Awsat (Dec 3): Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz",
+      "title": "【Asharq Al-Awsat】IRGC「許可のない南側の航路でタンカー1隻が機雷に触れて爆発」——船名なし・独立した確認なし",
+      "country": "サウジアラビア",
+      "media": "Asharq Al-Awsat",
+      "source": "Asharq Al-Awsat",
+      "date": "2026年12月3日（現地）",
+      "summary": "Asharq Al-Awsat（サウジアラビア）は、IRGCが12/3、石油タンカー1隻が機雷に触れて爆発・炎上したと述べたと伝える。船は許可のない南側の航路を米軍機の保護下で出ようとしたとIRGCは主張したが、船名や詳細は示されていない。海事の治安機関の報告は、IRGCの発表より件数が少ない傾向があると同記事は述べる。",
+      "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz",
+      "isLatest": false
+    },
+    {
+      "id": "osint-arabnews-yemen-1203",
+      "titleJa": "【Arab News】イエメン政府軍「12/3に8つの前線で1,021回の攻撃・約327人を殺傷」と主張——独立した確認なし",
+      "titleEn": "Arab News (Dec 3): Yemeni forces report 1,021 strikes on Houthi targets across eight fronts",
+      "title": "【Arab News】イエメン政府軍「12/3に8つの前線で1,021回の攻撃・約327人を殺傷」と主張——独立した確認なし",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年12月3日（現地）",
+      "summary": "Arab News（サウジアラビア）は、イエメン政府軍が8つの前線でフーシ派に対し1,021回の攻撃を行い、司令官や戦闘員約327人を殺傷したと述べたと伝える。政府軍側の主張で、独立した裏付けは示されていない。",
+      "url": "https://www.arabnews.com/middle-east/yemeni-forces-report-1021-strikes-on-houthi-targets-across-eight-fronts-3015097",
+      "isLatest": false
+    },
     {
       "id": "osint-aljazeera-trump-1202",
       "titleJa": "【Al Jazeera】トランプ氏「もはや合意は必要ない」・イランは湾岸の石油輸出を脅す——いずれも発言",
@@ -55,7 +94,7 @@
       "date": "2026年12月2日（現地）",
       "summary": "Al Jazeera（カタール）は、トランプ米大統領が12/2に「We’re not looking for an agreement in any way, shape or form」と述べ、イランのガリバフ国会議長が「If we are not going to export oil in the Persian Gulf, nobody else can export oil either」と述べたと伝える。あわせて、IRGCが火曜に3隻が機雷に触れたと述べたとも伝えるが、独立した確認は示されていない。",
       "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-anadolu-launchers-1202",
@@ -2740,6 +2779,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月4日",
+      "items": [
+        {
+          "id": "latest-ukmto229-1202",
+          "title": "UKMTO警報229：海峡を出るLNGタンカーが未確認の飛翔体を受ける——乗組員は無事・被害は不明・船名はインド海運相の発表でGlasgow",
+          "body": "UKMTO公式の警報229（Attack）は12/2 13:12 UTCの発行で、海峡を出る向きのLNGタンカーがunknown projectileを受け、乗組員は無事、被害と環境への影響は不明とする。公式の本文に発生時刻と船名の記載はない。gCaptain（12/2）は、インドのソノワル海運相の発表として、船はリベリア籍のLNG船Glasgowで、インド人2人を含む乗組員全員が無事だと伝え、攻撃主体は特定されていないとする。Arab News（AFP配信）も船名をMT GLASGOWとする。",
+          "sourceLabel": "gCaptain（12/2）・UKMTO公式",
+          "date": "2026年12月2日（現地）",
+          "label": "海上",
+          "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-irgc-1202",
+          "title": "IRGC「12/1夜〜12/2にもタンカーが機雷に触れた」と主張——報じられる隻数は2〜5隻と媒体で異なり、船名なし・UKMTOに対応する警報なし",
+          "body": "Middle East Eye（12/2）は、IRGC海軍が火曜（12/1）深夜に2隻が機雷に触れて爆発・火災になったと述べたと伝える（1隻はKhasab港の近く、もう1隻は海峡東部）。Al Jazeera（12/2）は3隻、Jerusalem Post（12/2）は火曜に5隻（声明3件と火曜夜の2件）とIRGCが述べたと伝える。どの媒体も船名を示さず、独立した確認はない。重複を除いた総数は示さない。UKMTO公式に対応する警報はない。",
+          "sourceLabel": "Middle East Eye（12/2）",
+          "date": "2026年12月2日（現地）",
+          "label": "海上",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz",
+          "isLatest": false
+        },
+        {
+          "id": "latest-oil-1202",
+          "title": "原油は12/2に小幅高——ブレント2月物95.33ドル・WTI1月物86.99ドル、海峡での船舶攻撃の報道が続く",
+          "body": "Newsquawk（12/2）は、ブレント2月物（G7）が0.54ドル高の95.33ドル、WTI1月物（F7）が0.58ドル高の86.99ドルで引けたと伝える。Rigzone（Bloomberg配信）も、ブレント2月物95.33ドル・WTI1月物86.99ドルで一致する。海峡での爆発の報道とIRGCの機雷接触の主張のなか、値動きは不安定だったとNewsquawkは伝える。",
+          "sourceLabel": "Rigzone（Bloomberg配信・12/2）・Newsquawk",
+          "date": "2026年12月2日（米国時間）",
+          "label": "原油・市場",
+          "url": "https://www.rigzone.com/news/wire/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-trump-1202",
+          "title": "トランプ氏「もはや合意は必要ない」・ガリバフ氏「ペルシャ湾から輸出できなければ誰もできない」",
+          "body": "Al Jazeera（12/2）は、トランプ米大統領が「We don’t think we need an agreement any longer」「We’re not looking for an agreement in any way, shape or form」と述べたと伝える。同記事は、イランのガリバフ国会議長が12/2の記者会見で「If we are not going to export oil in the Persian Gulf, nobody else can export oil either」と述べたとも伝える。いずれも発言であり、行動の発生ではない。",
+          "sourceLabel": "Al Jazeera（12/2）",
+          "date": "2026年12月2日（現地）",
+          "label": "外交",
+          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月3日",
       "items": [

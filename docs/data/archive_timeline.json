@@ -4456,6 +4456,34 @@
           "sourceLabel": "Al Jazeera（12/2）"
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "2026/12/04 07:31",
+      "blockadeDay": 280,
+      "summary": "【重大更新】前回分の裏取り：解消1件（リヤドの塔の被害〈サウジ民間防衛庁の発表をAl Jazeeraが伝え、迎撃したフーシ派ミサイルの破片で4人が負傷〉）・継続8件（警報205〜229の攻撃主体・船名・発生時刻、IRGCの機雷等の主張の裏付け〈12/3の主張も独立した確認なし〉、警報224と貨物船の関係、Kharg島の船団、ラス・タヌラ・ホデイダ港の被害、イエメン政府軍の主張〈12/3の1,021回の主張も当事者のみ〉、サウジ南部の死者数、ガリバフ氏の12/1の発言の原文。UKMTO公式の取得・RSS・主要媒体の検索を試したが独立した確認なし）・IRGCが12/3にもタンカー1隻の機雷接触を主張（船名なし・独立した確認なし・Asharq Al-Awsat・Gulf News）・CENTCOMが12/3時点で商船163隻を引き返させたと述べた（Middle East Eye・Iran International）・JMICが11/1以降のタンカー被弾を20隻、IMOが船舶関連の事案151件・船員の死者26人と発表（Iran International・gCaptain）・サウジ民間防衛庁が、リヤドの高層ビルにフーシ派ミサイルの破片が落ち4人が負傷したと発表（Al Jazeera）・シリア海軍司令官らがサウジ領内で死亡し死因の説明が割れている（New Arab）・原油は12/3終値でブレント2月物92.94ドル（-2.39ドル）・WTI1月物84.36ドル（-2.63ドル）をRigzone〈Bloomberg配信〉・Newsquawkで確認・UKMTO公式に12/2 22:12 JST以降の新しい警報なし（12/4 07:24 JST取得・最新は警報229）・通航はPortWatchで新しい週次の値なし（札は前回のまま）・危機280日目・ニュース更新・現地メディア視点を更新・ルート表（旧ルート・ルートB）更新・地図の軍事レイヤーを見直し（封鎖の説明を更新）",
+      "relatedNews": [
+        {
+          "title": "IRGC「12/3にもタンカー1隻が機雷に触れて爆発・炎上」と主張——船名・被害は示されず、第三者の確認なし",
+          "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz",
+          "sourceLabel": "Asharq Al-Awsat（12/3）・Gulf News（12/3）"
+        },
+        {
+          "title": "原油は12/3に利益確定で下落——ブレント2月物92.94ドル・WTI1月物84.36ドル",
+          "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
+          "sourceLabel": "Rigzone（Bloomberg配信・12/3）・Newsquawk"
+        },
+        {
+          "title": "CENTCOM「12/3時点で商船163隻を引き返させた」——封鎖の継続を強調",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-163-vessels-redirected-under-iran-blockade",
+          "sourceLabel": "Middle East Eye（12/3）・Iran International（12/3）"
+        },
+        {
+          "title": "リヤドの高層ビルにフーシ派ミサイルの破片・4人負傷——サウジ民間防衛庁が発表",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+          "sourceLabel": "Al Jazeera（12/3）"
+        }
+      ]
     }
   ]
 }

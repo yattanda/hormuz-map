@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02",
-  "checked": "2026-12-03",
+  "updated": "2026-12-04",
+  "checked": "2026-12-04",
   "comment": "地図の艦隊・港・海域の説明。日次更新で毎回見直す（daily-site-update スキル「地図の軍事レイヤー」）。checked は見直した日、updated は本文を変えた日。艦艇の位置と海域の範囲は公表されていないため座標は目安で、日次では id・type・emoji・座標・色を変えず、印の追加・削除もしない。",
   "fleets": [
     {
@@ -126,9 +126,9 @@
           56.6
         ]
       ],
-      "detail": "米中央軍（CENTCOM）が4/13に発動し、7/14に再発効させた対イラン海上封鎖の、おおよその実施海域（ホルムズ海峡〜オマーン湾）。国籍を問わず、イランの港に出入りする船が対象と説明されている（ケイン統合参謀本部議長・4/24）。境界は公表されておらず、図は目安。11/18の通知で、洋上の積み替えで貨物を受けた船も封鎖回避とみなし得ると示した（gCaptain）。CENTCOMは11/27、再開後に指示に従って進路を変えた商船は158隻、航行不能にした船は6隻と発表した（Maritime Executive・AP）。11/28には、イラン海軍司令官の通航料の主張に対し「通航料はない」と述べた（CNBC）。",
-      "source": "CENTCOM（10/10）・AP（PBS転載・11/27）・Maritime Executive（11/27）・Arab News（11/8）・Reuters（4/24・Marine Insight 掲載）・gCaptain（11/18）・CNBC（11/28）",
-      "updated": "2026-11-29"
+      "detail": "米中央軍（CENTCOM）が4/13に発動し、7/14に再発効させた対イラン海上封鎖の、おおよその実施海域（ホルムズ海峡〜オマーン湾）。国籍を問わず、イランの港に出入りする船が対象と説明されている（ケイン統合参謀本部議長・4/24）。境界は公表されておらず、図は目安。11/18の通知で、洋上の積み替えで貨物を受けた船も封鎖回避とみなし得ると示した（gCaptain）。CENTCOMは11/27、再開後に指示に従って進路を変えた商船は158隻、航行不能にした船は6隻と発表し（Maritime Executive・AP）、12/3時点では引き返させた商船を163隻と述べた（Middle East Eye・Iran International。CENTCOM公式の原文は未確認）。",
+      "source": "CENTCOM（10/10）・AP（PBS転載・11/27）・Maritime Executive（11/27）・Arab News（11/8）・Reuters（4/24・Marine Insight 掲載）・gCaptain（11/18）・CNBC（11/28）・Middle East Eye（12/3）・Iran International（12/3）",
+      "updated": "2026-12-04"
     },
     {
       "id": "hormuz-surveillance-zone",

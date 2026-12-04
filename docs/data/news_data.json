@@ -1,49 +1,62 @@
 {
-  "updated": "2026年12月4日 07:31 日本時間JST",
+  "updated": "2026年12月5日 07:37 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-irgc-mine-1203",
-      "title": "IRGC「12/3にもタンカー1隻が機雷に触れて爆発・炎上」と主張——船名・被害は示されず、第三者の確認なし",
-      "body": "Asharq Al-Awsat（12/3）は、IRGCが木曜（12/3）、石油タンカー1隻が機雷に触れて爆発し炎上したと述べたと伝える（船名や詳細は示されていない）。IRGCは、船が許可のない南側の航路を米軍機の保護下でひそかに出ようとしたと主張した。Gulf News（12/3）は、船は特定されておらず、主張は独立して確認されていないと伝える。UKMTO公式に12/2 22:12 JST以降の新しい警報はない。",
-      "sourceLabel": "Asharq Al-Awsat（12/3）・Gulf News（12/3）",
-      "date": "2026年12月3日（現地）",
+      "id": "latest-ukmto230-1204",
+      "title": "UKMTO警報230：フジャイラ東9海里でタンカー火災・乗組員負傷——のちに飛翔体による攻撃に再分類",
+      "body": "UKMTO公式の警報230は12/4 12:52 UTCの発行で、UAEのフジャイラ東9海里でタンカーの機関室から出火して乗組員に負傷者が出たと報告し、のちに未確認の飛翔体による火災として攻撃に再分類した。公式の本文に発生時刻・船名・負傷者数の記載はない。Arab Newsは、パナマ籍のタンカーが錨泊中に出火し、警備会社の情報で3人が負傷したと伝える。攻撃主体は不明。",
+      "sourceLabel": "UKMTO公式（12/5 07:24 JST 取得）・Arab News（12/4）",
+      "date": "2026年12月4日（現地）",
       "label": "海上",
-      "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz",
+      "url": "https://www.arabnews.com/middle-east/several-wounded-after-oil-tanker-catches-fire-off-uaes-fujairah-3015211",
       "isLatest": true
     },
     {
-      "id": "latest-oil-1203",
-      "title": "原油は12/3に利益確定で下落——ブレント2月物92.94ドル・WTI1月物84.36ドル",
-      "body": "Rigzone（Bloomberg配信・12/3）は、ブレント2月物が2.5%下がって92.94ドル、WTI1月物が3%下がって84.36ドルで引けたと伝え、2日続伸のあとの利益確定の売りが薄い商いのなかで出たとする。Newsquawkも同じ終値を示した。",
-      "sourceLabel": "Rigzone（Bloomberg配信・12/3）・Newsquawk",
-      "date": "2026年12月3日（米国時間）",
-      "label": "原油・市場",
-      "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
+      "id": "latest-irgc-mine-1204",
+      "title": "IRGC「12/4にもタンカー3隻が機雷に触れた」と主張——船名なし・独立した確認なし",
+      "body": "Rudaw（12/4）は、IRGC海軍が一晩のうちにタンカー3隻が機雷に触れたと述べ、うち2件はオマーンのKhasab港の北、3件目はムサンダム半島沖で、同行の2隻は通航をあきらめたと伝える（情報源はTasnim）。船名はなく、独立した確認はない。UKMTO公式に機雷接触に対応する警報はない。",
+      "sourceLabel": "Rudaw（12/4）",
+      "date": "2026年12月4日（現地）",
+      "label": "海上",
+      "url": "https://www.rudaw.net/english/categories/middleeast/1080453",
       "isLatest": false
     },
     {
-      "id": "latest-centcom163-1203",
-      "title": "CENTCOM「12/3時点で商船163隻を引き返させた」——封鎖の継続を強調",
-      "body": "Middle East Eye（12/3）は、CENTCOMが「As of Dec. 3, U.S. forces have turned around 163 commercial vessels to ensure compliance」と述べたと伝える。Iran Internationalも同じ163隻を伝え、駆逐艦2隻の哨戒と封鎖の継続を述べたとする。累計の起点は両記事に書かれていない。CENTCOM公式の原文は未確認。",
-      "sourceLabel": "Middle East Eye（12/3）・Iran International（12/3）",
+      "id": "latest-centcom-drone-1203",
+      "title": "米軍、機雷を敷設しようとしたイランの無人艇をまた破壊——CENTCOMが12/3の事案を発表",
+      "body": "Maritime Executive（12/4）は、CENTCOMがXで、12/3にホルムズ海峡で機雷を敷設しようとしたイランの無人艇を米軍機が破壊したと発表したと伝える。同種の事案は11/29にもCENTCOMが報告していた。CENTCOM公式の原文は未確認。",
+      "sourceLabel": "Maritime Executive（12/4）",
       "date": "2026年12月3日（現地）",
       "label": "軍事",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-163-vessels-redirected-under-iran-blockade",
+      "url": "https://maritime-executive.com/article/u-s-destroys-second-iranian-mine-laying-sea-drone-this-week",
       "isLatest": false
     },
     {
-      "id": "latest-riyadh-tower-1203",
-      "title": "リヤドの高層ビルにフーシ派ミサイルの破片・4人負傷——サウジ民間防衛庁が発表",
-      "body": "Al Jazeera（12/3）は、サウジ民間防衛庁が木曜（12/3）、防空部隊が迎撃したフーシ派のミサイルの破片が落ち、サウジ人2人とエジプト人2人が負傷し、Taawanyah Towerの上層階に穴が開いたと発表したと伝える。",
-      "sourceLabel": "Al Jazeera（12/3）",
-      "date": "2026年12月3日（現地）",
-      "label": "攻撃",
-      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+      "id": "latest-oil-1204",
+      "title": "原油は12/4に2日続落——ブレント2月物91.63ドル・WTI1月物83.15ドル",
+      "body": "Rigzone（Bloomberg配信・12/4）は、ブレント2月物が1.4%下げて91.63ドル、WTI1月物が1.4%下げて83.15ドルで清算したと伝える。Newsquawkの「CRUDE WRAP」も同じ清算値を示し、週の最終セッションは主にAI関連のリスク回避で下げたとする。",
+      "sourceLabel": "Newsquawk（12/4）・Rigzone（Bloomberg配信・12/4）",
+      "date": "2026年12月4日（米国時間）",
+      "label": "原油・市場",
+      "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-121-lower-at-8315bbl",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-arabnews-fujairah-1204",
+      "titleJa": "【Arab News】フジャイラ沖でタンカー火災、乗組員数人が負傷——UKMTOは飛翔体による攻撃に再分類",
+      "titleEn": "Arab News (Dec 4): Several wounded after oil tanker catches fire off UAE's Fujairah",
+      "title": "【Arab News】フジャイラ沖でタンカー火災、乗組員数人が負傷——UKMTOは飛翔体による攻撃に再分類",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年12月4日（現地）",
+      "summary": "Arab News（サウジアラビア）は、パナマ籍の石油タンカーがフジャイラ沖で錨泊中に機関室から出火し、警備会社Vanguardの情報として乗組員3人が負傷・避難したと伝える。船名の記載はなく、UKMTOは飛翔体による攻撃に再分類した。",
+      "url": "https://www.arabnews.com/middle-east/several-wounded-after-oil-tanker-catches-fire-off-uaes-fujairah-3015211",
+      "isLatest": true
+    },
     {
       "id": "osint-aljazeera-riyadh-1203",
       "titleJa": "【Al Jazeera】リヤドのビルにフーシ派ミサイルの破片、4人負傷——サウジ民間防衛庁が発表",
@@ -55,7 +68,7 @@
       "date": "2026年12月3日（現地）",
       "summary": "Al Jazeera（カタール）は、サウジ民間防衛庁が木曜（12/3）、防空部隊が迎撃したフーシ派のミサイルの破片が落ち、サウジ人2人とエジプト人2人が負傷したと発表したと伝える。破片はTaawanyah Towerの上層階に穴を開けた。",
       "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-aawsat-mine-1203",
@@ -2779,6 +2792,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月5日",
+      "items": [
+        {
+          "id": "latest-irgc-mine-1203",
+          "title": "IRGC「12/3にもタンカー1隻が機雷に触れて爆発・炎上」と主張——船名・被害は示されず、第三者の確認なし",
+          "body": "Asharq Al-Awsat（12/3）は、IRGCが木曜（12/3）、石油タンカー1隻が機雷に触れて爆発し炎上したと述べたと伝える（船名や詳細は示されていない）。IRGCは、船が許可のない南側の航路を米軍機の保護下でひそかに出ようとしたと主張した。Gulf News（12/3）は、船は特定されておらず、主張は独立して確認されていないと伝える。UKMTO公式に12/2 22:12 JST以降の新しい警報はない。",
+          "sourceLabel": "Asharq Al-Awsat（12/3）・Gulf News（12/3）",
+          "date": "2026年12月3日（現地）",
+          "label": "海上",
+          "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz",
+          "isLatest": false
+        },
+        {
+          "id": "latest-oil-1203",
+          "title": "原油は12/3に利益確定で下落——ブレント2月物92.94ドル・WTI1月物84.36ドル",
+          "body": "Rigzone（Bloomberg配信・12/3）は、ブレント2月物が2.5%下がって92.94ドル、WTI1月物が3%下がって84.36ドルで引けたと伝え、2日続伸のあとの利益確定の売りが薄い商いのなかで出たとする。Newsquawkも同じ終値を示した。",
+          "sourceLabel": "Rigzone（Bloomberg配信・12/3）・Newsquawk",
+          "date": "2026年12月3日（米国時間）",
+          "label": "原油・市場",
+          "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-centcom163-1203",
+          "title": "CENTCOM「12/3時点で商船163隻を引き返させた」——封鎖の継続を強調",
+          "body": "Middle East Eye（12/3）は、CENTCOMが「As of Dec. 3, U.S. forces have turned around 163 commercial vessels to ensure compliance」と述べたと伝える。Iran Internationalも同じ163隻を伝え、駆逐艦2隻の哨戒と封鎖の継続を述べたとする。累計の起点は両記事に書かれていない。CENTCOM公式の原文は未確認。",
+          "sourceLabel": "Middle East Eye（12/3）・Iran International（12/3）",
+          "date": "2026年12月3日（現地）",
+          "label": "軍事",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-163-vessels-redirected-under-iran-blockade",
+          "isLatest": false
+        },
+        {
+          "id": "latest-riyadh-tower-1203",
+          "title": "リヤドの高層ビルにフーシ派ミサイルの破片・4人負傷——サウジ民間防衛庁が発表",
+          "body": "Al Jazeera（12/3）は、サウジ民間防衛庁が木曜（12/3）、防空部隊が迎撃したフーシ派のミサイルの破片が落ち、サウジ人2人とエジプト人2人が負傷し、Taawanyah Towerの上層階に穴が開いたと発表したと伝える。",
+          "sourceLabel": "Al Jazeera（12/3）",
+          "date": "2026年12月3日（現地）",
+          "label": "攻撃",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月4日",
       "items": [

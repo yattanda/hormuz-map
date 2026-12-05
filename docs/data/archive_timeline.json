@@ -4512,6 +4512,29 @@
           "sourceLabel": "Newsquawk（12/4）・Rigzone（Bloomberg配信・12/4）"
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "2026/12/06 07:34",
+      "blockadeDay": 282,
+      "summary": "【重大更新】前回分の裏取り：継続8件（警報205〜230の攻撃主体・船名・発生時刻、IRGCの機雷等の主張の裏付け〈12/5の「5隻」の主張も二次的な媒体のみ〉、警報224と貨物船の関係、Kharg島の船団、ラス・タヌラ・ホデイダ港の被害、イエメン政府軍の主張〈12/5の553作戦・121人の主張も当事者のみ〉、サウジ南部の死者数、ガリバフ氏の12/1の発言の原文。UKMTO公式の取得・RSS・主要媒体の検索を試したが新しい資料なし）・UKMTO公式が警報231〜233を出し、12/5にフジャイラ東18海里・ディバ東15海里・フジャイラ東10海里でタンカーが被弾し、233は乗組員3人が病院へ搬送された（公式の本文に発生時刻・船名・攻撃主体の記載なし・インド政府はMT Desh Viraatの乗組員33人の無事を発表したが対応する警報は不明・UKMTO公式・gCaptain〈Reuters配信〉・News On AIR）・米F-16が12/4に海峡付近で墜落しパイロットは救助された（原因は調査中・イランは友軍誤射と主張・Al Jazeera）・IRGCが12/5に「5隻のタンカーで爆発・火災」と主張（船名なし・二次的な媒体のみ・Apa.az）・フーシ派がサウジ紅海のファラサン諸島の港を弾道ミサイルで攻撃（連合軍は被害限定的・死傷者なしと発表・Al Jazeera）・原油は12/4終値でブレント2月物91.63ドル・WTI1月物83.15ドルをAsiaOne〈Reuters系〉・Rigzone〈Bloomberg配信〉・Newsquawkで確認し、週間ではブレント約4%安・WTI0.2%高・UKMTO公式に警報233以降の新しい警報なし（12/6 07:25 JST取得・最新は警報233）・通航はPortWatchで新しい週次の値なし（札は前回のまま）・危機282日目・ニュース更新・現地メディア視点を更新・ルート表（旧ルート・ルートA・ルートB）更新・地図の軍事レイヤーを見直し（オマーン湾・機雷の警戒海域の説明を更新）",
+      "relatedNews": [
+        {
+          "title": "UKMTO警報231〜233：フジャイラ東とディバ東でタンカー3件が被弾——233は乗組員3人が病院へ",
+          "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
+          "sourceLabel": "UKMTO公式（12/6 07:25 JST 取得）・gCaptain（Reuters配信・12/5）"
+        },
+        {
+          "title": "米F-16がホルムズ海峡付近で墜落、パイロットは救助——CENTCOMは原因を調査中、イランは友軍誤射と主張",
+          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
+          "sourceLabel": "Al Jazeera（12/5）"
+        },
+        {
+          "title": "フーシ派がサウジ紅海のファラサン諸島の港を弾道ミサイルで攻撃——連合軍は「被害は限定的・死傷者なし」",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+          "sourceLabel": "Al Jazeera（12/5）"
+        }
+      ]
     }
   ]
 }

@@ -1,7 +1,37 @@
 {
-  "updated": "2026年12月5日 07:37 日本時間JST",
+  "updated": "2026年12月6日 07:34 日本時間JST",
   "staleNotice": "",
   "latest": [
+    {
+      "id": "latest-ukmto231-233-1205",
+      "title": "UKMTO警報231〜233：フジャイラ東とディバ東でタンカー3件が被弾——233は乗組員3人が病院へ",
+      "body": "UKMTO公式の警報231は、フジャイラ東18海里でタンカーが未確認の飛翔体を受けて火災が起きたが消火され、乗組員は全員無事と報告した。警報232はディバ東15海里で錨泊中のタンカーが飛翔体を受けたとし、警報233はフジャイラ東10海里で錨泊中のタンカーの事案を攻撃に再分類して乗組員3人が病院へ搬送されたとする。3件とも公式の本文に発生時刻・船名・攻撃主体の記載はない。gCaptain（Reuters配信）は18海里東の被弾と10海里東の別の事案を伝えるが、船名・攻撃主体は書いていない。",
+      "sourceLabel": "UKMTO公式（12/6 07:25 JST 取得）・gCaptain（Reuters配信・12/5）",
+      "date": "2026年12月5日（現地）",
+      "label": "海上",
+      "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
+      "isLatest": true
+    },
+    {
+      "id": "latest-f16-1204",
+      "title": "米F-16がホルムズ海峡付近で墜落、パイロットは救助——CENTCOMは原因を調査中、イランは友軍誤射と主張",
+      "body": "Al Jazeera（12/5）は、CENTCOMが12/4にオマーン沿岸付近での緊急脱出のあとパイロットを救助したと述べ、原因は調査中だと伝える。国防総省筋を引いた報道は友軍誤射説、CBSは地対空ミサイル説を伝え、イラン軍は別の米F-16が撃ったと主張した（Mehr通信は先に防空が撃墜したと報じたあと取り消した）。トランプ氏は被弾か機体の不具合か正確には分からないと述べた。",
+      "sourceLabel": "Al Jazeera（12/5）",
+      "date": "2026年12月4日（現地）",
+      "label": "軍事",
+      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
+      "isLatest": false
+    },
+    {
+      "id": "latest-farasan-1205",
+      "title": "フーシ派がサウジ紅海のファラサン諸島の港を弾道ミサイルで攻撃——連合軍は「被害は限定的・死傷者なし」",
+      "body": "Al Jazeera（12/5）は、サウジ主導の連合軍の発表として、フーシ派がファラサン諸島の港の浮き桟橋を弾道ミサイルで攻撃し、被害は限定的で死傷者はいないと報じる。連合軍は発電所への攻撃の試みも阻止したと発表した。フーシ派は諸島の各所に大きな被害を与えたと主張したが、独立した確認はない。",
+      "sourceLabel": "Al Jazeera（12/5）",
+      "date": "2026年12月5日（現地）",
+      "label": "攻撃",
+      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+      "isLatest": false
+    },
     {
       "id": "latest-ukmto230-1204",
       "title": "UKMTO警報230：フジャイラ東9海里でタンカー火災・乗組員負傷——のちに飛翔体による攻撃に再分類",
@@ -10,40 +40,36 @@
       "date": "2026年12月4日（現地）",
       "label": "海上",
       "url": "https://www.arabnews.com/middle-east/several-wounded-after-oil-tanker-catches-fire-off-uaes-fujairah-3015211",
-      "isLatest": true
-    },
-    {
-      "id": "latest-irgc-mine-1204",
-      "title": "IRGC「12/4にもタンカー3隻が機雷に触れた」と主張——船名なし・独立した確認なし",
-      "body": "Rudaw（12/4）は、IRGC海軍が一晩のうちにタンカー3隻が機雷に触れたと述べ、うち2件はオマーンのKhasab港の北、3件目はムサンダム半島沖で、同行の2隻は通航をあきらめたと伝える（情報源はTasnim）。船名はなく、独立した確認はない。UKMTO公式に機雷接触に対応する警報はない。",
-      "sourceLabel": "Rudaw（12/4）",
-      "date": "2026年12月4日（現地）",
-      "label": "海上",
-      "url": "https://www.rudaw.net/english/categories/middleeast/1080453",
-      "isLatest": false
-    },
-    {
-      "id": "latest-centcom-drone-1203",
-      "title": "米軍、機雷を敷設しようとしたイランの無人艇をまた破壊——CENTCOMが12/3の事案を発表",
-      "body": "Maritime Executive（12/4）は、CENTCOMがXで、12/3にホルムズ海峡で機雷を敷設しようとしたイランの無人艇を米軍機が破壊したと発表したと伝える。同種の事案は11/29にもCENTCOMが報告していた。CENTCOM公式の原文は未確認。",
-      "sourceLabel": "Maritime Executive（12/4）",
-      "date": "2026年12月3日（現地）",
-      "label": "軍事",
-      "url": "https://maritime-executive.com/article/u-s-destroys-second-iranian-mine-laying-sea-drone-this-week",
-      "isLatest": false
-    },
-    {
-      "id": "latest-oil-1204",
-      "title": "原油は12/4に2日続落——ブレント2月物91.63ドル・WTI1月物83.15ドル",
-      "body": "Rigzone（Bloomberg配信・12/4）は、ブレント2月物が1.4%下げて91.63ドル、WTI1月物が1.4%下げて83.15ドルで清算したと伝える。Newsquawkの「CRUDE WRAP」も同じ清算値を示し、週の最終セッションは主にAI関連のリスク回避で下げたとする。",
-      "sourceLabel": "Newsquawk（12/4）・Rigzone（Bloomberg配信・12/4）",
-      "date": "2026年12月4日（米国時間）",
-      "label": "原油・市場",
-      "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-121-lower-at-8315bbl",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-gcaptain-fujairah-1205",
+      "titleJa": "【gCaptain】フジャイラ東でタンカーが飛翔体を受け火災・乗組員は全員無事——UKMTOは別に錨泊中の事案も報告",
+      "titleEn": "gCaptain (Dec 5): Tanker Struck By Unidentified Projectile Off UAE",
+      "title": "【gCaptain】フジャイラ東でタンカーが飛翔体を受け火災・乗組員は全員無事——UKMTOは別に錨泊中の事案も報告",
+      "country": "アメリカ",
+      "media": "gCaptain",
+      "source": "gCaptain",
+      "date": "2026年12月5日（現地）",
+      "summary": "gCaptain（アメリカの海事専門媒体。Reuters配信）は、UAEのフジャイラ東18海里でタンカーが未確認の飛翔体を受けて火災が起きたが消火され、乗組員は全員無事とUKMTOが述べたと伝える。のちにUKMTOは、フジャイラ東10海里の錨泊中のタンカーの別の事案を報告した。船名・攻撃主体は書かれていない。",
+      "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
+      "isLatest": true
+    },
+    {
+      "id": "osint-aljazeera-f16-1205",
+      "titleJa": "【Al Jazeera】ホルムズ海峡付近で米F-16が墜落——開戦後の米航空機の喪失・損傷は少なくとも82機",
+      "titleEn": "Al Jazeera (Dec 5): As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "title": "【Al Jazeera】ホルムズ海峡付近で米F-16が墜落——開戦後の米航空機の喪失・損傷は少なくとも82機",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年12月5日（現地）",
+      "summary": "Al Jazeera（カタール）は、CENTCOMがパイロットを救助し原因は調査中と述べたこと、友軍誤射説・地対空ミサイル説・イランの主張が併存することを伝える。開戦後に失われたか損傷した米航空機は少なくとも82機（議会調査局の10月時点81機にこの機を加えた記事の計算。大半は無人機）と書く。",
+      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
+      "isLatest": false
+    },
     {
       "id": "osint-arabnews-fujairah-1204",
       "titleJa": "【Arab News】フジャイラ沖でタンカー火災、乗組員数人が負傷——UKMTOは飛翔体による攻撃に再分類",
@@ -55,7 +81,7 @@
       "date": "2026年12月4日（現地）",
       "summary": "Arab News（サウジアラビア）は、パナマ籍の石油タンカーがフジャイラ沖で錨泊中に機関室から出火し、警備会社Vanguardの情報として乗組員3人が負傷・避難したと伝える。船名の記載はなく、UKMTOは飛翔体による攻撃に再分類した。",
       "url": "https://www.arabnews.com/middle-east/several-wounded-after-oil-tanker-catches-fire-off-uaes-fujairah-3015211",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-aljazeera-riyadh-1203",
@@ -2792,6 +2818,41 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月6日",
+      "items": [
+        {
+          "id": "latest-irgc-mine-1204",
+          "title": "IRGC「12/4にもタンカー3隻が機雷に触れた」と主張——船名なし・独立した確認なし",
+          "body": "Rudaw（12/4）は、IRGC海軍が一晩のうちにタンカー3隻が機雷に触れたと述べ、うち2件はオマーンのKhasab港の北、3件目はムサンダム半島沖で、同行の2隻は通航をあきらめたと伝える（情報源はTasnim）。船名はなく、独立した確認はない。UKMTO公式に機雷接触に対応する警報はない。",
+          "sourceLabel": "Rudaw（12/4）",
+          "date": "2026年12月4日（現地）",
+          "label": "海上",
+          "url": "https://www.rudaw.net/english/categories/middleeast/1080453",
+          "isLatest": false
+        },
+        {
+          "id": "latest-centcom-drone-1203",
+          "title": "米軍、機雷を敷設しようとしたイランの無人艇をまた破壊——CENTCOMが12/3の事案を発表",
+          "body": "Maritime Executive（12/4）は、CENTCOMがXで、12/3にホルムズ海峡で機雷を敷設しようとしたイランの無人艇を米軍機が破壊したと発表したと伝える。同種の事案は11/29にもCENTCOMが報告していた。CENTCOM公式の原文は未確認。",
+          "sourceLabel": "Maritime Executive（12/4）",
+          "date": "2026年12月3日（現地）",
+          "label": "軍事",
+          "url": "https://maritime-executive.com/article/u-s-destroys-second-iranian-mine-laying-sea-drone-this-week",
+          "isLatest": false
+        },
+        {
+          "id": "latest-oil-1204",
+          "title": "原油は12/4に2日続落——ブレント2月物91.63ドル・WTI1月物83.15ドル",
+          "body": "Rigzone（Bloomberg配信・12/4）は、ブレント2月物が1.4%下げて91.63ドル、WTI1月物が1.4%下げて83.15ドルで清算したと伝える。Newsquawkの「CRUDE WRAP」も同じ清算値を示し、週の最終セッションは主にAI関連のリスク回避で下げたとする。",
+          "sourceLabel": "Newsquawk（12/4）・Rigzone（Bloomberg配信・12/4）",
+          "date": "2026年12月4日（米国時間）",
+          "label": "原油・市場",
+          "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-121-lower-at-8315bbl",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月5日",
       "items": [

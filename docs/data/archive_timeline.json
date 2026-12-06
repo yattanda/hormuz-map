@@ -4535,6 +4535,24 @@
           "sourceLabel": "Al Jazeera（12/5）"
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "2026/12/07 07:42",
+      "blockadeDay": 283,
+      "summary": "【重大更新】前回分の裏取り：継続7件（警報205〜230の攻撃主体・船名・発生時刻〈警報234も同様〉、IRGCの機雷等の主張の裏付け〈12/6のイラン陸軍の主張と12/5の「5隻」の主張も独立した確認なし〉、警報224と貨物船の関係、ラス・タヌラ・ホデイダ港の被害、イエメン政府軍の主張〈12/5の553作戦・121人の主張も当事者のみ〉、サウジ南部の死者数、ガリバフ氏の12/1の発言の原文。UKMTO公式の取得・RSS・主要媒体の検索を試したが新しい資料なし）・打ち切り1件（Kharg島の船団・発生から14日・新しい資料なし）・CENTCOMが12/6にオマーン湾でアンゴラ籍タンカーM/T Fogasを米軍機で無力化したと発表し、7月以降の転進は166隻・無力化は7隻とした（乗組員に負傷者の報告なし・CENTCOM原文は未確認・Tribune India〈ANI配信〉）・UKMTO公式が警報234を出し、12/6にコルファカン東13海里で錨泊中のタンカーが未確認の飛翔体を受け、乗組員は全員無事（公式の本文に発生時刻・船名・攻撃主体の記載なし・UKMTO公式・Arab News）・UKMTOは番号のない警報でオマーン湾のLPGタンカーと軍の事案も出した（船名・軍の国籍・内容は不明でFogasとの関係も不明・UKMTO公式）・イラン陸軍とIRGCが12/6、タンカーが機雷に触れて炎上したと主張（船名なし・独立した確認なし・Arab News）・サウジ連合軍が、フーシ派が12/6にファラサン島の発電所を攻撃し負傷者はいないと発表し、リヤド向けのドローンも破壊したとした（Jerusalem Post）・F-16の墜落をCENTCOMが友軍の誤射の可能性としたとの報はinvestingLiveのみで原文は未確認・リヤドのタワーへのドローン攻撃の報は主要媒体の記事は未確認・原油は12/4終値のまま（週明けの米国取引は未開始・ブレント2月物91.63ドル・WTI1月物83.15ドルをYahoo Finance〈NYMEXのデータ〉・Xinhua・Rigzone〈Bloomberg配信〉で確認）・UKMTO公式に番号なしの警報以降の新しい警報なし（12/7 07:22 JST取得・最新は警報234）・通航はPortWatchで新しい週次の値なし（札は前回のまま）・危機283日目・ニュース更新・現地メディア視点を更新・ルート表（旧ルート）更新・地図の軍事レイヤーを見直し（封鎖・監視・機雷の説明を更新）",
+      "relatedNews": [
+        {
+          "title": "CENTCOM、アンゴラ籍タンカーFogasをオマーン湾で無力化——7月以降の転進は166隻",
+          "url": "https://www.tribuneindia.com/news/angola-tanker/us-disables-angola-flagged-tanker-in-gulf-of-oman-over-iran-blockade-breach-166-vessels-redirected-since-july-centcom",
+          "sourceLabel": "Tribune India（ANI配信・12/7）"
+        },
+        {
+          "title": "UKMTO警報234：コルファカン東13海里で錨泊中のタンカーが被弾——乗組員は全員無事",
+          "url": "https://www.arabnews.com/middle-east/unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451",
+          "sourceLabel": "UKMTO公式（12/7 07:22 JST 取得）・Arab News（12/6）"
+        }
+      ]
     }
   ]
 }

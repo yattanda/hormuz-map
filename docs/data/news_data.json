@@ -1,7 +1,27 @@
 {
-  "updated": "2026年12月6日 07:34 日本時間JST",
+  "updated": "2026年12月7日 07:42 日本時間JST",
   "staleNotice": "",
   "latest": [
+    {
+      "id": "latest-fogas-1206",
+      "title": "CENTCOM、アンゴラ籍タンカーFogasをオマーン湾で無力化——7月以降の転進は166隻",
+      "body": "Tribune India（ANI配信・12/7）は、CENTCOMが12/6、オマーン湾で米軍機が精密誘導弾を使い、M/T Fogasと特定したアンゴラ籍の商業タンカーを無力化したと発表し、乗組員に負傷者は報告されていないと伝える。同記事はCENTCOMの発表として、7月以降に商船166隻を転進させ、指示に従わなかった7隻を無力化したとも書く。CENTCOMの原文ページは開けず、原文は未確認。",
+      "sourceLabel": "Tribune India（ANI配信・12/7）",
+      "date": "2026年12月6日（現地）",
+      "label": "海上",
+      "url": "https://www.tribuneindia.com/news/angola-tanker/us-disables-angola-flagged-tanker-in-gulf-of-oman-over-iran-blockade-breach-166-vessels-redirected-since-july-centcom",
+      "isLatest": true
+    },
+    {
+      "id": "latest-ukmto234-1206",
+      "title": "UKMTO警報234：コルファカン東13海里で錨泊中のタンカーが被弾——乗組員は全員無事",
+      "body": "UKMTO公式の警報234（Attack）は、UAEのコルファカン東13海里で錨泊中のタンカーが未確認の飛翔体を受け、乗組員は全員無事で環境への影響は報告されていないと伝える。公式の本文に発生時刻・船名・攻撃主体の記載はない。Arab News（12/6）も同旨を伝える。12/5の警報231〜233とは別の事案。",
+      "sourceLabel": "UKMTO公式（12/7 07:22 JST 取得）・Arab News（12/6）",
+      "date": "2026年12月6日（現地）",
+      "label": "海上",
+      "url": "https://www.arabnews.com/middle-east/unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451",
+      "isLatest": false
+    },
     {
       "id": "latest-ukmto231-233-1205",
       "title": "UKMTO警報231〜233：フジャイラ東とディバ東でタンカー3件が被弾——233は乗組員3人が病院へ",
@@ -10,7 +30,7 @@
       "date": "2026年12月5日（現地）",
       "label": "海上",
       "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "latest-f16-1204",
@@ -21,29 +41,35 @@
       "label": "軍事",
       "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
       "isLatest": false
-    },
-    {
-      "id": "latest-farasan-1205",
-      "title": "フーシ派がサウジ紅海のファラサン諸島の港を弾道ミサイルで攻撃——連合軍は「被害は限定的・死傷者なし」",
-      "body": "Al Jazeera（12/5）は、サウジ主導の連合軍の発表として、フーシ派がファラサン諸島の港の浮き桟橋を弾道ミサイルで攻撃し、被害は限定的で死傷者はいないと報じる。連合軍は発電所への攻撃の試みも阻止したと発表した。フーシ派は諸島の各所に大きな被害を与えたと主張したが、独立した確認はない。",
-      "sourceLabel": "Al Jazeera（12/5）",
-      "date": "2026年12月5日（現地）",
-      "label": "攻撃",
-      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
-      "isLatest": false
-    },
-    {
-      "id": "latest-ukmto230-1204",
-      "title": "UKMTO警報230：フジャイラ東9海里でタンカー火災・乗組員負傷——のちに飛翔体による攻撃に再分類",
-      "body": "UKMTO公式の警報230は12/4 12:52 UTCの発行で、UAEのフジャイラ東9海里でタンカーの機関室から出火して乗組員に負傷者が出たと報告し、のちに未確認の飛翔体による火災として攻撃に再分類した。公式の本文に発生時刻・船名・負傷者数の記載はない。Arab Newsは、パナマ籍のタンカーが錨泊中に出火し、警備会社の情報で3人が負傷したと伝える。攻撃主体は不明。",
-      "sourceLabel": "UKMTO公式（12/5 07:24 JST 取得）・Arab News（12/4）",
-      "date": "2026年12月4日（現地）",
-      "label": "海上",
-      "url": "https://www.arabnews.com/middle-east/several-wounded-after-oil-tanker-catches-fire-off-uaes-fujairah-3015211",
-      "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-jpost-drone-1206",
+      "titleJa": "【Jerusalem Post】サウジ連合軍「リヤド向けのフーシ派のドローンを破壊」——UKMTOのコルファカン東の報告も",
+      "titleEn": "Jerusalem Post (Dec 6): Saudi Arabia says it destroyed drone launched by Yemen's Houthis towards Riyadh",
+      "title": "【Jerusalem Post】サウジ連合軍「リヤド向けのフーシ派のドローンを破壊」——UKMTOのコルファカン東の報告も",
+      "country": "イスラエル",
+      "media": "Jerusalem Post",
+      "source": "Jerusalem Post",
+      "date": "2026年12月6日（現地）",
+      "summary": "Jerusalem Post（イスラエルの英字紙）は、サウジ主導の連合軍が日曜（12/6）、フーシ派がリヤド地域に向けて発射したドローンを破壊したと発表したと伝える。同記事はUKMTOの報告として、コルファカン東13海里で錨泊中のタンカーが未確認の飛翔体を受け、乗組員は全員無事で環境への影響は報告されていないとも書く。",
+      "url": "https://www.jpost.com/middle-east/article-917237",
+      "isLatest": true
+    },
+    {
+      "id": "osint-arabnews-mines-1206",
+      "titleJa": "【Arab News】イラン陸軍・IRGC「タンカーが機雷に触れて炎上」と主張——船名なし・独立した確認なし",
+      "titleEn": "Arab News (Dec 6): Iran says two tankers on fire after hitting mines in Hormuz",
+      "title": "【Arab News】イラン陸軍・IRGC「タンカーが機雷に触れて炎上」と主張——船名なし・独立した確認なし",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年12月6日（現地）",
+      "summary": "Arab News（サウジアラビアの英字紙）は、イラン陸軍が、タンカーがオマーン海の西部の制限区域で機雷に触れて炎上し停止したと述べ、IRGCが別に、海峡の東部区域でタンカーが機雷に触れて大爆発を起こし炎上したと述べたと伝える。記事は主張を独立に確認したとは述べておらず、船名は示されていない。同記事はUKMTOの報告として、コルファカン東13海里で錨泊中のタンカーが未確認の飛翔体を受け、乗組員は全員無事と書く。",
+      "url": "https://www.arabnews.com/middle-east/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz-3015451",
+      "isLatest": false
+    },
     {
       "id": "osint-gcaptain-fujairah-1205",
       "titleJa": "【gCaptain】フジャイラ東でタンカーが飛翔体を受け火災・乗組員は全員無事——UKMTOは別に錨泊中の事案も報告",
@@ -55,7 +81,7 @@
       "date": "2026年12月5日（現地）",
       "summary": "gCaptain（アメリカの海事専門媒体。Reuters配信）は、UAEのフジャイラ東18海里でタンカーが未確認の飛翔体を受けて火災が起きたが消火され、乗組員は全員無事とUKMTOが述べたと伝える。のちにUKMTOは、フジャイラ東10海里の錨泊中のタンカーの別の事案を報告した。船名・攻撃主体は書かれていない。",
       "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-aljazeera-f16-1205",
@@ -2818,6 +2844,31 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月7日",
+      "items": [
+        {
+          "id": "latest-farasan-1205",
+          "title": "フーシ派がサウジ紅海のファラサン諸島の港を弾道ミサイルで攻撃——連合軍は「被害は限定的・死傷者なし」",
+          "body": "Al Jazeera（12/5）は、サウジ主導の連合軍の発表として、フーシ派がファラサン諸島の港の浮き桟橋を弾道ミサイルで攻撃し、被害は限定的で死傷者はいないと報じる。連合軍は発電所への攻撃の試みも阻止したと発表した。フーシ派は諸島の各所に大きな被害を与えたと主張したが、独立した確認はない。",
+          "sourceLabel": "Al Jazeera（12/5）",
+          "date": "2026年12月5日（現地）",
+          "label": "攻撃",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+          "isLatest": false
+        },
+        {
+          "id": "latest-ukmto230-1204",
+          "title": "UKMTO警報230：フジャイラ東9海里でタンカー火災・乗組員負傷——のちに飛翔体による攻撃に再分類",
+          "body": "UKMTO公式の警報230は12/4 12:52 UTCの発行で、UAEのフジャイラ東9海里でタンカーの機関室から出火して乗組員に負傷者が出たと報告し、のちに未確認の飛翔体による火災として攻撃に再分類した。公式の本文に発生時刻・船名・負傷者数の記載はない。Arab Newsは、パナマ籍のタンカーが錨泊中に出火し、警備会社の情報で3人が負傷したと伝える。攻撃主体は不明。",
+          "sourceLabel": "UKMTO公式（12/5 07:24 JST 取得）・Arab News（12/4）",
+          "date": "2026年12月4日（現地）",
+          "label": "海上",
+          "url": "https://www.arabnews.com/middle-east/several-wounded-after-oil-tanker-catches-fire-off-uaes-fujairah-3015211",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月6日",
       "items": [

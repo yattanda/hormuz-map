@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "checked": "2026-12-06",
+  "updated": "2026-12-07",
+  "checked": "2026-12-07",
   "comment": "地図の艦隊・港・海域の説明。日次更新で毎回見直す（daily-site-update スキル「地図の軍事レイヤー」）。checked は見直した日、updated は本文を変えた日。艦艇の位置と海域の範囲は公表されていないため座標は目安で、日次では id・type・emoji・座標・色を変えず、印の追加・削除もしない。",
   "fleets": [
     {
@@ -126,9 +126,9 @@
           56.6
         ]
       ],
-      "detail": "米中央軍（CENTCOM）が4/13に発動し、7/14に再発効させた対イラン海上封鎖の、おおよその実施海域（ホルムズ海峡〜オマーン湾）。国籍を問わず、イランの港に出入りする船が対象と説明されている（ケイン統合参謀本部議長・4/24）。境界は公表されておらず、図は目安。11/18の通知で、洋上の積み替えで貨物を受けた船も封鎖回避とみなし得ると示した（gCaptain）。CENTCOMは11/27、再開後に指示に従って進路を変えた商船は158隻、航行不能にした船は6隻と発表し（Maritime Executive・AP）、12/3時点では引き返させた商船を163隻と述べた（Middle East Eye・Iran International。CENTCOM公式の原文は未確認）。",
-      "source": "CENTCOM（10/10）・AP（PBS転載・11/27）・Maritime Executive（11/27）・Arab News（11/8）・Reuters（4/24・Marine Insight 掲載）・gCaptain（11/18）・CNBC（11/28）・Middle East Eye（12/3）・Iran International（12/3）",
-      "updated": "2026-12-04"
+      "detail": "米中央軍（CENTCOM）が4/13に発動し、7/14に再発効させた対イラン海上封鎖の、おおよその実施海域（ホルムズ海峡〜オマーン湾）。国籍を問わず、イランの港に出入りする船が対象と説明されている（ケイン統合参謀本部議長・4/24）。境界は公表されておらず、図は目安。11/18の通知で、洋上の積み替えで貨物を受けた船も封鎖回避とみなし得ると示した（gCaptain）。CENTCOMは12/6、7月以降に商船166隻を転進させ、指示に従わなかった7隻を無力化したと述べた（Tribune India〈ANI配信〉。CENTCOM公式の原文は未確認。12/3時点の転進は163隻）。",
+      "source": "CENTCOM（10/10）・Arab News（11/8）・Reuters（4/24・Marine Insight 掲載）・gCaptain（11/18）・CNBC（11/28）・Middle East Eye（12/3）・Iran International（12/3）・Tribune India（ANI配信・12/7）",
+      "updated": "2026-12-07"
     },
     {
       "id": "hormuz-surveillance-zone",
@@ -198,9 +198,9 @@
           56.5
         ]
       ],
-      "detail": "オマーン湾からアラビア海北部にかけての海域。4/24、ヘグセス国防長官は封鎖が世界規模に広がっていると述べ、ケイン統合参謀本部議長は太平洋・インド洋でもイランの船を阻止すると説明した。9/5には、CENTCOMがオマーン湾でイランのタンカー1隻を破壊したと発表した。11/26には、オマーン湾でバンダルアッバスを出たパラオ籍のばら積み船M/V Pacific Archerが、米軍機の精密誘導弾で航行不能にされた（CENTCOM発表・AP 11/27）。12/5には、UKMTO公式が、オマーン湾のフジャイラ東・ディバ東でタンカー3件の被弾（警報231〜233）を報告した（攻撃主体は不明）。境界は公表されておらず、図は目安。",
-      "source": "Reuters（4/24・Marine Insight 掲載）・CENTCOM（9/5）・AP（PBS転載・11/27）・UKMTO公式（12/6取得）",
-      "updated": "2026-12-06"
+      "detail": "オマーン湾からアラビア海北部にかけての海域。11/26には、オマーン湾でバンダルアッバスを出たパラオ籍のばら積み船M/V Pacific Archerが、米軍機の精密誘導弾で航行不能にされた（CENTCOM発表・AP 11/27）。12/5〜6には、UKMTO公式が、オマーン湾のフジャイラ東・ディバ東・コルファカン東でのタンカーの被弾（警報231〜234）を報告した（攻撃主体は不明）。12/6、CENTCOMはオマーン湾でアンゴラ籍のタンカーM/T Fogasを米軍機で無力化したと発表した（Tribune India〈ANI配信〉。CENTCOM原文は未確認）。境界は公表されておらず、図は目安。",
+      "source": "AP（PBS転載・11/27）・UKMTO公式（12/7取得）・Tribune India（ANI配信・12/7）",
+      "updated": "2026-12-07"
     },
     {
       "id": "mine-warning-zone",
@@ -238,9 +238,9 @@
           56.8
         ]
       ],
-      "detail": "ララク島の周辺。イランが敷設したとされる機雷は位置不明と報じられ、米中央軍は主要航路の機雷は除去済みと述べた（Fox News 10/29）。イラン側は10/9以降、12/4にも機雷接触を主張し続けるが、船名は示されず独立した確認はない（Arab News・UPI・Rudaw）。12/5にはIRGCが「5隻で爆発・火災」と主張したが二次的な媒体のみで確認はない（Apa.az）。CENTCOMは12/3にも、機雷を敷設しようとしたイランの無人水上艇を破壊したと発表した（Maritime Executive 12/4）。UKMTO警報214〜216・218〜223・226〜228・230〜232の原因は「unknown projectile」。図は警戒の目安で、機雷の位置ではない。",
-      "source": "BBC News（8/26）・Al Jazeera（10/17・10/22）・Fox News（10/29）・Gulf News（10/30・11/9）・AFP配信（Kashmir Reader 11/9）・Reuters配信（Jerusalem Post 11/8）・Arab News（11/10）・gCaptain（Reuters配信・11/13）・Arab News（AFP配信・11/14）・Gulf News（11/15）・Arab News（Reuters配信・11/15）・Arab News（11/16）・dpa（Yahoo 11/18）・Anadolu（11/20）・Al Jazeera（11/21）・The National（11/21）・Middle East Monitor（11/22）・Caspian Post・Operativ MM（11/23〜24）・Middle East Eye（11/24）・Arab News（11/26）・UKMTO公式（11/27取得）・AP配信（Asharq Al-Awsat 11/27）・IANS配信（National Herald 11/28）・Tasnim（11/29）・Anadolu（11/30）・Asharq Al-Awsat（11/29）・gCaptain（11/30）・Marine Log（11/30）・Arab News・Middle East Eye・UPI（12/1）・UKMTO公式（12/2取得）・Maritime Executive（12/4）・Apa.az（12/5〜6）",
-      "updated": "2026-12-06"
+      "detail": "ララク島の周辺。イランが敷設したとされる機雷は位置不明と報じられ、米中央軍は主要航路の機雷は除去済みと述べた（Fox News 10/29）。イラン側は12/6にも機雷接触を主張し続けるが、船名は示されず独立した確認はない（Arab News）。12/5にはIRGCが「5隻で爆発・火災」と主張したが二次的な媒体のみで確認はない（Apa.az）。CENTCOMは12/3にも、機雷を敷設しようとしたイランの無人水上艇を破壊したと発表した（Maritime Executive 12/4）。UKMTO警報214〜216・218〜223・226〜228・230〜234の原因は「unknown projectile」。図は警戒の目安で、機雷の位置ではない。",
+      "source": "BBC News（8/26）・Al Jazeera（10/17・10/22）・Fox News（10/29）・Gulf News（10/30・11/9）・AFP配信（Kashmir Reader 11/9）・Reuters配信（Jerusalem Post 11/8）・Arab News（11/10）・gCaptain（Reuters配信・11/13）・Arab News（AFP配信・11/14）・Gulf News（11/15）・Arab News（Reuters配信・11/15）・Arab News（11/16）・dpa（Yahoo 11/18）・Anadolu（11/20）・Al Jazeera（11/21）・The National（11/21）・Middle East Monitor（11/22）・Caspian Post・Operativ MM（11/23〜24）・Middle East Eye（11/24）・Arab News（11/26）・UKMTO公式（11/27取得）・AP配信（Asharq Al-Awsat 11/27）・IANS配信（National Herald 11/28）・Tasnim（11/29）・Anadolu（11/30）・Asharq Al-Awsat（11/29）・gCaptain（11/30）・Marine Log（11/30）・Arab News・Middle East Eye・UPI（12/1）・UKMTO公式（12/2取得）・Maritime Executive（12/4）・Apa.az（12/5〜6）・Arab News（12/6）",
+      "updated": "2026-12-07"
     }
   ]
 }

@@ -4553,6 +4553,34 @@
           "sourceLabel": "UKMTO公式（12/7 07:22 JST 取得）・Arab News（12/6）"
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "2026/12/08 08:04",
+      "blockadeDay": 284,
+      "summary": "【重大更新】前回分の裏取り：解消3件（F-16の墜落原因〈CENTCOMが別の米機の誤った照準と予備評価・gCaptainが伝える・CENTCOM原文は未確認〉、リヤドのタワーへのドローン攻撃〈AFP配信・Al-Monitor〉、12/7の原油終値〈Rigzone・Reuters〉）・継続8件（警報205〜230の攻撃主体・船名・発生時刻〈警報234・236・237も同様〉、IRGCの機雷等の主張の裏付け〈12/7の3〜4隻の主張も独立した確認なし〉、警報224と貨物船の関係、ラス・タヌラ・ホデイダ港の被害、イエメン政府軍の主張〈12/7の507回・92人の主張も当事者のみ〉、サウジ南部の死者数、ガリバフ氏の12/1の発言の原文、Fogasの原文と番号なしの警報の関係〈Marine Insightに関係の記載なし〉。UKMTO公式の取得・RSS・主要媒体の検索を試したが新しい資料なし）・UKMTO公式が警報236・237を出し、236は12/7 09:15 UTCに海峡内でタンカーが飛翔体を受け船体の損傷の報告なし、237はKhasab北東9海里で出る向きのLNGタンカーが被弾して火災が未鎮火で乗組員は無事（公式の本文に237の発生時刻・両警報の船名・攻撃主体の記載なし・Anadoluは237の被弾を16:32 GMTと伝える・UKMTO公式・gCaptain）・IRGCは12/7、タンカー3隻が機雷に触れて炎上したと主張し、Times of Israelは計4隻と伝えた（船名なし・独立した確認なし・UKMTOの警報は飛翔体で機雷とせず対応は不明・Arab News）・CENTCOMはF-16の墜落を別の米機の誤った照準と予備評価した（gCaptain・原文は未確認）・フーシ派が12/6にリヤドのAl Faisaliah Towerをドローンで攻撃し負傷者はいない（AFP配信・Al-Monitor）・イエメン政府軍が12/7に24時間で507回の攻撃・92人殺傷と主張（Arab News・当事者のみ）・原油は12/7終値でブレント2月物89.89ドル・WTI1月物81.59ドルと3日続落（Rigzone〈Bloomberg配信〉・Reuters〈Investing.com掲載〉）・UKMTO公式に警報237以降の新しい警報なし（12/8 07:53 JST取得・最新は警報237）・通航はPortWatchで新しい週次の値なし（札は前回のまま）・危機284日目・ニュース更新・現地メディア視点を更新・ルート表（旧ルート）更新・地図の軍事レイヤーを見直し（監視・機雷の説明を更新）",
+      "relatedNews": [
+        {
+          "title": "UKMTO警報237：Khasab北東で出る向きのLNGタンカーが被弾・火災は未鎮火——警報236も海峡内でタンカーが被弾",
+          "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+          "sourceLabel": "gCaptain（12/8）・UKMTO公式"
+        },
+        {
+          "title": "IRGC「タンカー3隻が機雷に触れて炎上」と主張——Times of Israelは計4隻と伝える・船名なし・独立した確認なし",
+          "url": "https://www.arabnews.com/middle-east/iran-says-oil-tanker-hit-mine-in-hormuz-ukmto-reports-tanker-struck-by-unknown-projectile-3015566",
+          "sourceLabel": "Arab News（12/7〜8）"
+        },
+        {
+          "title": "CENTCOM、F-16の墜落は別の米機の誤った照準による予備評価——gCaptainが伝える・原文は未確認",
+          "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+          "sourceLabel": "gCaptain（12/7〜8）"
+        },
+        {
+          "title": "フーシ派がリヤドのAl Faisaliah Towerをドローンで攻撃——負傷者なし・フーシ派側は12/7の連合の空爆で9人死亡と主張",
+          "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+          "sourceLabel": "Al-Monitor（12/7〜8）"
+        }
+      ]
     }
   ]
 }

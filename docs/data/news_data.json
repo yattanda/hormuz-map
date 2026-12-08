@@ -1,7 +1,27 @@
 {
-  "updated": "2026年12月8日 08:04 日本時間JST",
+  "updated": "2026年12月9日 07:41 日本時間JST",
   "staleNotice": "",
   "latest": [
+    {
+      "id": "latest-qatar-umm-slal-1208",
+      "title": "カタール「LNG船Umm Slalへの攻撃はイラン」と非難——UAEも非難・UKMTO警報237との対応は明記なし",
+      "body": "Al-Monitor（12/8）は、カタールが12/8（火）、同国のLNG船への攻撃をイランによるものと非難したと伝える。船はNakilat所有のUmm Slalで、攻撃は12/7（月）。Nakilatは、乗組員に負傷はなく船体に損傷があると述べた。Gulf News（12/8）は、UAE外務省も「hostile Iranian attack」を非難したと伝える。位置は、Al-Monitorが「Strait of Hormuz」、Gulf Newsが「Arabian Gulf」と書き、UKMTO警報237との対応を明記した記事は確認できない。",
+      "sourceLabel": "Al-Monitor（12/8）・Gulf News（12/8）",
+      "date": "2026年12月8日（現地）",
+      "label": "海上",
+      "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag",
+      "isLatest": true
+    },
+    {
+      "id": "latest-ukmto238-1208",
+      "title": "UKMTO警報238：アデン湾で小型船が貨物船に発砲——乗組員は無事・被害の報告なし",
+      "body": "UKMTO公式の警報238は、12/8 05:40 UTCにイエメンのNishtun南東103海里で、赤い小型船（6人乗り）が貨物船に近づいて発砲し、船の武装警備チームの応射を受けて北へ去ったと船長が報告したとする。乗組員は全員無事で被害の報告はない。ホルムズ海峡の外の事案で、攻撃主体は公式の本文に記載がない。",
+      "sourceLabel": "UKMTO公式（12/9 07:35 JST 取得）",
+      "date": "2026年12月8日（現地）",
+      "label": "海上",
+      "url": "https://www.ukmto.org/recent-incidents",
+      "isLatest": false
+    },
     {
       "id": "latest-lng-0807",
       "title": "UKMTO警報237：Khasab北東で出る向きのLNGタンカーが被弾・火災は未鎮火——警報236も海峡内でタンカーが被弾",
@@ -10,7 +30,7 @@
       "date": "2026年12月7日（現地）",
       "label": "海上",
       "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "latest-irgc-mines-1207",
@@ -21,29 +41,35 @@
       "label": "海上",
       "url": "https://www.arabnews.com/middle-east/iran-says-oil-tanker-hit-mine-in-hormuz-ukmto-reports-tanker-struck-by-unknown-projectile-3015566",
       "isLatest": false
-    },
-    {
-      "id": "latest-f16-1207",
-      "title": "CENTCOM、F-16の墜落は別の米機の誤った照準による予備評価——gCaptainが伝える・原文は未確認",
-      "body": "gCaptain（12/7〜8）は、CENTCOMが12/4に失われたF-16について、予備評価で別の米機の誤った照準によるもので、イランの攻撃ではないとしたと伝える。同記事は、米軍が機雷を敷設しようとしたイランの無人艇をさらに1隻破壊したとも書く。CENTCOMの原文は未確認。",
-      "sourceLabel": "gCaptain（12/7〜8）",
-      "date": "2026年12月7日（現地）",
-      "label": "軍事",
-      "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
-      "isLatest": false
-    },
-    {
-      "id": "latest-riyadh-faisaliah-1206",
-      "title": "フーシ派がリヤドのAl Faisaliah Towerをドローンで攻撃——負傷者なし・フーシ派側は12/7の連合の空爆で9人死亡と主張",
-      "body": "Al-Monitor（12/7〜8）は、リヤドのAl Faisaliah Towerへのドローン攻撃で建物から煙が上がったと伝え、日曜（12/6）の2件の攻撃で負傷者の報告はないとする。フーシ派は報復の「精密な標的攻撃」と主張した。フーシ派側は12/7のサウジ主導連合の空爆で9人が死亡したと主張したが、他媒体は8人と伝え、連合は死者数を示していない。",
-      "sourceLabel": "Al-Monitor（12/7〜8）",
-      "date": "2026年12月6日（現地）",
-      "label": "攻撃",
-      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
-      "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-almonitor-qatar-1208",
+      "titleJa": "【Al-Monitor】カタール「LNG船Umm Slalへの攻撃はイラン」と非難——輸出の遅れも伝える",
+      "titleEn": "Al-Monitor (Dec 8): Qatar blames Iran for LNG tanker attack in Strait of Hormuz as exports lag",
+      "title": "【Al-Monitor】カタール「LNG船Umm Slalへの攻撃はイラン」と非難——輸出の遅れも伝える",
+      "country": "米国（中東報道）",
+      "media": "Al-Monitor",
+      "source": "Al-Monitor",
+      "date": "2026年12月8日（現地）",
+      "summary": "Al-Monitorは、カタールが12/8（火）、同国のLNG船Umm Slal（Nakilat所有）への12/7（月）の攻撃をイランによるものと非難したと伝える。Nakilatは、乗組員に負傷はなく船体に損傷があると述べ、カタール外務省はXで「深刻なエスカレーション」と述べた。記事の途中から有料部分で、続きは読めていない。",
+      "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag",
+      "isLatest": true
+    },
+    {
+      "id": "osint-arabnews-yemen1124-1208",
+      "titleJa": "【Arab News】イエメン政府軍「8戦線で1,124回の攻撃」と発表——数字は軍の自己申告",
+      "titleEn": "Arab News (Dec 8): Yemen's military carries out 1,124 strikes on Houthi positions",
+      "title": "【Arab News】イエメン政府軍「8戦線で1,124回の攻撃」と発表——数字は軍の自己申告",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年12月8日（現地）",
+      "summary": "Arab News（サウジアラビアの英字紙）は、イエメン政府軍が火曜（12/8）、タイズ・マリブ・ジャウフなど8つの戦線で、フーシ派に対し計1,124回の攻撃を行ったと軍報道官が声明で述べたと伝える（砲撃928・狙撃95・ドローン40・空爆34・ロケット27）。フーシ派の殺傷は249人とするが、作戦の期間は明記がなく、独立した検証もない。",
+      "url": "https://www.arabnews.com/middle-east/yemens-military-carries-out-1124-strikes-on-houthi-positions-3015687",
+      "isLatest": false
+    },
     {
       "id": "osint-arabnews-mines-1207",
       "titleJa": "【Arab News】イラン「海峡でタンカー3隻が炎上、機雷に触れた」と主張——UKMTOは別にタンカーが飛翔体を受けたと報告",
@@ -55,7 +81,7 @@
       "date": "2026年12月7日（現地）",
       "summary": "Arab News（サウジアラビアの英字紙）は、IRGCが「過去1時間」に海峡の海域で石油タンカー3隻が爆発と激しい火災に見舞われたと述べ、1隻は海峡の東部、2隻はGhanem島の西で機雷に触れたと主張したと伝える。同記事はUKMTOの報告として、別にタンカーが未確認の飛翔体を受けたとも書く。船名は示されておらず、独立した確認はない。",
       "url": "https://www.arabnews.com/middle-east/iran-says-oil-tanker-hit-mine-in-hormuz-ukmto-reports-tanker-struck-by-unknown-projectile-3015566",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-almonitor-riyadh-1206",
@@ -2883,6 +2909,31 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月9日",
+      "items": [
+        {
+          "id": "latest-f16-1207",
+          "title": "CENTCOM、F-16の墜落は別の米機の誤った照準による予備評価——gCaptainが伝える・原文は未確認",
+          "body": "gCaptain（12/7〜8）は、CENTCOMが12/4に失われたF-16について、予備評価で別の米機の誤った照準によるもので、イランの攻撃ではないとしたと伝える。同記事は、米軍が機雷を敷設しようとしたイランの無人艇をさらに1隻破壊したとも書く。CENTCOMの原文は未確認。",
+          "sourceLabel": "gCaptain（12/7〜8）",
+          "date": "2026年12月7日（現地）",
+          "label": "軍事",
+          "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-riyadh-faisaliah-1206",
+          "title": "フーシ派がリヤドのAl Faisaliah Towerをドローンで攻撃——負傷者なし・フーシ派側は12/7の連合の空爆で9人死亡と主張",
+          "body": "Al-Monitor（12/7〜8）は、リヤドのAl Faisaliah Towerへのドローン攻撃で建物から煙が上がったと伝え、日曜（12/6）の2件の攻撃で負傷者の報告はないとする。フーシ派は報復の「精密な標的攻撃」と主張した。フーシ派側は12/7のサウジ主導連合の空爆で9人が死亡したと主張したが、他媒体は8人と伝え、連合は死者数を示していない。",
+          "sourceLabel": "Al-Monitor（12/7〜8）",
+          "date": "2026年12月6日（現地）",
+          "label": "攻撃",
+          "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月8日",
       "items": [

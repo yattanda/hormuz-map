@@ -4581,6 +4581,29 @@
           "sourceLabel": "Al-Monitor（12/7〜8）"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "2026/12/09 07:41",
+      "blockadeDay": 285,
+      "summary": "【重大更新】前回分の裏取り：解消1件（警報237の船名・被害〈カタールとNakilatがUmm Slalと公表・Al-Monitor・Gulf News・UKMTO警報との対応は日・位置の一致による推定〉）・継続9件（警報205〜230・234・236の攻撃主体・船名・発生時刻、IRGCの機雷等の主張の裏付け〈12/8の主張も独立した確認なし〉、警報224と貨物船の関係、ラス・タヌラ・ホデイダ港の被害、イエメン政府軍の主張〈12/8の1,124回も当事者のみ〉、サウジ南部の死者数、ガリバフ氏の12/1の発言の原文、Fogasの原文と番号なしの警報の関係、CENTCOMのF-16誤射評価の原文。UKMTO公式の取得・RSS・主要媒体の検索を試したが新しい資料なし）・カタールは12/8、LNG船Umm Slalへの12/7の攻撃はイランによるものと非難し、UAEも非難した（船体に損傷・乗組員は無事・UKMTO警報237との対応は明記なし・Al-Monitor・Gulf News）・IRGC海軍とイラン軍は12/8、Khasab北などでさらにタンカーが機雷に触れて炎上したと主張した（船名なし・UKMTOに対応する警報なし・独立した確認なし・WANA・Shafaq）・UKMTO公式が警報238を出し、12/8 05:40 UTCにアデン湾で小型船が貨物船に発砲、乗組員は無事で被害の報告なし（UKMTO公式）・イエメン政府軍が12/8に8戦線で1,124回の攻撃・フーシ派の殺傷249人と発表（当事者のみ・Arab News）・原油は12/8終値でブレント2月物90.75ドル・WTI1月物82.29ドルと3日続けた下げが止まった（ブレント：Rigzone〈Bloomberg配信〉・Eurasia Business News／WTI：Rigzone・investingLive）・UKMTO公式にホルムズ海峡の警報は237以降なし（12/9 07:35 JST取得・最新は警報238）・通航はPortWatchで新しい週次の値なし（札は前回のまま）・危機285日目・ニュース更新・現地メディア視点を更新・ルート表（旧ルート・ルートA・ルートB）更新・地図の軍事レイヤーを見直し（動きなし）",
+      "relatedNews": [
+        {
+          "title": "カタール「LNG船Umm Slalへの攻撃はイラン」と非難——UAEも非難・UKMTO警報237との対応は明記なし",
+          "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag",
+          "sourceLabel": "Al-Monitor（12/8）・Gulf News（12/8）"
+        },
+        {
+          "title": "UKMTO警報238：アデン湾で小型船が貨物船に発砲——乗組員は無事・被害の報告なし",
+          "url": "https://www.ukmto.org/recent-incidents",
+          "sourceLabel": "UKMTO公式（12/9 07:35 JST 取得）"
+        },
+        {
+          "title": "イエメン政府軍「8戦線で1,124回の攻撃」と発表——数字は軍の自己申告",
+          "url": "https://www.arabnews.com/middle-east/yemens-military-carries-out-1124-strikes-on-houthi-positions-3015687",
+          "sourceLabel": "Arab News（12/8）"
+        }
+      ]
     }
   ]
 }

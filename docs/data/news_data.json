@@ -1,7 +1,37 @@
 {
-  "updated": "2026年12月9日 07:41 日本時間JST",
+  "updated": "2026年12月10日 07:12 日本時間JST",
   "staleNotice": "",
   "latest": [
+    {
+      "id": "latest-iran-claims-1209",
+      "title": "イラン「東ホルムズでタンカー計3隻が炎上」と主張——IRGC海軍が2隻・イラン海軍が1隻・船名なし・独立した確認なし",
+      "body": "Anadolu（12/9）は、IRGC海軍が水曜（12/9）に2隻の石油タンカーが爆発に包まれたと発表したが、声明は原因・船名・詳細を示さなかったと伝える。Press TV（12/9）は同じ発表を「機雷に触れて炎上」と書き、イラン陸軍海軍も別に1隻が機雷に触れて炎上したと発表したとする。位置は「東部」とのみで、UKMTO公式に対応する警報はない（最新は12/8のアデン湾の238）。12/8の主張との同一性は不明。",
+      "sourceLabel": "Anadolu（12/9）・Press TV（12/9）",
+      "date": "2026年12月9日（現地）",
+      "label": "海上",
+      "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-explosions-east-of-strait-of-hormuz/4153418",
+      "isLatest": true
+    },
+    {
+      "id": "latest-riyadh-kingdom-1209",
+      "title": "フーシ派のミサイルがリヤドのKingdom Centre Towerに着弾——13人以上が負傷・連合は4発を迎撃",
+      "body": "The National（12/9）は、フーシ派のミサイルが水曜（12/9）の現地1:27にリヤドのKingdom Centre Towerを損傷させ、少なくとも13人が負傷したと伝える。連合は弾道ミサイル2発・巡航ミサイル2発を迎撃したが、1発が塔に当たった。民間防衛局は塔も兵器も特定していない。",
+      "sourceLabel": "The National（12/9）",
+      "date": "2026年12月9日（現地）",
+      "label": "攻撃",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
+      "isLatest": false
+    },
+    {
+      "id": "latest-centcom4500-1209",
+      "title": "CENTCOM「約4,500隻が米軍の保護下でホルムズ海峡を通過」——期間は「ここ数か月」とのみ",
+      "body": "gCaptain（12/9）は、CENTCOMが「approximately 4,500 commercial vessels have transited the Strait of Hormuz under American military protection in recent months」と述べたと伝え、司令部は集計の正確な期間を示していないと書く。米軍の対イラン海上封鎖で進路を変えた船の累計（166隻・12/6）とは別の指標。",
+      "sourceLabel": "gCaptain（12/9）",
+      "date": "2026年12月9日（現地）",
+      "label": "軍事",
+      "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
+      "isLatest": false
+    },
     {
       "id": "latest-qatar-umm-slal-1208",
       "title": "カタール「LNG船Umm Slalへの攻撃はイラン」と非難——UAEも非難・UKMTO警報237との対応は明記なし",
@@ -10,40 +40,23 @@
       "date": "2026年12月8日（現地）",
       "label": "海上",
       "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag",
-      "isLatest": true
-    },
-    {
-      "id": "latest-ukmto238-1208",
-      "title": "UKMTO警報238：アデン湾で小型船が貨物船に発砲——乗組員は無事・被害の報告なし",
-      "body": "UKMTO公式の警報238は、12/8 05:40 UTCにイエメンのNishtun南東103海里で、赤い小型船（6人乗り）が貨物船に近づいて発砲し、船の武装警備チームの応射を受けて北へ去ったと船長が報告したとする。乗組員は全員無事で被害の報告はない。ホルムズ海峡の外の事案で、攻撃主体は公式の本文に記載がない。",
-      "sourceLabel": "UKMTO公式（12/9 07:35 JST 取得）",
-      "date": "2026年12月8日（現地）",
-      "label": "海上",
-      "url": "https://www.ukmto.org/recent-incidents",
-      "isLatest": false
-    },
-    {
-      "id": "latest-lng-0807",
-      "title": "UKMTO警報237：Khasab北東で出る向きのLNGタンカーが被弾・火災は未鎮火——警報236も海峡内でタンカーが被弾",
-      "body": "gCaptain（12/8）は、UKMTOの報告として、LNGタンカーが12/7（月）に海峡を出る途中で未確認の飛翔体を受けたと伝える。UKMTO公式の警報237は、Khasab北東9海里で船内の火災がまだ完全には鎮火しておらず、乗組員は無事と報告した。船名と被害の全容は不明で、責任を認めた当事者はいない。警報236は、12/7 09:15 UTCに海峡内でタンカーが飛翔体を受け、船体の損傷の報告はないとした。",
-      "sourceLabel": "gCaptain（12/8）・UKMTO公式",
-      "date": "2026年12月7日（現地）",
-      "label": "海上",
-      "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
-      "isLatest": false
-    },
-    {
-      "id": "latest-irgc-mines-1207",
-      "title": "IRGC「タンカー3隻が機雷に触れて炎上」と主張——Times of Israelは計4隻と伝える・船名なし・独立した確認なし",
-      "body": "Arab News（12/7〜8）は、IRGCが「過去1時間」に海峡の海域で石油タンカー3隻が爆発と激しい火災に見舞われ、1隻は海峡の東部、2隻はGhanem島の西で機雷に触れたと主張したと伝える。Times of Israelは計4隻と伝え、ロイターは直ちには確認できないと書いた。船名と時刻は示されていない。",
-      "sourceLabel": "Arab News（12/7〜8）",
-      "date": "2026年12月7日（現地）",
-      "label": "海上",
-      "url": "https://www.arabnews.com/middle-east/iran-says-oil-tanker-hit-mine-in-hormuz-ukmto-reports-tanker-struck-by-unknown-projectile-3015566",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-thenational-riyadh-1209",
+      "titleJa": "【The National】フーシ派のミサイルがリヤドの塔に着弾——13人以上が負傷",
+      "titleEn": "The National (Dec 9): At least 13 injured as Houthi attack damages landmark Saudi tower",
+      "title": "【The National】フーシ派のミサイルがリヤドの塔に着弾——13人以上が負傷",
+      "country": "UAE",
+      "media": "The National",
+      "source": "The National",
+      "date": "2026年12月9日（現地）",
+      "summary": "The National（UAEの英字紙）は、フーシ派のミサイルが水曜（12/9）の現地1:27にリヤドのKingdom Centre Towerを損傷させ、少なくとも13人が負傷したと伝える。連合は弾道ミサイル2発・巡航ミサイル2発を迎撃したが1発が塔に当たった。サウジの民間防衛局は塔も兵器も特定しておらず、フーシ派は「直接的で正確」だったと主張した。",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
+      "isLatest": true
+    },
     {
       "id": "osint-almonitor-qatar-1208",
       "titleJa": "【Al-Monitor】カタール「LNG船Umm Slalへの攻撃はイラン」と非難——輸出の遅れも伝える",
@@ -55,7 +68,7 @@
       "date": "2026年12月8日（現地）",
       "summary": "Al-Monitorは、カタールが12/8（火）、同国のLNG船Umm Slal（Nakilat所有）への12/7（月）の攻撃をイランによるものと非難したと伝える。Nakilatは、乗組員に負傷はなく船体に損傷があると述べ、カタール外務省はXで「深刻なエスカレーション」と述べた。記事の途中から有料部分で、続きは読めていない。",
       "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-arabnews-yemen1124-1208",
@@ -487,19 +500,6 @@
       "isLatest": false
     },
     {
-      "id": "osint-natl-mines-1121",
-      "titleJa": "【The National】IRGCは機雷接触を連日主張するが、専門家は検証に耐えないとみる",
-      "titleEn": "The National (Nov 21): Iran exaggerates Hormuz sea mine threat but uses fear to tighten grip",
-      "title": "【The National】IRGCは機雷接触を連日主張するが、専門家は検証に耐えないとみる",
-      "country": "アラブ首長国連邦",
-      "media": "The National",
-      "source": "The National",
-      "date": "2026年11月21日（現地）",
-      "summary": "The Nationalは、IRGCが連日、船が機雷に当たったと主張しているが、専門家はその主張が検証に耐えないとみており、それでも船員を怖がらせて費用を押し上げる効果はあり得ると伝える。",
-      "url": "https://www.thenationalnews.com/news/mena/2026/11/21/iran-sea-mine-hormuz-threat/",
-      "isLatest": false
-    },
-    {
       "id": "osint-anadolu-khasab-1120",
       "titleJa": "【Anadolu】IRGC海軍「タンカーがKhasab港付近で機雷に触れて爆発・炎上」と主張——警報214との同一船かは不明",
       "titleEn": "Anadolu (Nov 20): Iran says tanker catches fire after striking naval mines near Oman's Khasab port",
@@ -565,19 +565,6 @@
       "isLatest": false
     },
     {
-      "id": "osint-natl-aden-1118",
-      "titleJa": "【The National】フーシ派はアデンの西約100km——イエメンの治安当局者の話、差し迫った攻撃は起きにくいとの見方も",
-      "titleEn": "The National (Nov 18): Houthis 100km from Aden but imminent attack said to be unlikely",
-      "title": "【The National】フーシ派はアデンの西約100km——イエメンの治安当局者の話、差し迫った攻撃は起きにくいとの見方も",
-      "country": "アラブ首長国連邦",
-      "media": "The National",
-      "source": "The National",
-      "date": "2026年11月18日（現地）",
-      "summary": "The Nationalは、イエメンの治安当局者の話として、フーシ派がアデンの西約100kmにいると伝える。サヌアの匿名の情報筋は、作戦はバブエルマンデブの「確保」が目的で封鎖はしないと述べた。",
-      "url": "https://www.thenationalnews.com/news/mena/2026/11/18/houthis-100km-from-aden-but-imminent-attack-said-to-be-unlikely/",
-      "isLatest": false
-    },
-    {
       "id": "osint-arabnews-mossad-1118",
       "titleJa": "【Arab News】モサド長官が先週訪米しイランへの米イスラエル共同攻撃を働きかけたと報道——関係者2人の話（Reuters配信）",
       "titleEn": "Arab News (Nov 19, Reuters): Israeli spy chief lobbied for joint Iran strikes on US visit, sources say",
@@ -640,19 +627,6 @@
       "date": "2026年11月16日（現地）",
       "summary": "Arab Newsは、イラン海軍が月曜（11/16）、海峡の東の制限区域で4隻目の石油タンカーが機雷に触れて炎上したと発表したと伝える。声明は船名・船籍・積荷・乗組員の状況を示さず、記事に他の情報源の裏付けはない。UKMTO警報207・208との関係は確認できない。",
       "url": "https://www.arabnews.com/middle-east/irans-army-navy-says-fourth-tanker-hit-by-mine-east-of-hormuz-3012325",
-      "isLatest": false
-    },
-    {
-      "id": "osint-thenational-saudi-1117",
-      "titleJa": "【The National】サウジ、フーシ派と戦う統合軍の司令官を交代——国王令で参謀総長を後任に、理由は公式に示されず",
-      "titleEn": "The National (Nov 16): Saudi Arabia replaces Joint Forces commander overseeing fight with Houthis",
-      "title": "【The National】サウジ、フーシ派と戦う統合軍の司令官を交代——国王令で参謀総長を後任に、理由は公式に示されず",
-      "country": "UAE",
-      "media": "The National",
-      "source": "The National",
-      "date": "2026年11月16日（現地）",
-      "summary": "The Nationalは、サウジアラビアが国王令で、統合軍の司令官アル・サルマン中将に代えて参謀総長のアル・ルワイリ中将を任命したと伝える。交代の理由は公式には示されていない。",
-      "url": "https://www.thenationalnews.com/news/gulf/2026/11/16/saudi-arabia-replaces-joint-forces-commander-overseeing-fight-with-houthis/",
       "isLatest": false
     },
     {
@@ -1007,19 +981,6 @@
       "isLatest": false
     },
     {
-      "id": "osint-thenational-shabwa73-1020",
-      "titleJa": "【The National】シャブワ県のフーシ派攻撃で少なくとも73人死亡・行方不明14人——フーシ派はサウジの施設への攻撃も主張、サウジの確認はなし",
-      "titleEn": "At least 73 killed in Houthi missile attack on military camp in Yemen's Shabwa (The National, updated Oct 20)",
-      "title": "【The National】シャブワ県のフーシ派攻撃で少なくとも73人死亡・行方不明14人——フーシ派はサウジの施設への攻撃も主張、サウジの確認はなし",
-      "country": "UAE",
-      "media": "The National",
-      "source": "The National",
-      "date": "2026年10月20日（現地）",
-      "summary": "The National（10/19公開・10/20 12:01 PM更新）は、イエメン・シャブワ県の軍の訓練キャンプへのフーシ派のミサイル攻撃で少なくとも73人が死亡し、200人超が負傷、14人が行方不明だと伝える。フーシ派は同日、サウジのエネルギー・空港・軍の目標を攻撃したと主張したが、サウジの確認はなく、サウジ当局は取材に即座には応じなかった。",
-      "url": "https://www.thenationalnews.com/news/mena/2026/10/19/at-least-18-killed-in-houthi-attack-on-yemeni-government-military-camp-in-shabwa-sources-say/",
-      "isLatest": false
-    },
-    {
       "cardBg": "rgba(239,68,68,0.05)",
       "cardBorder": "rgba(239,68,68,0.25)",
       "badgeColor": "#ef4444",
@@ -1072,42 +1033,6 @@
       "summary": "Al Jazeera（10/17）は、IRGCが超大型タンカーが機雷に接触して炎上したと主張した一方、CENTCOMが海峡の機雷は除去済みで船は発射物に攻撃されていると述べたと伝える。UKMTOは10/16までの週に少なくとも12隻が攻撃されたと報告したが、実際の件数を正確に報告するのは難しいとも述べた。米軍は、海上封鎖によってイランの石油輸出収入が250億ドル減ったと主張している（米軍の主張）。",
       "url": "https://aljazeera.com/news/2026/10/17/us-and-iran-both-claim-control-of-strait-of-hormuz-amid-attacks-on-vessels",
       "isLatest": false
-    },
-    {
-      "id": "osint-thenational-india-st3-1016",
-      "titleJa": "【The National】インド人15人乗りの原油タンカーMT ST 3がホルムズ海峡で被弾——インド海運相「全員無事」",
-      "titleEn": "Indian-crewed tanker struck by projectile in Strait of Hormuz (The National, Oct 16)",
-      "title": "【The National】インド人15人乗りの原油タンカーMT ST 3がホルムズ海峡で被弾——インド海運相「全員無事」",
-      "country": "UAE",
-      "media": "The National",
-      "source": "The National",
-      "date": "2026年10月16日（現地）",
-      "summary": "The National（10/16 19:27更新）は、インドのソノワル港湾・海運・水路相が、インド人乗組員15人が乗る原油タンカー（MT ST 3）が金曜（10/16）にホルムズ海峡で飛翔体を受けたと述べたと伝える。乗組員は全員無事で負傷者はいない。発生時刻・正確な位置・被害の程度・攻撃主体は記事に記載がなく、UKMTO公式に対応する警報は確認できない。",
-      "url": "https://www.thenationalnews.com/news/mena/2026/10/16/india-hormuz-strait-tanker-attack/",
-      "isLatest": false,
-      "cardBg": "rgba(239,68,68,0.05)",
-      "cardBorder": "rgba(239,68,68,0.25)",
-      "badgeColor": "#ef4444",
-      "borderColor": "rgba(239,68,68,0.4)",
-      "textColor": "#fca5a5"
-    },
-    {
-      "id": "osint-thenational-gfs-pride-1015",
-      "titleJa": "【The National】GFS PRIDEの沈没——攻撃主体は特定されず、機雷接触を主張するIRGCに「独立した証拠なし」とMarisks",
-      "titleEn": "Fire, sinking and reported scramble for cargo: what we know about ship lost in Strait of Hormuz (The National, Oct 15)",
-      "title": "【The National】GFS PRIDEの沈没——攻撃主体は特定されず、機雷接触を主張するIRGCに「独立した証拠なし」とMarisks",
-      "country": "イエメン",
-      "media": "The National",
-      "source": "The National",
-      "date": "2026年10月15日（現地）",
-      "summary": "The National（10/15 13:03更新）は、GFS PRIDEが「正体不明の飛翔体」を受けたと書き、攻撃主体を特定していない。IRGCは同船が「未承認」の航路で機雷に触れたと主張したが、Marisksは機雷が沈没させたという独立した証拠はないと述べ、イラン側の主張を心理戦と整合的と評した。乗組員21人は全員無事に退避した。姉妹船GFS Giselleは同じ一連の攻撃で損傷したが錨地にたどり着いたと書く。",
-      "url": "https://www.thenationalnews.com/news/gulf/2026/10/15/fire-sinking-and-reported-scramble-for-cargo-what-we-know-about-ship-lost-in-strait-of-hormuz/",
-      "isLatest": false,
-      "cardBg": "rgba(239,68,68,0.05)",
-      "cardBorder": "rgba(239,68,68,0.25)",
-      "badgeColor": "#ef4444",
-      "borderColor": "rgba(239,68,68,0.4)",
-      "textColor": "#fca5a5"
     },
     {
       "cardBg": "rgba(239,68,68,0.05)",
@@ -1210,24 +1135,6 @@
       "date": "2026年10月8日（現地）",
       "summary": "TIME（10/8）は、フーシ派が10/8（木）にリヤドのキング・ハリド国際空港を標的にしたと主張し、サウジ側は確認していないと伝えた。先立つ攻撃では、サウジ当局がリヤド空港でスーダン人1人の死亡、民間航空当局がアブハ国際空港で2人の死亡と28人の負傷を発表した。同記事は、空港攻撃をフーシ派が繰り返し用いる戦術と位置づける。",
       "url": "https://time.com/article/2026/10/08/saudi-arabia-yemen-houthi-rebels-airport-attacks-war/",
-      "isLatest": false,
-      "cardBg": "rgba(239,68,68,0.05)",
-      "cardBorder": "rgba(239,68,68,0.25)",
-      "badgeColor": "#ef4444",
-      "borderColor": "rgba(239,68,68,0.4)",
-      "textColor": "#fca5a5"
-    },
-    {
-      "id": "osint-national-airports-1007",
-      "titleJa": "【The National】フーシ派、サウジとイエメンの空港への夜明けのドローン・ミサイル攻撃を主張——アデン空港は運輸省が攻撃を発表",
-      "titleEn": "Houthis claim dawn drone and missile strikes on Saudi and Yemeni airports",
-      "title": "【The National】フーシ派、サウジとイエメンの空港への夜明けのドローン・ミサイル攻撃を主張——アデン空港は運輸省が攻撃を発表",
-      "country": "イエメン",
-      "media": "The National",
-      "source": "The National",
-      "date": "2026年10月7日（現地）",
-      "summary": "The National（10/7）は、イエメン政府の運輸省が、10/7の夜明け頃にアデン国際空港へ弾道ミサイル2発とドローン数機が撃ち込まれたと発表し、死傷者の報告はないと伝えた。フーシ派は空港近くのサウジ軍の物資を標的にしたと主張した。同記事は、リヤドのキング・ハリド国際空港の発着が水曜朝に1時間以上止まったとも伝える。サウジ側の確認は、アデンの件については記事に書かれていない。",
-      "url": "https://www.thenationalnews.com/news/gulf/2026/10/07/houthis-claim-dawn-drone-and-missile-strikes-on-saudi-and-yemeni-airports/",
       "isLatest": false,
       "cardBg": "rgba(239,68,68,0.05)",
       "cardBorder": "rgba(239,68,68,0.25)",
@@ -1467,42 +1374,6 @@
       "borderColor": "rgba(56,189,248,0.4)",
       "textColor": "#7dd3fc",
       "url": "https://www.aljazeera.com/news/2026/9/25/iran-says-it-awaits-us-response-on-seven-day-roadmap-to-end-war",
-      "isLatest": false
-    },
-    {
-      "id": "osint-thenational-iran-roadmap-60day-ceasefire-0923",
-      "titleJa": "【The National】イラン、米に60日停戦・海峡段階的再開のロードマップ提示——共同声明には至らず",
-      "titleEn": "Iran 'presents US with road map for regionwide ceasefire and Hormuz reopening'",
-      "title": "【The National】イラン、米に60日停戦・海峡段階的再開のロードマップ提示——共同声明には至らず",
-      "country": "アラブ首長国連邦",
-      "media": "The National",
-      "source": "The National",
-      "date": "2026年9月23日（現地）/ 2026年9月24〜25日 JST",
-      "summary": "The Nationalは、UNGA中の米・イラン協議でイランが文書化されたロードマップ（60日間の地域規模停戦・海峡段階的再開・封鎖解除・アラブ近隣諸国への攻撃停止）を提示したと報道。ルビオ国務長官は合意には時間を要するとの見方を示し、共同声明には至らなかった。レザイ書記の『4〜5日以内』期限発言は他媒体経由の伝聞で未検証。",
-      "cardBg": "rgba(56,189,248,0.05)",
-      "cardBorder": "rgba(56,189,248,0.25)",
-      "badgeColor": "#38bdf8",
-      "borderColor": "rgba(56,189,248,0.4)",
-      "textColor": "#7dd3fc",
-      "url": "https://www.thenationalnews.com/news/mena/2026/09/23/iran-us-meeting-new-york/",
-      "isLatest": false
-    },
-    {
-      "id": "osint-thenational-saudi-pipeline-restart-0922",
-      "titleJa": "【The National】サウジ東西パイプライン、9/22に実際に再開——低速稼働、ブレント一時100ドル割れ",
-      "titleEn": "Saudi Arabia restarts East-West pipeline for crude exports",
-      "title": "【The National】サウジ東西パイプライン、9/22に実際に再開——低速稼働、ブレント一時100ドル割れ",
-      "country": "サウジアラビア",
-      "media": "The National",
-      "source": "The National",
-      "date": "2026年9月22日（現地）/ 2026年9月25日 JST",
-      "summary": "The Nationalは、9月13日のドローン攻撃で停止していたサウジ東西パイプラインが9月22日に低速で再開したと報道。アラムコは日量400万バレル規模への復旧を目指すとされ、全面復旧時期は『数週間』との見方（globalsecurity.org経由、未検証）。再開のニュースを受けブレント原油は一時1週間ぶりに100ドルを割り込んだ。",
-      "cardBg": "rgba(251,191,36,0.05)",
-      "cardBorder": "rgba(251,191,36,0.25)",
-      "badgeColor": "#fbbf24",
-      "borderColor": "rgba(251,191,36,0.4)",
-      "textColor": "#fde68a",
-      "url": "https://www.thenationalnews.com/business/energy/2026/09/22/saudi-arabia-restarts-east-west-pipeline-for-crude-exports/",
       "isLatest": false
     },
     {
@@ -2866,20 +2737,6 @@
       "isLatest": false
     },
     {
-      "country": "🇦🇪",
-      "media": "The National",
-      "date": "2026/05/12",
-      "url": "https://www.thenationalnews.com/business/energy/2026/05/12/trump-unlikely-to-persuade-xi-to-stop-buying-iranian-oil-analysts-say/",
-      "titleJa": "トランプ訪中——中国はイランへの圧力をかけられるか。専門家は慎重「中国の国益に反する圧力は困難」",
-      "titleEn": "Trump unlikely to persuade Xi to stop buying Iranian oil, analysts say",
-      "cardBg": "rgba(20,40,20,0.7)",
-      "cardBorder": "rgba(74,222,128,0.2)",
-      "badgeColor": "rgba(74,222,128,0.15)",
-      "borderColor": "rgba(74,222,128,0.3)",
-      "textColor": "#4ade80",
-      "isLatest": false
-    },
-    {
       "country": "🇶🇦",
       "media": "Al Jazeera",
       "date": "2026/05/11",
@@ -2909,6 +2766,41 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月10日",
+      "items": [
+        {
+          "id": "latest-ukmto238-1208",
+          "title": "UKMTO警報238：アデン湾で小型船が貨物船に発砲——乗組員は無事・被害の報告なし",
+          "body": "UKMTO公式の警報238は、12/8 05:40 UTCにイエメンのNishtun南東103海里で、赤い小型船（6人乗り）が貨物船に近づいて発砲し、船の武装警備チームの応射を受けて北へ去ったと船長が報告したとする。乗組員は全員無事で被害の報告はない。ホルムズ海峡の外の事案で、攻撃主体は公式の本文に記載がない。",
+          "sourceLabel": "UKMTO公式（12/9 07:35 JST 取得）",
+          "date": "2026年12月8日（現地）",
+          "label": "海上",
+          "url": "https://www.ukmto.org/recent-incidents",
+          "isLatest": false
+        },
+        {
+          "id": "latest-lng-0807",
+          "title": "UKMTO警報237：Khasab北東で出る向きのLNGタンカーが被弾・火災は未鎮火——警報236も海峡内でタンカーが被弾",
+          "body": "gCaptain（12/8）は、UKMTOの報告として、LNGタンカーが12/7（月）に海峡を出る途中で未確認の飛翔体を受けたと伝える。UKMTO公式の警報237は、Khasab北東9海里で船内の火災がまだ完全には鎮火しておらず、乗組員は無事と報告した。船名と被害の全容は不明で、責任を認めた当事者はいない。警報236は、12/7 09:15 UTCに海峡内でタンカーが飛翔体を受け、船体の損傷の報告はないとした。",
+          "sourceLabel": "gCaptain（12/8）・UKMTO公式",
+          "date": "2026年12月7日（現地）",
+          "label": "海上",
+          "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-irgc-mines-1207",
+          "title": "IRGC「タンカー3隻が機雷に触れて炎上」と主張——Times of Israelは計4隻と伝える・船名なし・独立した確認なし",
+          "body": "Arab News（12/7〜8）は、IRGCが「過去1時間」に海峡の海域で石油タンカー3隻が爆発と激しい火災に見舞われ、1隻は海峡の東部、2隻はGhanem島の西で機雷に触れたと主張したと伝える。Times of Israelは計4隻と伝え、ロイターは直ちには確認できないと書いた。船名と時刻は示されていない。",
+          "sourceLabel": "Arab News（12/7〜8）",
+          "date": "2026年12月7日（現地）",
+          "label": "海上",
+          "url": "https://www.arabnews.com/middle-east/iran-says-oil-tanker-hit-mine-in-hormuz-ukmto-reports-tanker-struck-by-unknown-projectile-3015566",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月9日",
       "items": [

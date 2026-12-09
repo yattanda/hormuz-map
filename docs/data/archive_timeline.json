@@ -4604,6 +4604,29 @@
           "sourceLabel": "Arab News（12/8）"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "2026/12/10 07:12",
+      "blockadeDay": 286,
+      "summary": "【重大更新】前回分の裏取り：継続9件（警報205〜230・234・236の攻撃主体・船名・発生時刻、IRGCの機雷等の主張の裏付け〈12/9の主張も独立した確認なし〉、警報224と貨物船の関係、ラス・タヌラ・ホデイダ港の被害、イエメン政府軍の主張〈12/9の13回の空爆・1,100回超も当事者のみ〉、サウジ南部の死者数、ガリバフ氏の12/1の発言の原文、Fogasの原文と番号なしの警報の関係、CENTCOMのF-16誤射評価の原文。UKMTO公式の取得・RSS・主要媒体の検索を試したが新しい資料なし）・フーシ派のミサイルが12/9未明にリヤドのKingdom Centre Towerに当たり少なくとも13人が負傷した（連合は4発を迎撃・民間防衛局は兵器を特定せず・The National・Al Jazeera）・イラン側は12/9、IRGC海軍が2隻、イラン海軍が1隻のタンカーの炎上を主張した（船名なし・UKMTOに警報なし・独立した確認なし・Anadolu・Press TV）・CENTCOMは12/9、米軍の保護下の通過を約4,500隻と述べた（期間は「ここ数か月」のみ・gCaptain）・原油は12/9終値でブレント2月物89.70ドル（−1.05ドル）・WTI1月物82.01ドル（−0.28ドル）と反落した（Rigzone〈Bloomberg配信〉・Wisevoter〈DTN〉）・UKMTO公式にホルムズ海峡の警報は237以降なし（12/10 07:06 JST取得・最新は警報238）・通航の札をPortWatchの7日平均2.7隻/日（11/30〜12/6）に更新・危機286日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し（動きなし）",
+      "relatedNews": [
+        {
+          "title": "イラン「東ホルムズでタンカー計3隻が炎上」と主張——IRGC海軍が2隻・イラン海軍が1隻・船名なし・独立した確認なし",
+          "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-explosions-east-of-strait-of-hormuz/4153418",
+          "sourceLabel": "Anadolu（12/9）・Press TV（12/9）"
+        },
+        {
+          "title": "フーシ派のミサイルがリヤドのKingdom Centre Towerに着弾——13人以上が負傷・連合は4発を迎撃",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
+          "sourceLabel": "The National（12/9）"
+        },
+        {
+          "title": "CENTCOM「約4,500隻が米軍の保護下でホルムズ海峡を通過」——期間は「ここ数か月」とのみ",
+          "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
+          "sourceLabel": "gCaptain（12/9）"
+        }
+      ]
     }
   ]
 }

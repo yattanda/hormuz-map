@@ -1,7 +1,37 @@
 {
-  "updated": "2026年12月10日 07:12 日本時間JST",
+  "updated": "2026年12月11日 07:51 日本時間JST",
   "staleNotice": "",
   "latest": [
+    {
+      "id": "latest-cooper-1210",
+      "title": "CENTCOM司令官「封鎖でイランは石油収入350億ドル超を失った」——米軍側の推定・算定期間は不明・約20隻の軍艦が執行",
+      "body": "Arab News（12/10）は、CENTCOMのクーパー司令官が、米国の封鎖でイランは「more than $35 billion of oil revenue」を得られなかったと述べ、10月に挙げた数字より100億ドル多いと伝える。算定の起点・内訳は記事になく、米軍側の推定で独立した確認はない。Wisevoter（12/10）は約20隻の軍艦と数百機の航空機が封鎖を執行していると伝える。The National・Arab Newsは、夏以降に湾岸の原油輸出を20億バレル超支援し、米軍の保護下で約4,500隻が通過したとも伝える（期間・集計方法は示されていない）。",
+      "sourceLabel": "Arab News（12/10）・Wisevoter（12/10）・The National（12/10）",
+      "date": "2026年12月10日（現地）",
+      "label": "軍事",
+      "url": "https://www.arabnews.com/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3016002",
+      "isLatest": true
+    },
+    {
+      "id": "latest-fujairah-1210",
+      "title": "フジャイラ沖で12/4以降3隻以上が被害——船の積み替え拠点はオマーン側へ移りつつある",
+      "body": "gCaptain（12/10・Bloomberg配信）は、フジャイラ沖で12/4以降に少なくとも3隻が被害を受けたと伝える。フジャイラとコール・ファッカンの大型タンカーの船舶間積み替え（14日移動平均）は12/5の約5.7から12/8の5.3へ下がり、拠点はオマーン側のシナス沖・ソハール沖へ移りつつあるとする（日次の隻数ではない）。12/4以降の被害は既出の警報と重なり、新しい被弾の報告ではない。UKMTO公式の最新は12/8のアデン湾の238。",
+      "sourceLabel": "gCaptain（12/10・Bloomberg配信）",
+      "date": "2026年12月10日（現地）",
+      "label": "海上",
+      "url": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/",
+      "isLatest": false
+    },
+    {
+      "id": "latest-sanaa-1210",
+      "title": "連合軍がサヌアなどの空爆を拡大と報道——イエメン軍筋「24時間に約133回」・フーシ派側はホデイダ港も空爆と主張",
+      "body": "Asharq Al-Awsat（12/10）は、サヌアのフーシ派の軍事拠点への空爆が強まり、イエメン軍筋が24時間に約133回の攻撃を加えたと述べたと伝える（記事自体は独自に確認していない）。Middle East Eye（12/10）は、フーシ派側のメディアが、リヤドの塔への攻撃の後にサウジ主導の連合がサヌアなどを空爆し、Saba通信はホデイダ港も空爆されたと報じたと伝える。いずれも当事者側の主張で、独立した確認はない。",
+      "sourceLabel": "Asharq Al-Awsat（12/10）・Middle East Eye（12/10）",
+      "date": "2026年12月10日（現地）",
+      "label": "攻撃",
+      "url": "https://english.aawsat.com/arab-world/5351192-houthi-military-hideouts-sanaa-come-under-fire",
+      "isLatest": false
+    },
     {
       "id": "latest-iran-claims-1209",
       "title": "イラン「東ホルムズでタンカー計3隻が炎上」と主張——IRGC海軍が2隻・イラン海軍が1隻・船名なし・独立した確認なし",
@@ -10,40 +40,23 @@
       "date": "2026年12月9日（現地）",
       "label": "海上",
       "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-explosions-east-of-strait-of-hormuz/4153418",
-      "isLatest": true
-    },
-    {
-      "id": "latest-riyadh-kingdom-1209",
-      "title": "フーシ派のミサイルがリヤドのKingdom Centre Towerに着弾——13人以上が負傷・連合は4発を迎撃",
-      "body": "The National（12/9）は、フーシ派のミサイルが水曜（12/9）の現地1:27にリヤドのKingdom Centre Towerを損傷させ、少なくとも13人が負傷したと伝える。連合は弾道ミサイル2発・巡航ミサイル2発を迎撃したが、1発が塔に当たった。民間防衛局は塔も兵器も特定していない。",
-      "sourceLabel": "The National（12/9）",
-      "date": "2026年12月9日（現地）",
-      "label": "攻撃",
-      "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
-      "isLatest": false
-    },
-    {
-      "id": "latest-centcom4500-1209",
-      "title": "CENTCOM「約4,500隻が米軍の保護下でホルムズ海峡を通過」——期間は「ここ数か月」とのみ",
-      "body": "gCaptain（12/9）は、CENTCOMが「approximately 4,500 commercial vessels have transited the Strait of Hormuz under American military protection in recent months」と述べたと伝え、司令部は集計の正確な期間を示していないと書く。米軍の対イラン海上封鎖で進路を変えた船の累計（166隻・12/6）とは別の指標。",
-      "sourceLabel": "gCaptain（12/9）",
-      "date": "2026年12月9日（現地）",
-      "label": "軍事",
-      "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
-      "isLatest": false
-    },
-    {
-      "id": "latest-qatar-umm-slal-1208",
-      "title": "カタール「LNG船Umm Slalへの攻撃はイラン」と非難——UAEも非難・UKMTO警報237との対応は明記なし",
-      "body": "Al-Monitor（12/8）は、カタールが12/8（火）、同国のLNG船への攻撃をイランによるものと非難したと伝える。船はNakilat所有のUmm Slalで、攻撃は12/7（月）。Nakilatは、乗組員に負傷はなく船体に損傷があると述べた。Gulf News（12/8）は、UAE外務省も「hostile Iranian attack」を非難したと伝える。位置は、Al-Monitorが「Strait of Hormuz」、Gulf Newsが「Arabian Gulf」と書き、UKMTO警報237との対応を明記した記事は確認できない。",
-      "sourceLabel": "Al-Monitor（12/8）・Gulf News（12/8）",
-      "date": "2026年12月8日（現地）",
-      "label": "海上",
-      "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-thenational-shipping-1210",
+      "titleJa": "【The National】米当局者が海運業界に海峡の安全を説明——湾岸からの輸送拡大を促す",
+      "titleEn": "The National (Dec 10): US officials brief shipping industry on security in Strait of Hormuz",
+      "title": "【The National】米当局者が海運業界に海峡の安全を説明——湾岸からの輸送拡大を促す",
+      "country": "UAE",
+      "media": "The National",
+      "source": "The National",
+      "date": "2026年12月10日（現地）",
+      "summary": "The National（UAEの英字紙）は、米国防総省とエネルギー省が共催した業界会合がロンドンで開かれ、湾岸からの石油・ガスの輸送を促すことが目的だったと伝える。クーパー司令官はビデオで参加し、同記事は戦闘開始以来「150 confirmed attacks on ships」があると書く（他の集計とは数え方が異なる）。",
+      "url": "https://www.thenationalnews.com/news/uk/2026/12/10/us-officials-brief-shipping-industry-on-security-in-strait-of-hormuz/",
+      "isLatest": true
+    },
     {
       "id": "osint-thenational-riyadh-1209",
       "titleJa": "【The National】フーシ派のミサイルがリヤドの塔に着弾——13人以上が負傷",
@@ -55,7 +68,7 @@
       "date": "2026年12月9日（現地）",
       "summary": "The National（UAEの英字紙）は、フーシ派のミサイルが水曜（12/9）の現地1:27にリヤドのKingdom Centre Towerを損傷させ、少なくとも13人が負傷したと伝える。連合は弾道ミサイル2発・巡航ミサイル2発を迎撃したが1発が塔に当たった。サウジの民間防衛局は塔も兵器も特定しておらず、フーシ派は「直接的で正確」だったと主張した。",
       "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-almonitor-qatar-1208",
@@ -2766,6 +2779,41 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月11日",
+      "items": [
+        {
+          "id": "latest-riyadh-kingdom-1209",
+          "title": "フーシ派のミサイルがリヤドのKingdom Centre Towerに着弾——13人以上が負傷・連合は4発を迎撃",
+          "body": "The National（12/9）は、フーシ派のミサイルが水曜（12/9）の現地1:27にリヤドのKingdom Centre Towerを損傷させ、少なくとも13人が負傷したと伝える。連合は弾道ミサイル2発・巡航ミサイル2発を迎撃したが、1発が塔に当たった。民間防衛局は塔も兵器も特定していない。",
+          "sourceLabel": "The National（12/9）",
+          "date": "2026年12月9日（現地）",
+          "label": "攻撃",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-centcom4500-1209",
+          "title": "CENTCOM「約4,500隻が米軍の保護下でホルムズ海峡を通過」——期間は「ここ数か月」とのみ",
+          "body": "gCaptain（12/9）は、CENTCOMが「approximately 4,500 commercial vessels have transited the Strait of Hormuz under American military protection in recent months」と述べたと伝え、司令部は集計の正確な期間を示していないと書く。米軍の対イラン海上封鎖で進路を変えた船の累計（166隻・12/6）とは別の指標。",
+          "sourceLabel": "gCaptain（12/9）",
+          "date": "2026年12月9日（現地）",
+          "label": "軍事",
+          "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-qatar-umm-slal-1208",
+          "title": "カタール「LNG船Umm Slalへの攻撃はイラン」と非難——UAEも非難・UKMTO警報237との対応は明記なし",
+          "body": "Al-Monitor（12/8）は、カタールが12/8（火）、同国のLNG船への攻撃をイランによるものと非難したと伝える。船はNakilat所有のUmm Slalで、攻撃は12/7（月）。Nakilatは、乗組員に負傷はなく船体に損傷があると述べた。Gulf News（12/8）は、UAE外務省も「hostile Iranian attack」を非難したと伝える。位置は、Al-Monitorが「Strait of Hormuz」、Gulf Newsが「Arabian Gulf」と書き、UKMTO警報237との対応を明記した記事は確認できない。",
+          "sourceLabel": "Al-Monitor（12/8）・Gulf News（12/8）",
+          "date": "2026年12月8日（現地）",
+          "label": "海上",
+          "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月10日",
       "items": [

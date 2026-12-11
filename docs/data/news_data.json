@@ -1,49 +1,75 @@
 {
-  "updated": "2026年12月11日 07:51 日本時間JST",
+  "updated": "2026年12月12日 07:13 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-cooper-1210",
-      "title": "CENTCOM司令官「封鎖でイランは石油収入350億ドル超を失った」——米軍側の推定・算定期間は不明・約20隻の軍艦が執行",
-      "body": "Arab News（12/10）は、CENTCOMのクーパー司令官が、米国の封鎖でイランは「more than $35 billion of oil revenue」を得られなかったと述べ、10月に挙げた数字より100億ドル多いと伝える。算定の起点・内訳は記事になく、米軍側の推定で独立した確認はない。Wisevoter（12/10）は約20隻の軍艦と数百機の航空機が封鎖を執行していると伝える。The National・Arab Newsは、夏以降に湾岸の原油輸出を20億バレル超支援し、米軍の保護下で約4,500隻が通過したとも伝える（期間・集計方法は示されていない）。",
-      "sourceLabel": "Arab News（12/10）・Wisevoter（12/10）・The National（12/10）",
-      "date": "2026年12月10日（現地）",
-      "label": "軍事",
-      "url": "https://www.arabnews.com/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3016002",
+      "id": "latest-oil-1211",
+      "title": "原油12/11終値 ブレント2月物84.77ドル・WTI1月物77.20ドル——ともに約6%安で8月以来の安値",
+      "body": "Rigzone（Bloomberg配信・12/11）は、ブレント2月物が6%安の84.77ドル、WTI1月物が5.8%安の77.20ドルで引けたと伝え、世界的なリスク回避の動きとアルゴリズム取引の売りで8月以来の安値まで下げたと書く。Xinhua（The Star掲載）もブレント2月物84.77ドル（−5.41ドル）、WTI1月物77.20ドル（−4.71ドル）と伝える。",
+      "sourceLabel": "Rigzone（Bloomberg配信・12/11）・Xinhua（The Star掲載・12/11）",
+      "date": "2026年12月11日（現地）",
+      "label": "原油・市場",
+      "url": "https://www.rigzone.com/news/wire/oil_falls_to_august_low-11-dec-2026-185300-article/",
       "isLatest": true
     },
     {
-      "id": "latest-fujairah-1210",
-      "title": "フジャイラ沖で12/4以降3隻以上が被害——船の積み替え拠点はオマーン側へ移りつつある",
-      "body": "gCaptain（12/10・Bloomberg配信）は、フジャイラ沖で12/4以降に少なくとも3隻が被害を受けたと伝える。フジャイラとコール・ファッカンの大型タンカーの船舶間積み替え（14日移動平均）は12/5の約5.7から12/8の5.3へ下がり、拠点はオマーン側のシナス沖・ソハール沖へ移りつつあるとする（日次の隻数ではない）。12/4以降の被害は既出の警報と重なり、新しい被弾の報告ではない。UKMTO公式の最新は12/8のアデン湾の238。",
-      "sourceLabel": "gCaptain（12/10・Bloomberg配信）",
-      "date": "2026年12月10日（現地）",
+      "id": "latest-irgc-mines-1211",
+      "title": "IRGC海軍「さらにタンカー2隻が機雷に触れた」と主張——船名なし・Reutersは検証できず",
+      "body": "Asharq Al-Awsat（12/11・Reuters配信）は、IRGC海軍が、石油タンカー2隻が海峡で機雷に触れ、爆発と激しい火災が起きたと述べたと伝える（位置はオマーンのガナム島の北と海峡東部）。船名は示されず、Reutersは独自に検証できなかったと書く。UKMTO公式にホルムズ海峡の対応する警報はない。",
+      "sourceLabel": "Asharq Al-Awsat（Reuters配信・12/11）",
+      "date": "2026年12月11日（現地）",
       "label": "海上",
-      "url": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/",
+      "url": "https://english.aawsat.com/world/5351565-iran-says-2-oil-tankers-hit-naval-mines-strait-hormuz",
       "isLatest": false
     },
     {
-      "id": "latest-sanaa-1210",
-      "title": "連合軍がサヌアなどの空爆を拡大と報道——イエメン軍筋「24時間に約133回」・フーシ派側はホデイダ港も空爆と主張",
-      "body": "Asharq Al-Awsat（12/10）は、サヌアのフーシ派の軍事拠点への空爆が強まり、イエメン軍筋が24時間に約133回の攻撃を加えたと述べたと伝える（記事自体は独自に確認していない）。Middle East Eye（12/10）は、フーシ派側のメディアが、リヤドの塔への攻撃の後にサウジ主導の連合がサヌアなどを空爆し、Saba通信はホデイダ港も空爆されたと報じたと伝える。いずれも当事者側の主張で、独立した確認はない。",
-      "sourceLabel": "Asharq Al-Awsat（12/10）・Middle East Eye（12/10）",
-      "date": "2026年12月10日（現地）",
-      "label": "攻撃",
-      "url": "https://english.aawsat.com/arab-world/5351192-houthi-military-hideouts-sanaa-come-under-fire",
+      "id": "latest-centcom-170-1211",
+      "title": "CENTCOM「封鎖で進路を変えた商船は170隻」——12/6の166隻から増加・集計の基準日は不明",
+      "body": "Gulf News（12/11）は、CENTCOMが12/11（金）のXへの投稿で、対イラン封鎖を厳格に執行しており、進路を変えさせた商船は170隻になったと発表したと伝える。集計の基準日は記事に書かれていない。",
+      "sourceLabel": "Gulf News（12/11）",
+      "date": "2026年12月11日（現地）",
+      "label": "軍事",
+      "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736",
       "isLatest": false
     },
     {
-      "id": "latest-iran-claims-1209",
-      "title": "イラン「東ホルムズでタンカー計3隻が炎上」と主張——IRGC海軍が2隻・イラン海軍が1隻・船名なし・独立した確認なし",
-      "body": "Anadolu（12/9）は、IRGC海軍が水曜（12/9）に2隻の石油タンカーが爆発に包まれたと発表したが、声明は原因・船名・詳細を示さなかったと伝える。Press TV（12/9）は同じ発表を「機雷に触れて炎上」と書き、イラン陸軍海軍も別に1隻が機雷に触れて炎上したと発表したとする。位置は「東部」とのみで、UKMTO公式に対応する警報はない（最新は12/8のアデン湾の238）。12/8の主張との同一性は不明。",
-      "sourceLabel": "Anadolu（12/9）・Press TV（12/9）",
-      "date": "2026年12月9日（現地）",
+      "id": "latest-pgsa-israel-1211",
+      "title": "PGSA「イスラエルの港に寄港した船は2027/1/1から24か月、ホルムズ海峡の通航を禁じる」と通告",
+      "body": "Maritime Executive（12/11）は、イランのPGSAが、イスラエルの港に寄港する船は2027年1月1日から24か月間、海峡の通過を許可されないと発表したと伝える。PGSAが規則に従っていないとみなした船の現行のリストは273隻で、違反をどう判定するかは示されていないと書く。",
+      "sourceLabel": "Maritime Executive（12/11）",
+      "date": "2026年12月11日（現地）",
       "label": "海上",
-      "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-explosions-east-of-strait-of-hormuz/4153418",
+      "url": "https://maritime-executive.com/article/iran-escalates-hormuz-threat-to-include-ships-calling-at-israeli-ports",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-anadolu-ukmto-1211",
+      "titleJa": "【Anadolu】UKMTOの週報「ホルムズ海峡の通航は戦前より約80%少ない」",
+      "titleEn": "Anadolu (Dec 11): Strait of Hormuz shipping traffic down 80% from pre-war levels, UK maritime agency says",
+      "title": "【Anadolu】UKMTOの週報「ホルムズ海峡の通航は戦前より約80%少ない」",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月11日（現地）",
+      "summary": "Anadoluは、UKMTOが12/11に公表した週次報告で、12/3〜12/9の7日間にホルムズ海峡で検証できた通過は161件（出港70・入港91）で、戦前の水準より約80%少ないと述べたと伝える。161件はUKMTOが検証できた最低限の数とする。",
+      "url": "https://aa.com.tr/en/us-israel-iran-war/strait-of-hormuz-shipping-traffic-down-80-from-pre-war-levels-uk-maritime-agency/4155976",
+      "isLatest": true
+    },
+    {
+      "id": "osint-gulfnews-170-1211",
+      "titleJa": "【Gulf News】米国が封鎖で進路を変えさせた商船は170隻——封鎖は続く",
+      "titleEn": "Gulf News (Dec 11): Strait of Hormuz crisis: US redirects 170 ships as blockade of Iran continues",
+      "title": "【Gulf News】米国が封鎖で進路を変えさせた商船は170隻——封鎖は続く",
+      "country": "UAE",
+      "media": "Gulf News",
+      "source": "Gulf News",
+      "date": "2026年12月11日（現地）",
+      "summary": "Gulf News（UAEの英字紙）は、CENTCOMが12/11（金）のXへの投稿で、対イラン封鎖を厳格に執行しており、進路を変えさせた商船は170隻になったと発表したと伝える。UKMTOの週報が12/3〜12/9の通過を161件としたことにも触れる。",
+      "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736",
+      "isLatest": false
+    },
     {
       "id": "osint-thenational-shipping-1210",
       "titleJa": "【The National】米当局者が海運業界に海峡の安全を説明——湾岸からの輸送拡大を促す",
@@ -55,7 +81,7 @@
       "date": "2026年12月10日（現地）",
       "summary": "The National（UAEの英字紙）は、米国防総省とエネルギー省が共催した業界会合がロンドンで開かれ、湾岸からの石油・ガスの輸送を促すことが目的だったと伝える。クーパー司令官はビデオで参加し、同記事は戦闘開始以来「150 confirmed attacks on ships」があると書く（他の集計とは数え方が異なる）。",
       "url": "https://www.thenationalnews.com/news/uk/2026/12/10/us-officials-brief-shipping-industry-on-security-in-strait-of-hormuz/",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-thenational-riyadh-1209",
@@ -2779,6 +2805,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月12日",
+      "items": [
+        {
+          "id": "latest-cooper-1210",
+          "title": "CENTCOM司令官「封鎖でイランは石油収入350億ドル超を失った」——米軍側の推定・算定期間は不明・約20隻の軍艦が執行",
+          "body": "Arab News（12/10）は、CENTCOMのクーパー司令官が、米国の封鎖でイランは「more than $35 billion of oil revenue」を得られなかったと述べ、10月に挙げた数字より100億ドル多いと伝える。算定の起点・内訳は記事になく、米軍側の推定で独立した確認はない。Wisevoter（12/10）は約20隻の軍艦と数百機の航空機が封鎖を執行していると伝える。The National・Arab Newsは、夏以降に湾岸の原油輸出を20億バレル超支援し、米軍の保護下で約4,500隻が通過したとも伝える（期間・集計方法は示されていない）。",
+          "sourceLabel": "Arab News（12/10）・Wisevoter（12/10）・The National（12/10）",
+          "date": "2026年12月10日（現地）",
+          "label": "軍事",
+          "url": "https://www.arabnews.com/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3016002",
+          "isLatest": false
+        },
+        {
+          "id": "latest-fujairah-1210",
+          "title": "フジャイラ沖で12/4以降3隻以上が被害——船の積み替え拠点はオマーン側へ移りつつある",
+          "body": "gCaptain（12/10・Bloomberg配信）は、フジャイラ沖で12/4以降に少なくとも3隻が被害を受けたと伝える。フジャイラとコール・ファッカンの大型タンカーの船舶間積み替え（14日移動平均）は12/5の約5.7から12/8の5.3へ下がり、拠点はオマーン側のシナス沖・ソハール沖へ移りつつあるとする（日次の隻数ではない）。12/4以降の被害は既出の警報と重なり、新しい被弾の報告ではない。UKMTO公式の最新は12/8のアデン湾の238。",
+          "sourceLabel": "gCaptain（12/10・Bloomberg配信）",
+          "date": "2026年12月10日（現地）",
+          "label": "海上",
+          "url": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-sanaa-1210",
+          "title": "連合軍がサヌアなどの空爆を拡大と報道——イエメン軍筋「24時間に約133回」・フーシ派側はホデイダ港も空爆と主張",
+          "body": "Asharq Al-Awsat（12/10）は、サヌアのフーシ派の軍事拠点への空爆が強まり、イエメン軍筋が24時間に約133回の攻撃を加えたと述べたと伝える（記事自体は独自に確認していない）。Middle East Eye（12/10）は、フーシ派側のメディアが、リヤドの塔への攻撃の後にサウジ主導の連合がサヌアなどを空爆し、Saba通信はホデイダ港も空爆されたと報じたと伝える。いずれも当事者側の主張で、独立した確認はない。",
+          "sourceLabel": "Asharq Al-Awsat（12/10）・Middle East Eye（12/10）",
+          "date": "2026年12月10日（現地）",
+          "label": "攻撃",
+          "url": "https://english.aawsat.com/arab-world/5351192-houthi-military-hideouts-sanaa-come-under-fire",
+          "isLatest": false
+        },
+        {
+          "id": "latest-iran-claims-1209",
+          "title": "イラン「東ホルムズでタンカー計3隻が炎上」と主張——IRGC海軍が2隻・イラン海軍が1隻・船名なし・独立した確認なし",
+          "body": "Anadolu（12/9）は、IRGC海軍が水曜（12/9）に2隻の石油タンカーが爆発に包まれたと発表したが、声明は原因・船名・詳細を示さなかったと伝える。Press TV（12/9）は同じ発表を「機雷に触れて炎上」と書き、イラン陸軍海軍も別に1隻が機雷に触れて炎上したと発表したとする。位置は「東部」とのみで、UKMTO公式に対応する警報はない（最新は12/8のアデン湾の238）。12/8の主張との同一性は不明。",
+          "sourceLabel": "Anadolu（12/9）・Press TV（12/9）",
+          "date": "2026年12月9日（現地）",
+          "label": "海上",
+          "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-explosions-east-of-strait-of-hormuz/4153418",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月11日",
       "items": [

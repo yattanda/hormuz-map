@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "checked": "2026-12-11",
+  "updated": "2026-12-12",
+  "checked": "2026-12-12",
   "comment": "地図の艦隊・港・海域の説明。日次更新で毎回見直す（daily-site-update スキル「地図の軍事レイヤー」）。checked は見直した日、updated は本文を変えた日。艦艇の位置と海域の範囲は公表されていないため座標は目安で、日次では id・type・emoji・座標・色を変えず、印の追加・削除もしない。",
   "fleets": [
     {
@@ -126,9 +126,9 @@
           56.6
         ]
       ],
-      "detail": "米中央軍（CENTCOM）が4/13に発動し、7/14に再発効させた対イラン海上封鎖の、おおよその実施海域（ホルムズ海峡〜オマーン湾）。国籍を問わず、イランの港に出入りする船が対象と説明されている（ケイン統合参謀本部議長・4/24）。境界は公表されておらず図は目安。11/18の通知で、洋上の積み替えで貨物を受けた船も封鎖回避とみなし得ると示した（gCaptain）。CENTCOMは12/6、7月以降に商船166隻を転進させたと述べた（Tribune India）。クーパー司令官は12/10、約20隻の軍艦と数百機の航空機が封鎖を執行しており、イランは石油収入350億ドル超を得られなかったと述べた（米軍側の推定。Wisevoter・Arab News）。",
-      "source": "CENTCOM（10/10）・Arab News（11/8）・Reuters（4/24・Marine Insight 掲載）・gCaptain（11/18）・CNBC（11/28）・Middle East Eye（12/3）・Iran International（12/3）・Tribune India（ANI配信・12/7）・Wisevoter（12/10）・Arab News（12/10）",
-      "updated": "2026-12-11"
+      "detail": "米中央軍（CENTCOM）が4/13に発動し、7/14に再発効させた対イラン海上封鎖の、おおよその実施海域（ホルムズ海峡〜オマーン湾）。国籍を問わず、イランの港に出入りする船が対象と説明されている（ケイン統合参謀本部議長・4/24）。境界は公表されておらず図は目安。11/18の通知で、洋上の積み替えで貨物を受けた船も封鎖回避とみなし得ると示した。CENTCOMは12/11、Xへの投稿で、封鎖により進路を変えた商船は170隻になったと発表した（Gulf News。12/6は166隻）。クーパー司令官は12/10、約20隻の軍艦と数百機の航空機が封鎖を執行しており、イランは石油収入350億ドル超を得られなかったと述べた（米軍側の推定）。",
+      "source": "CENTCOM（10/10）・Arab News（11/8）・Reuters（4/24・Marine Insight 掲載）・gCaptain（11/18）・CNBC（11/28）・Middle East Eye（12/3）・Iran International（12/3）・Tribune India（ANI配信・12/7）・Wisevoter（12/10）・Arab News（12/10）・Gulf News（12/11）",
+      "updated": "2026-12-12"
     },
     {
       "id": "hormuz-surveillance-zone",
@@ -238,9 +238,9 @@
           56.8
         ]
       ],
-      "detail": "ララク島の周辺。イランが敷設したとされる機雷は位置不明と報じられ、米中央軍は主要航路の機雷は除去済みと述べた（Fox News 10/29）。イラン側は12/7にもタンカー3〜4隻が機雷に触れて炎上したと主張したが、船名は示されず独立した確認はない（Arab News・Times of Israel）。CENTCOMは12/3にも、機雷を敷設しようとしたイランの無人水上艇を破壊したと発表した（Maritime Executive 12/4）。UKMTO警報214〜216・218〜223・226〜228・230〜234・236・237の原因は「unknown projectile」。図は警戒の目安で、機雷の位置ではない。",
-      "source": "BBC News（8/26）・Al Jazeera（10/17・10/22）・Fox News（10/29）・Gulf News（10/30・11/9）・AFP配信（Kashmir Reader 11/9）・Reuters配信（Jerusalem Post 11/8）・Arab News（11/10）・gCaptain（Reuters配信・11/13）・Arab News（AFP配信・11/14）・Gulf News（11/15）・Arab News（Reuters配信・11/15）・Arab News（11/16）・dpa（Yahoo 11/18）・Anadolu（11/20）・Al Jazeera（11/21）・The National（11/21）・Middle East Monitor（11/22）・Caspian Post・Operativ MM（11/23〜24）・Middle East Eye（11/24）・Arab News（11/26）・UKMTO公式（11/27取得）・AP配信（Asharq Al-Awsat 11/27）・IANS配信（National Herald 11/28）・Tasnim（11/29）・Anadolu（11/30）・Asharq Al-Awsat（11/29）・gCaptain（11/30）・Marine Log（11/30）・Arab News・Middle East Eye・UPI（12/1）・UKMTO公式（12/2取得）・Maritime Executive（12/4）・Apa.az（12/5〜6）・Arab News（12/6〜7）・Times of Israel（12/7）",
-      "updated": "2026-12-08"
+      "detail": "ララク島の周辺。イランが敷設したとされる機雷は位置不明と報じられ、米中央軍は主要航路の機雷は除去済みと述べた。イラン側は12/7にタンカー3〜4隻（Arab News・Times of Israel）、12/11にも2隻（IRGC海軍・Reutersは検証できず）が機雷に触れたと主張したが、船名は示されず独立した確認はない。CENTCOMは12/3にも、機雷を敷設しようとしたイランの無人水上艇を破壊したと発表した。UKMTO警報214〜216・218〜223・226〜228・230〜234・236・237の原因は「unknown projectile」。図は警戒の目安で、機雷の位置ではない。",
+      "source": "BBC News（8/26）・Al Jazeera（10/17・10/22）・Fox News（10/29）・Gulf News（10/30・11/9）・AFP配信（Kashmir Reader 11/9）・Reuters配信（Jerusalem Post 11/8）・Arab News（11/10）・gCaptain（Reuters配信・11/13）・Arab News（AFP配信・11/14）・Gulf News（11/15）・Arab News（Reuters配信・11/15）・Arab News（11/16）・dpa（Yahoo 11/18）・Anadolu（11/20）・Al Jazeera（11/21）・The National（11/21）・Middle East Monitor（11/22）・Caspian Post・Operativ MM（11/23〜24）・Middle East Eye（11/24）・Arab News（11/26）・UKMTO公式（11/27取得）・AP配信（Asharq Al-Awsat 11/27）・IANS配信（National Herald 11/28）・Tasnim（11/29）・Anadolu（11/30）・Asharq Al-Awsat（11/29）・gCaptain（11/30）・Marine Log（11/30）・Arab News・Middle East Eye・UPI（12/1）・UKMTO公式（12/2取得）・Maritime Executive（12/4）・Apa.az（12/5〜6）・Arab News（12/6〜7）・Times of Israel（12/7）・Asharq Al-Awsat（Reuters配信・12/11）",
+      "updated": "2026-12-12"
     }
   ]
 }

@@ -4650,6 +4650,34 @@
           "sourceLabel": "Asharq Al-Awsat（12/10）・Middle East Eye（12/10）"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "2026/12/12 07:13",
+      "blockadeDay": 288,
+      "summary": "【重大更新】前回分の裏取り：継続9件（警報205〜230・234・236の船名・攻撃主体、IRGCの機雷主張の裏付け（12/11の2隻の主張も独立した確認なし）、警報224と貨物船、ラス・タヌラ・ホデイダ港の被害、イエメン政府軍の主張（12/11の468人の死傷も当事者のみ）、サウジ南部の死者数、ガリバフ氏12/1の発言の原文、Fogasの原文、CENTCOMのF-16誤射評価の原文。UKMTO公式・RSS・主要媒体の検索を試したが新しい資料なし）・原油は12/11終値でブレント2月物84.77ドル（−5.41ドル）・WTI1月物77.20ドル（−4.71ドル）と約6%急落した（Rigzone〈Bloomberg配信〉・Xinhua〈The Star掲載〉）・IRGC海軍は12/11、タンカー2隻が機雷に触れたと主張した（船名なし・Reutersは検証できず・UKMTOに対応する警報なし・Asharq Al-Awsat）・PGSAはイスラエルの港に寄港した船の通航を2027/1/1から24か月禁じると通告した（Maritime Executive）・CENTCOMは封鎖で進路を変えた商船が170隻になったと発表した（Gulf News）・UKMTOの週報は12/3〜12/9に確認できたホルムズ海峡の通過が161件で戦前より約80%少ないとした（Anadolu）・フーシ派はサウジのジッダ港を「正当な標的」と主張した（Reuters配信）・UKMTO警報239（アデン湾・タンカーに小型船が発砲・被害なし）・UKMTO公式にホルムズ海峡の警報は237以降なし（12/12 07:04 JST取得）・米下院は12/10、イランでの米軍の敵対行為の終結を求める決議を213対208で可決した（Stars and Stripes）・危機288日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し（封鎖海域に170隻を追記）",
+      "relatedNews": [
+        {
+          "title": "原油12/11終値 ブレント2月物84.77ドル・WTI1月物77.20ドル——ともに約6%安で8月以来の安値",
+          "url": "https://www.rigzone.com/news/wire/oil_falls_to_august_low-11-dec-2026-185300-article/",
+          "sourceLabel": "Rigzone（Bloomberg配信・12/11）・Xinhua（The Star掲載・12/11）"
+        },
+        {
+          "title": "IRGC海軍「さらにタンカー2隻が機雷に触れた」と主張——船名なし・Reutersは検証できず",
+          "url": "https://english.aawsat.com/world/5351565-iran-says-2-oil-tankers-hit-naval-mines-strait-hormuz",
+          "sourceLabel": "Asharq Al-Awsat（Reuters配信・12/11）"
+        },
+        {
+          "title": "CENTCOM「封鎖で進路を変えた商船は170隻」——12/6の166隻から増加・集計の基準日は不明",
+          "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736",
+          "sourceLabel": "Gulf News（12/11）"
+        },
+        {
+          "title": "PGSA「イスラエルの港に寄港した船は2027/1/1から24か月、ホルムズ海峡の通航を禁じる」と通告",
+          "url": "https://maritime-executive.com/article/iran-escalates-hormuz-threat-to-include-ships-calling-at-israeli-ports",
+          "sourceLabel": "Maritime Executive（12/11）"
+        }
+      ]
     }
   ]
 }

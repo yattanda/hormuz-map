@@ -4678,6 +4678,34 @@
           "sourceLabel": "Maritime Executive（12/11）"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "2026/12/13 07:39",
+      "blockadeDay": 289,
+      "summary": "【重大更新】前回分の裏取り：継続9件（警報205〜230・234・236の船名・攻撃主体、IRGCの機雷主張の裏付け〈12/11・12/12の主張も独立した確認なし〉、警報224と貨物船、ラス・タヌラ・ホデイダ港の被害、イエメン政府軍の主張〈12/11の468人の死傷は主要媒体で確認できず・12/12の854件・384人も当事者のみ〉、サウジ南部の死者数、ガリバフ氏12/1の発言の原文、Fogasの原文、CENTCOMのF-16誤射評価の原文。UKMTO公式・RSS・主要媒体の検索を試したが新しい資料なし）・UKMTO公式の警報240（発行12/12 09:22 JST）は、12/11 15:35 UTCにKhasab北東15海里の海峡内で出港中のタンカーが不明の飛翔体に左舷を被弾し乗組員は無事と伝えた（時間遅れの報告・Gulf Newsも同内容）・インド海運相は乗組員19人のMT Captain Leon（マーシャル諸島籍）が不明の飛翔体に被弾したと述べた（警報240の船と同一かは確認できず・Anadolu）・IRGC海軍は12/12、原油200万バレルを積んだ超大型タンカーがホルムズ海峡の南で機雷に触れて炎上したと主張した（船名なし・検証の記載なし・UKMTOに対応する警報なし・Anadolu）・フーシ派は12/12、ジッダ港や東西パイプラインのポンプ場などサウジの5標的を攻撃したと主張した（サウジ側は即時のコメントなし・独立した確認なし・Middle East Eye・Times of Israel〈Reuters配信〉）・イエメン政府は、アデンの沿岸警備隊本部が12/12に無人機で攻撃され4人が死亡したと発表した（Al Jazeera）・原油は12/12が週末で新しい終値なし（12/11終値はブレント2月物84.77ドル・WTI1月物77.20ドルのまま・下落の理由は報道で説明が分かれる）・UKMTO公式にホルムズ海峡の警報は240が最新（12/13 07:32 JST取得）・危機289日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し（機雷の警戒海域に12/12の主張を追記）",
+      "relatedNews": [
+        {
+          "title": "UKMTO警報240・Khasab北東15海里でタンカーが不明の飛翔体に被弾——乗組員は無事・船名と攻撃主体は公式の本文にない",
+          "url": "https://gulfnews.com/amp/story/uae%2Fuae-residents-update-houthi-missiles-at-riyadh-tanker-hit-near-hormuz-and-eu-gcc-talks-1.500781503",
+          "sourceLabel": "UKMTO公式・Gulf News（12/12）・Anadolu（12/12）"
+        },
+        {
+          "title": "IRGC海軍「超大型タンカーが機雷に触れて炎上」と主張——船名なし・検証の記載なし",
+          "url": "https://aa.com.tr/en/middle-east/supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc/4156705",
+          "sourceLabel": "Anadolu（12/12）"
+        },
+        {
+          "title": "フーシ派「サウジの5標的を攻撃した」と主張——ジッダ港・東西パイプラインのポンプ場ほか・サウジ側は即時のコメントなし",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline",
+          "sourceLabel": "Middle East Eye（12/12）"
+        },
+        {
+          "title": "アデンの沿岸警備隊本部が無人機で攻撃され4人死亡——イエメン政府側の発表・フーシ派の反応は記事になし",
+          "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+          "sourceLabel": "Al Jazeera（12/12）"
+        }
+      ]
     }
   ]
 }

@@ -1,49 +1,75 @@
 {
-  "updated": "2026年12月12日 07:13 日本時間JST",
+  "updated": "2026年12月13日 07:39 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-oil-1211",
-      "title": "原油12/11終値 ブレント2月物84.77ドル・WTI1月物77.20ドル——ともに約6%安で8月以来の安値",
-      "body": "Rigzone（Bloomberg配信・12/11）は、ブレント2月物が6%安の84.77ドル、WTI1月物が5.8%安の77.20ドルで引けたと伝え、世界的なリスク回避の動きとアルゴリズム取引の売りで8月以来の安値まで下げたと書く。Xinhua（The Star掲載）もブレント2月物84.77ドル（−5.41ドル）、WTI1月物77.20ドル（−4.71ドル）と伝える。",
-      "sourceLabel": "Rigzone（Bloomberg配信・12/11）・Xinhua（The Star掲載・12/11）",
-      "date": "2026年12月11日（現地）",
-      "label": "原油・市場",
-      "url": "https://www.rigzone.com/news/wire/oil_falls_to_august_low-11-dec-2026-185300-article/",
+      "id": "latest-ukmto240-1211",
+      "title": "UKMTO警報240・Khasab北東15海里でタンカーが不明の飛翔体に被弾——乗組員は無事・船名と攻撃主体は公式の本文にない",
+      "body": "UKMTO公式の警報240は、12/11 15:35 UTCにKhasab（オマーン）の北東15海里で、海峡を出る向きのタンカーが不明の飛翔体に左舷を被弾し、乗組員は全員無事と伝える（時間遅れの報告）。Gulf News（12/12）は同じ日時・位置を伝え、船名は書かない。Anadolu（12/12）によると、インド海運相は乗組員19人のMT Captain Leon（マーシャル諸島籍）が不明の飛翔体に被弾したと述べたが、警報240の船と同一かは記事から判断できない。",
+      "sourceLabel": "UKMTO公式・Gulf News（12/12）・Anadolu（12/12）",
+      "date": "2026年12月12日（現地）",
+      "label": "海上",
+      "url": "https://gulfnews.com/amp/story/uae%2Fuae-residents-update-houthi-missiles-at-riyadh-tanker-hit-near-hormuz-and-eu-gcc-talks-1.500781503",
       "isLatest": true
     },
     {
-      "id": "latest-irgc-mines-1211",
-      "title": "IRGC海軍「さらにタンカー2隻が機雷に触れた」と主張——船名なし・Reutersは検証できず",
-      "body": "Asharq Al-Awsat（12/11・Reuters配信）は、IRGC海軍が、石油タンカー2隻が海峡で機雷に触れ、爆発と激しい火災が起きたと述べたと伝える（位置はオマーンのガナム島の北と海峡東部）。船名は示されず、Reutersは独自に検証できなかったと書く。UKMTO公式にホルムズ海峡の対応する警報はない。",
-      "sourceLabel": "Asharq Al-Awsat（Reuters配信・12/11）",
-      "date": "2026年12月11日（現地）",
+      "id": "latest-irgc-supertanker-1212",
+      "title": "IRGC海軍「超大型タンカーが機雷に触れて炎上」と主張——船名なし・検証の記載なし",
+      "body": "Anadolu（12/12）は、IRGC海軍の広報部が土曜（12/12）に国営放送IRIB経由の声明で、原油200万バレルを積んだ超大型タンカーがホルムズ海峡の南で機雷に触れて炎上し、海峡南岸沖で放棄されたと述べたと伝える。船名はなく、記事に独立した検証の記述もない。UKMTO公式に対応する警報はない。",
+      "sourceLabel": "Anadolu（12/12）",
+      "date": "2026年12月12日（現地）",
       "label": "海上",
-      "url": "https://english.aawsat.com/world/5351565-iran-says-2-oil-tankers-hit-naval-mines-strait-hormuz",
+      "url": "https://aa.com.tr/en/middle-east/supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc/4156705",
       "isLatest": false
     },
     {
-      "id": "latest-centcom-170-1211",
-      "title": "CENTCOM「封鎖で進路を変えた商船は170隻」——12/6の166隻から増加・集計の基準日は不明",
-      "body": "Gulf News（12/11）は、CENTCOMが12/11（金）のXへの投稿で、対イラン封鎖を厳格に執行しており、進路を変えさせた商船は170隻になったと発表したと伝える。集計の基準日は記事に書かれていない。",
-      "sourceLabel": "Gulf News（12/11）",
-      "date": "2026年12月11日（現地）",
-      "label": "軍事",
-      "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736",
+      "id": "latest-houthi-saudi-1212",
+      "title": "フーシ派「サウジの5標的を攻撃した」と主張——ジッダ港・東西パイプラインのポンプ場ほか・サウジ側は即時のコメントなし",
+      "body": "Middle East Eye（12/12）は、フーシ派が土曜（12/12）、ジッダ港、リヤドの金融センター、東西パイプラインのポンプ場、ガス工場を含むサウジの標的に5件の作戦を行ったと述べたと伝え、記事は「There was no immediate comment from Saudi Arabia.」と書く。被害はフーシ派側の主張で、独立した確認はない。",
+      "sourceLabel": "Middle East Eye（12/12）",
+      "date": "2026年12月12日（現地）",
+      "label": "攻撃",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline",
       "isLatest": false
     },
     {
-      "id": "latest-pgsa-israel-1211",
-      "title": "PGSA「イスラエルの港に寄港した船は2027/1/1から24か月、ホルムズ海峡の通航を禁じる」と通告",
-      "body": "Maritime Executive（12/11）は、イランのPGSAが、イスラエルの港に寄港する船は2027年1月1日から24か月間、海峡の通過を許可されないと発表したと伝える。PGSAが規則に従っていないとみなした船の現行のリストは273隻で、違反をどう判定するかは示されていないと書く。",
-      "sourceLabel": "Maritime Executive（12/11）",
-      "date": "2026年12月11日（現地）",
-      "label": "海上",
-      "url": "https://maritime-executive.com/article/iran-escalates-hormuz-threat-to-include-ships-calling-at-israeli-ports",
+      "id": "latest-aden-1212",
+      "title": "アデンの沿岸警備隊本部が無人機で攻撃され4人死亡——イエメン政府側の発表・フーシ派の反応は記事になし",
+      "body": "Al Jazeera（12/12）は、地元当局の発表として、アデンの沿岸警備隊本部への無人機攻撃で少なくとも4人が死亡し、3人が負傷、2人が行方不明になったと伝える。政府軍の報道官は、フーシ派が3機の「自爆無人機」でアデンのタワヒ地区を攻撃したと述べた。政府側の発表で、第三者の検証はない。",
+      "sourceLabel": "Al Jazeera（12/12）",
+      "date": "2026年12月12日（現地）",
+      "label": "攻撃",
+      "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-anadolu-supertanker-1212",
+      "titleJa": "【Anadolu】IRGC海軍「超大型タンカーが機雷に触れて炎上」と主張",
+      "titleEn": "Anadolu (Dec 12): Supertanker catches fire after striking naval mine in Hormuz, Iran's IRGC says",
+      "title": "【Anadolu】IRGC海軍「超大型タンカーが機雷に触れて炎上」と主張",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月12日（現地）",
+      "summary": "Anadoluは、IRGC海軍の広報部が12/12に国営放送IRIB経由の声明で、原油200万バレルを積んだ超大型タンカーがホルムズ海峡の南で機雷に触れて炎上したと述べたと伝える。船名はなく、記事に検証の記述もない。インド側が述べたMT Captain Leonの被弾（警報240との同一性は不明）も別の記事で伝えている。",
+      "url": "https://aa.com.tr/en/middle-east/supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc/4156705",
+      "isLatest": true
+    },
+    {
+      "id": "osint-gulfnews-240-1212",
+      "titleJa": "【Gulf News】ホルムズ海峡でタンカーが被弾——Khasab北東15海里・乗組員は無事（UKMTO）",
+      "titleEn": "Gulf News (Dec 12): UAE residents update: Houthi missiles at Riyadh, tanker hit near Hormuz and EU-GCC talks",
+      "title": "【Gulf News】ホルムズ海峡でタンカーが被弾——Khasab北東15海里・乗組員は無事（UKMTO）",
+      "country": "UAE",
+      "media": "Gulf News",
+      "source": "Gulf News",
+      "date": "2026年12月12日（現地）",
+      "summary": "Gulf News（UAEの英字紙）は、UKMTOによるとタンカーが12/11 15:35 UTCにKhasab北東15海里の海峡内で、出港中に不明の飛翔体に左舷を被弾し、乗組員は全員無事と伝える。船名は書かれていない。同じ記事は、サウジ主導の連合がフーシ派によるリヤドへの弾道ミサイル2発を迎撃したとも伝える。",
+      "url": "https://gulfnews.com/amp/story/uae%2Fuae-residents-update-houthi-missiles-at-riyadh-tanker-hit-near-hormuz-and-eu-gcc-talks-1.500781503",
+      "isLatest": false
+    },
     {
       "id": "osint-anadolu-ukmto-1211",
       "titleJa": "【Anadolu】UKMTOの週報「ホルムズ海峡の通航は戦前より約80%少ない」",
@@ -55,7 +81,7 @@
       "date": "2026年12月11日（現地）",
       "summary": "Anadoluは、UKMTOが12/11に公表した週次報告で、12/3〜12/9の7日間にホルムズ海峡で検証できた通過は161件（出港70・入港91）で、戦前の水準より約80%少ないと述べたと伝える。161件はUKMTOが検証できた最低限の数とする。",
       "url": "https://aa.com.tr/en/us-israel-iran-war/strait-of-hormuz-shipping-traffic-down-80-from-pre-war-levels-uk-maritime-agency/4155976",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-gulfnews-170-1211",
@@ -2805,6 +2831,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月13日",
+      "items": [
+        {
+          "id": "latest-oil-1211",
+          "title": "原油12/11終値 ブレント2月物84.77ドル・WTI1月物77.20ドル——ともに約6%安で8月以来の安値",
+          "body": "Rigzone（Bloomberg配信・12/11）は、ブレント2月物が6%安の84.77ドル、WTI1月物が5.8%安の77.20ドルで引けたと伝え、世界的なリスク回避の動きとアルゴリズム取引の売りで8月以来の安値まで下げたと書く。Xinhua（The Star掲載）もブレント2月物84.77ドル（−5.41ドル）、WTI1月物77.20ドル（−4.71ドル）と伝える。",
+          "sourceLabel": "Rigzone（Bloomberg配信・12/11）・Xinhua（The Star掲載・12/11）",
+          "date": "2026年12月11日（現地）",
+          "label": "原油・市場",
+          "url": "https://www.rigzone.com/news/wire/oil_falls_to_august_low-11-dec-2026-185300-article/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-irgc-mines-1211",
+          "title": "IRGC海軍「さらにタンカー2隻が機雷に触れた」と主張——船名なし・Reutersは検証できず",
+          "body": "Asharq Al-Awsat（12/11・Reuters配信）は、IRGC海軍が、石油タンカー2隻が海峡で機雷に触れ、爆発と激しい火災が起きたと述べたと伝える（位置はオマーンのガナム島の北と海峡東部）。船名は示されず、Reutersは独自に検証できなかったと書く。UKMTO公式にホルムズ海峡の対応する警報はない。",
+          "sourceLabel": "Asharq Al-Awsat（Reuters配信・12/11）",
+          "date": "2026年12月11日（現地）",
+          "label": "海上",
+          "url": "https://english.aawsat.com/world/5351565-iran-says-2-oil-tankers-hit-naval-mines-strait-hormuz",
+          "isLatest": false
+        },
+        {
+          "id": "latest-centcom-170-1211",
+          "title": "CENTCOM「封鎖で進路を変えた商船は170隻」——12/6の166隻から増加・集計の基準日は不明",
+          "body": "Gulf News（12/11）は、CENTCOMが12/11（金）のXへの投稿で、対イラン封鎖を厳格に執行しており、進路を変えさせた商船は170隻になったと発表したと伝える。集計の基準日は記事に書かれていない。",
+          "sourceLabel": "Gulf News（12/11）",
+          "date": "2026年12月11日（現地）",
+          "label": "軍事",
+          "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736",
+          "isLatest": false
+        },
+        {
+          "id": "latest-pgsa-israel-1211",
+          "title": "PGSA「イスラエルの港に寄港した船は2027/1/1から24か月、ホルムズ海峡の通航を禁じる」と通告",
+          "body": "Maritime Executive（12/11）は、イランのPGSAが、イスラエルの港に寄港する船は2027年1月1日から24か月間、海峡の通過を許可されないと発表したと伝える。PGSAが規則に従っていないとみなした船の現行のリストは273隻で、違反をどう判定するかは示されていないと書く。",
+          "sourceLabel": "Maritime Executive（12/11）",
+          "date": "2026年12月11日（現地）",
+          "label": "海上",
+          "url": "https://maritime-executive.com/article/iran-escalates-hormuz-threat-to-include-ships-calling-at-israeli-ports",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月12日",
       "items": [

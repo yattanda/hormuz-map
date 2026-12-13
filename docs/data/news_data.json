@@ -1,49 +1,75 @@
 {
-  "updated": "2026年12月13日 07:39 日本時間JST",
+  "updated": "2026年12月14日 07:58 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-ukmto240-1211",
-      "title": "UKMTO警報240・Khasab北東15海里でタンカーが不明の飛翔体に被弾——乗組員は無事・船名と攻撃主体は公式の本文にない",
-      "body": "UKMTO公式の警報240は、12/11 15:35 UTCにKhasab（オマーン）の北東15海里で、海峡を出る向きのタンカーが不明の飛翔体に左舷を被弾し、乗組員は全員無事と伝える（時間遅れの報告）。Gulf News（12/12）は同じ日時・位置を伝え、船名は書かない。Anadolu（12/12）によると、インド海運相は乗組員19人のMT Captain Leon（マーシャル諸島籍）が不明の飛翔体に被弾したと述べたが、警報240の船と同一かは記事から判断できない。",
-      "sourceLabel": "UKMTO公式・Gulf News（12/12）・Anadolu（12/12）",
-      "date": "2026年12月12日（現地）",
+      "id": "latest-mines5-1213",
+      "title": "IRGC「タンカー計5隻が機雷に触れて炎上」と主張——CENTCOMは否定・船名なし・独立した確認なし",
+      "body": "Times of Israel（Reuters配信・12/13）は、IRGC海軍が12/13の未明以降にホルムズ海峡でタンカー5隻（当初3隻、のち2隻追加）が機雷に触れて炎上したと述べたと伝える。船名・被害の記載はなく、Reutersは独自に検証できないとする。CNBCによると、CENTCOMはXで、国際的に認められた航路を通航中に機雷に触れた船はないと否定した。Gulf Newsは、JMICが機雷接触の主張は公的機関に確認されていないとしたと伝える。",
+      "sourceLabel": "Times of Israel（Reuters配信・12/13）・CNBC（12/13）・Gulf News（12/14）",
+      "date": "2026年12月13日（現地）",
       "label": "海上",
-      "url": "https://gulfnews.com/amp/story/uae%2Fuae-residents-update-houthi-missiles-at-riyadh-tanker-hit-near-hormuz-and-eu-gcc-talks-1.500781503",
+      "url": "https://www.timesofisrael.com/liveblog_entry/iran-claims-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/",
       "isLatest": true
     },
     {
-      "id": "latest-irgc-supertanker-1212",
-      "title": "IRGC海軍「超大型タンカーが機雷に触れて炎上」と主張——船名なし・検証の記載なし",
-      "body": "Anadolu（12/12）は、IRGC海軍の広報部が土曜（12/12）に国営放送IRIB経由の声明で、原油200万バレルを積んだ超大型タンカーがホルムズ海峡の南で機雷に触れて炎上し、海峡南岸沖で放棄されたと述べたと伝える。船名はなく、記事に独立した検証の記述もない。UKMTO公式に対応する警報はない。",
-      "sourceLabel": "Anadolu（12/12）",
-      "date": "2026年12月12日（現地）",
-      "label": "海上",
-      "url": "https://aa.com.tr/en/middle-east/supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc/4156705",
+      "id": "latest-houthi-children-1213",
+      "title": "フーシ派側「空爆で子ども6人を含む死者」と主張・IRGCは米無人機の撃墜を主張——APはいずれも独自に確認できず",
+      "body": "ABC（AP配信・12/13）は、フーシ派が運営する保健省の報道官が、空爆で子ども6人を含む死者が出たと述べたと伝え、APは独自に確認できず、サウジ当局は取材に応じていないとする。同記事は、IRGCが米軍はMQ-9無人機を一晩のうちに失ったと述べたことも伝え、APは独自に確認できないとする。",
+      "sourceLabel": "ABC（AP配信・12/13）",
+      "date": "2026年12月13日（現地）",
+      "label": "攻撃",
+      "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
       "isLatest": false
     },
     {
-      "id": "latest-houthi-saudi-1212",
-      "title": "フーシ派「サウジの5標的を攻撃した」と主張——ジッダ港・東西パイプラインのポンプ場ほか・サウジ側は即時のコメントなし",
-      "body": "Middle East Eye（12/12）は、フーシ派が土曜（12/12）、ジッダ港、リヤドの金融センター、東西パイプラインのポンプ場、ガス工場を含むサウジの標的に5件の作戦を行ったと述べたと伝え、記事は「There was no immediate comment from Saudi Arabia.」と書く。被害はフーシ派側の主張で、独立した確認はない。",
-      "sourceLabel": "Middle East Eye（12/12）",
-      "date": "2026年12月12日（現地）",
-      "label": "攻撃",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline",
+      "id": "latest-eisenkot-1213",
+      "title": "イスラエルのアイゼンコット新首相、12/20以降の週にトランプ氏と会談の見通し——サウジ国防相も緊張緩和を米国に伝える予定",
+      "body": "Geo News（Reuters配信・12/14）は、イスラエルと米国の当局者の話として、アイゼンコット氏が12/20以降の週にフロリダのマール・ア・ラーゴでトランプ大統領と会う見通しと伝える。同記事は、サウジのハリド国防相が緊張緩和に向けたサウジの取り組みを米国に伝える予定とも書く（匿名のサウジ当局者の話・Axios経由）。会談の日程は確定していない。",
+      "sourceLabel": "Geo News（Reuters配信・12/14）",
+      "date": "2026年12月13日（現地）",
+      "label": "外交",
+      "url": "https://www.geo.tv/latest/694967-saudi-minister-to-urge-iran-de-escalation-as-israels-eisenkot-prepares-for-trump-talks",
       "isLatest": false
     },
     {
-      "id": "latest-aden-1212",
-      "title": "アデンの沿岸警備隊本部が無人機で攻撃され4人死亡——イエメン政府側の発表・フーシ派の反応は記事になし",
-      "body": "Al Jazeera（12/12）は、地元当局の発表として、アデンの沿岸警備隊本部への無人機攻撃で少なくとも4人が死亡し、3人が負傷、2人が行方不明になったと伝える。政府軍の報道官は、フーシ派が3機の「自爆無人機」でアデンのタワヒ地区を攻撃したと述べた。政府側の発表で、第三者の検証はない。",
-      "sourceLabel": "Al Jazeera（12/12）",
-      "date": "2026年12月12日（現地）",
-      "label": "攻撃",
-      "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+      "id": "latest-fujairah-1213",
+      "title": "FT「米国がフジャイラ沖の待機海域への防空拡大を検討」と二次的に報道——決定の発表なし",
+      "body": "DNE Africa（12/14）は、Financial Timesの報道をAsharq Business経由で伝え、米国が攻撃の拡大を受けて、フジャイラ沖のタンカー待機海域まで防空の範囲を広げる案を検討していると述べる。広い防空の決定は発表されていない。FTの原文は未確認で、フジャイラの施設・船舶の被害は記事にない。",
+      "sourceLabel": "DNE Africa（12/14。FT〈Asharq Business経由〉の二次的な報道）",
+      "date": "2026年12月13日（現地）",
+      "label": "軍事",
+      "url": "https://africa.dailynewsegypt.com/strait-of-hormuz-traffic-fujairah/",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-anadolu-centcom-1213",
+      "titleJa": "【Anadolu】CENTCOM「国際的に認められた航路で機雷に触れた船はない」とイランの5隻の主張を否定",
+      "titleEn": "Anadolu: US rejects Iranian claim that 5 ships hit mines in Hormuz",
+      "title": "【Anadolu】CENTCOM「国際的に認められた航路で機雷に触れた船はない」とイランの5隻の主張を否定",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月13日（現地）",
+      "summary": "Anadoluは、CENTCOMがXへの投稿で、IRGCの5隻が機雷に触れたとの主張を退け、海峡の主要航路は米軍が機雷を除去済みで今も安全だと述べたと伝える。投稿の時刻は記事にない。同社の別の記事は、IRGCが2隻を追加して計5隻と述べたと伝えるが、船名はない。",
+      "url": "https://aa.com.tr/en/americas/us-rejects-iranian-claim-that-5-ships-hit-mines-in-hormuz/4157697",
+      "isLatest": true
+    },
+    {
+      "id": "osint-gulfnews-factcheck-1213",
+      "titleJa": "【Gulf News】IRGCの「タンカー5隻が機雷に接触」を検証——主張は公的機関に確認されていない",
+      "titleEn": "Gulf News: Fact check: Iran reports five tankers hit mines in Hormuz; US disputes IRGC claim",
+      "title": "【Gulf News】IRGCの「タンカー5隻が機雷に接触」を検証——主張は公的機関に確認されていない",
+      "country": "UAE",
+      "media": "Gulf News",
+      "source": "Gulf News",
+      "date": "2026年12月13日（現地）",
+      "summary": "Gulf Newsは、IRGCのタンカー5隻の機雷接触の主張を検証する記事で、記事自身は報じられた炎上が起きたかを独立には確認できないと書く。JMICも、機雷接触の主張は公的機関に確認されていないと述べたと伝える。米側はこの主張を否定している。",
+      "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480",
+      "isLatest": false
+    },
     {
       "id": "osint-anadolu-supertanker-1212",
       "titleJa": "【Anadolu】IRGC海軍「超大型タンカーが機雷に触れて炎上」と主張",
@@ -55,7 +81,7 @@
       "date": "2026年12月12日（現地）",
       "summary": "Anadoluは、IRGC海軍の広報部が12/12に国営放送IRIB経由の声明で、原油200万バレルを積んだ超大型タンカーがホルムズ海峡の南で機雷に触れて炎上したと述べたと伝える。船名はなく、記事に検証の記述もない。インド側が述べたMT Captain Leonの被弾（警報240との同一性は不明）も別の記事で伝えている。",
       "url": "https://aa.com.tr/en/middle-east/supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc/4156705",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-gulfnews-240-1212",
@@ -2831,6 +2857,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月14日",
+      "items": [
+        {
+          "id": "latest-ukmto240-1211",
+          "title": "UKMTO警報240・Khasab北東15海里でタンカーが不明の飛翔体に被弾——乗組員は無事・船名と攻撃主体は公式の本文にない",
+          "body": "UKMTO公式の警報240は、12/11 15:35 UTCにKhasab（オマーン）の北東15海里で、海峡を出る向きのタンカーが不明の飛翔体に左舷を被弾し、乗組員は全員無事と伝える（時間遅れの報告）。Gulf News（12/12）は同じ日時・位置を伝え、船名は書かない。Anadolu（12/12）によると、インド海運相は乗組員19人のMT Captain Leon（マーシャル諸島籍）が不明の飛翔体に被弾したと述べたが、警報240の船と同一かは記事から判断できない。",
+          "sourceLabel": "UKMTO公式・Gulf News（12/12）・Anadolu（12/12）",
+          "date": "2026年12月12日（現地）",
+          "label": "海上",
+          "url": "https://gulfnews.com/amp/story/uae%2Fuae-residents-update-houthi-missiles-at-riyadh-tanker-hit-near-hormuz-and-eu-gcc-talks-1.500781503",
+          "isLatest": false
+        },
+        {
+          "id": "latest-irgc-supertanker-1212",
+          "title": "IRGC海軍「超大型タンカーが機雷に触れて炎上」と主張——船名なし・検証の記載なし",
+          "body": "Anadolu（12/12）は、IRGC海軍の広報部が土曜（12/12）に国営放送IRIB経由の声明で、原油200万バレルを積んだ超大型タンカーがホルムズ海峡の南で機雷に触れて炎上し、海峡南岸沖で放棄されたと述べたと伝える。船名はなく、記事に独立した検証の記述もない。UKMTO公式に対応する警報はない。",
+          "sourceLabel": "Anadolu（12/12）",
+          "date": "2026年12月12日（現地）",
+          "label": "海上",
+          "url": "https://aa.com.tr/en/middle-east/supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc/4156705",
+          "isLatest": false
+        },
+        {
+          "id": "latest-houthi-saudi-1212",
+          "title": "フーシ派「サウジの5標的を攻撃した」と主張——ジッダ港・東西パイプラインのポンプ場ほか・サウジ側は即時のコメントなし",
+          "body": "Middle East Eye（12/12）は、フーシ派が土曜（12/12）、ジッダ港、リヤドの金融センター、東西パイプラインのポンプ場、ガス工場を含むサウジの標的に5件の作戦を行ったと述べたと伝え、記事は「There was no immediate comment from Saudi Arabia.」と書く。被害はフーシ派側の主張で、独立した確認はない。",
+          "sourceLabel": "Middle East Eye（12/12）",
+          "date": "2026年12月12日（現地）",
+          "label": "攻撃",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline",
+          "isLatest": false
+        },
+        {
+          "id": "latest-aden-1212",
+          "title": "アデンの沿岸警備隊本部が無人機で攻撃され4人死亡——イエメン政府側の発表・フーシ派の反応は記事になし",
+          "body": "Al Jazeera（12/12）は、地元当局の発表として、アデンの沿岸警備隊本部への無人機攻撃で少なくとも4人が死亡し、3人が負傷、2人が行方不明になったと伝える。政府軍の報道官は、フーシ派が3機の「自爆無人機」でアデンのタワヒ地区を攻撃したと述べた。政府側の発表で、第三者の検証はない。",
+          "sourceLabel": "Al Jazeera（12/12）",
+          "date": "2026年12月12日（現地）",
+          "label": "攻撃",
+          "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月13日",
       "items": [

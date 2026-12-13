@@ -4706,6 +4706,29 @@
           "sourceLabel": "Al Jazeera（12/12）"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "2026/12/14 07:58",
+      "blockadeDay": 290,
+      "summary": "【重大更新】前回分の裏取り：継続9件（警報205〜230・234・236の船名・攻撃主体、IRGCの機雷主張の裏付け〈12/13の5隻の主張もReuters・APは検証できず・CENTCOMは否定・JMICは公的な確認なしと述べた〉、警報224と貨物船、ラス・タヌラ・ホデイダ港の被害、イエメン政府軍の主張〈12/13の1,057件・271人は過去24時間の自己申告で、12/12の854件・384人とは数え方が違い比べられない〉、サウジ南部の死者数、ガリバフ氏12/1の発言の原文、Fogasの原文、CENTCOMのF-16誤射評価の原文。UKMTO公式・RSS・主要媒体の検索を試したが新しい資料なし）・IRGC海軍は12/13、タンカー計5隻（当初3隻、のち2隻追加）が機雷に触れて炎上したと主張した（船名なし・独立した確認なし・CENTCOMは否定・UKMTOに対応する警報なし・Times of Israel〈Reuters配信〉・CNBC・Gulf News）・IRGCは米無人機の撃墜を主張した（APは独自に確認できず）・フーシ派側は空爆で子ども6人を含む死者が出たと主張した（AP配信・独立した確認なし）・イエメン政府軍は過去24時間に1,057回の攻撃を行い271人を殺傷したと発表した（Arab News）・アイゼンコット氏が12/10夜（現地）にイスラエル首相に就任し、Reutersは12/20以降の週にトランプ氏と会談する見通しと伝えた（Times of Israel・Geo News〈Reuters配信〉。前回の「12/11就任」は現地時間の12/10夜に改めた）・FTは米国がフジャイラ沖の待機海域への防空拡大を検討と報じたと二次的に伝わった（DNE Africa・決定の発表なし）・原油は週末で新しい終値なし（12/11終値はブレント2月物84.77ドル・WTI1月物77.20ドルで、Yahoo Finance〈NYMEXのデータ〉とRigzone〈Bloomberg配信〉が一致）・UKMTO公式にホルムズ海峡の警報は240が最新（12/14 07:41 JST取得）・危機290日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し（機雷の警戒海域に12/13の主張を追記）",
+      "relatedNews": [
+        {
+          "title": "IRGC「タンカー計5隻が機雷に触れて炎上」と主張——CENTCOMは否定・船名なし・独立した確認なし",
+          "url": "https://www.timesofisrael.com/liveblog_entry/iran-claims-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/",
+          "sourceLabel": "Times of Israel（Reuters配信・12/13）"
+        },
+        {
+          "title": "フーシ派側「空爆で子ども6人を含む死者」と主張・IRGCは米無人機の撃墜を主張",
+          "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
+          "sourceLabel": "ABC（AP配信・12/13）"
+        },
+        {
+          "title": "イスラエルのアイゼンコット新首相、12/20以降の週にトランプ氏と会談の見通し",
+          "url": "https://www.geo.tv/latest/694967-saudi-minister-to-urge-iran-de-escalation-as-israels-eisenkot-prepares-for-trump-talks",
+          "sourceLabel": "Geo News（Reuters配信・12/14）"
+        }
+      ]
     }
   ]
 }

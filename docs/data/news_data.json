@@ -1,49 +1,75 @@
 {
-  "updated": "2026年12月14日 07:58 日本時間JST",
+  "updated": "2026年12月15日 07:19 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-mines5-1213",
-      "title": "IRGC「タンカー計5隻が機雷に触れて炎上」と主張——CENTCOMは否定・船名なし・独立した確認なし",
-      "body": "Times of Israel（Reuters配信・12/13）は、IRGC海軍が12/13の未明以降にホルムズ海峡でタンカー5隻（当初3隻、のち2隻追加）が機雷に触れて炎上したと述べたと伝える。船名・被害の記載はなく、Reutersは独自に検証できないとする。CNBCによると、CENTCOMはXで、国際的に認められた航路を通航中に機雷に触れた船はないと否定した。Gulf Newsは、JMICが機雷接触の主張は公的機関に確認されていないとしたと伝える。",
-      "sourceLabel": "Times of Israel（Reuters配信・12/13）・CNBC（12/13）・Gulf News（12/14）",
-      "date": "2026年12月13日（現地）",
+      "id": "latest-ukmto241-1214",
+      "title": "UKMTO警報241・Limah北東11海里でタンカーが不明の飛翔体に被弾し火災——死傷の報告なし・船名と攻撃主体は不明",
+      "body": "UKMTO公式の警報241は、12/14 00:05 UTC（09:05 JST）の事案として、Limah（オマーン）の北東11海里で、ホルムズ海峡を出る向きのタンカーが右舷に不明の飛翔体を受けて船内で火災が起きたと伝える。Asharq Al-Awsat（12/14）は、UKMTOの話として、死傷者の報告はないと書く。公式の本文に船名・船籍・攻撃主体の記載はない。同日にはKhasab近くのダウ船で3人が負傷し2人が行方不明とする警報243も出た。",
+      "sourceLabel": "UKMTO公式（12/15 07:08 JST取得）・Asharq Al-Awsat（12/14）",
+      "date": "2026年12月14日（現地）",
       "label": "海上",
-      "url": "https://www.timesofisrael.com/liveblog_entry/iran-claims-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/",
+      "url": "https://english.aawsat.com/gulf/5352395-kuwait-condemns-iranian-attacks-its-territory-tanker-hit-near-strait-hormuz",
       "isLatest": true
     },
     {
-      "id": "latest-houthi-children-1213",
-      "title": "フーシ派側「空爆で子ども6人を含む死者」と主張・IRGCは米無人機の撃墜を主張——APはいずれも独自に確認できず",
-      "body": "ABC（AP配信・12/13）は、フーシ派が運営する保健省の報道官が、空爆で子ども6人を含む死者が出たと述べたと伝え、APは独自に確認できず、サウジ当局は取材に応じていないとする。同記事は、IRGCが米軍はMQ-9無人機を一晩のうちに失ったと述べたことも伝え、APは独自に確認できないとする。",
-      "sourceLabel": "ABC（AP配信・12/13）",
-      "date": "2026年12月13日（現地）",
-      "label": "攻撃",
-      "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
+      "id": "latest-dhow243-1214",
+      "title": "Khasab近くのダウ船で3人負傷・2人行方不明——媒体はUAE船のMSV Emirates 5・インド人乗組員と伝える・攻撃主体は不明",
+      "body": "Kurdistan24（12/14）は、UAE船のMSV Emirates 5がオマーンのKhasab沖で12/13（日曜）に攻撃され、インド人3人が負傷、2人が行方不明、6人が救助されたと伝える。攻撃主体は書かれていない。UKMTO公式の警報243（発行12/14 15:55 UTC）はKhasab近くのダウ船で乗組員3人が負傷し2人が行方不明と伝えるが、本文に発生時刻・船名の記載はなく、媒体の報じる船との対応は公式の本文では確認できない。",
+      "sourceLabel": "Kurdistan24（12/14）・UKMTO公式（12/15 07:08 JST取得）",
+      "date": "2026年12月14日（現地）",
+      "label": "海上",
+      "url": "https://www.kurdistan24.net/en/story/960164/emirati-vessel-attacked-in-strait-of-hormuz-three-indians-injured-and-two-missing",
       "isLatest": false
     },
     {
-      "id": "latest-eisenkot-1213",
-      "title": "イスラエルのアイゼンコット新首相、12/20以降の週にトランプ氏と会談の見通し——サウジ国防相も緊張緩和を米国に伝える予定",
-      "body": "Geo News（Reuters配信・12/14）は、イスラエルと米国の当局者の話として、アイゼンコット氏が12/20以降の週にフロリダのマール・ア・ラーゴでトランプ大統領と会う見通しと伝える。同記事は、サウジのハリド国防相が緊張緩和に向けたサウジの取り組みを米国に伝える予定とも書く（匿名のサウジ当局者の話・Axios経由）。会談の日程は確定していない。",
-      "sourceLabel": "Geo News（Reuters配信・12/14）",
-      "date": "2026年12月13日（現地）",
-      "label": "外交",
-      "url": "https://www.geo.tv/latest/694967-saudi-minister-to-urge-iran-de-escalation-as-israels-eisenkot-prepares-for-trump-talks",
-      "isLatest": false
-    },
-    {
-      "id": "latest-fujairah-1213",
-      "title": "FT「米国がフジャイラ沖の待機海域への防空拡大を検討」と二次的に報道——決定の発表なし",
-      "body": "DNE Africa（12/14）は、Financial Timesの報道をAsharq Business経由で伝え、米国が攻撃の拡大を受けて、フジャイラ沖のタンカー待機海域まで防空の範囲を広げる案を検討していると述べる。広い防空の決定は発表されていない。FTの原文は未確認で、フジャイラの施設・船舶の被害は記事にない。",
-      "sourceLabel": "DNE Africa（12/14。FT〈Asharq Business経由〉の二次的な報道）",
-      "date": "2026年12月13日（現地）",
+      "id": "latest-rezaei-1214",
+      "title": "イラン最高国家安全保障会議の書記「封鎖を破る最初の命令が軍に出された」——米艦が一定の距離に近づけば攻撃と指示",
+      "body": "Reuters配信（KFGO・12/14）は、イラン最高国家安全保障会議のモフセン・レザイ書記が国営テレビで、封鎖を破るための最初の命令が軍参謀本部から出されたと述べたと伝える。米艦が一定の距離より近づけば攻撃するよう指示したが、距離は明らかにしなかった。標的は米艦で、商船への命令ではない。米側の反応は確認できていない。",
+      "sourceLabel": "Reuters配信（KFGO・12/14）",
+      "date": "2026年12月14日（現地）",
       "label": "軍事",
-      "url": "https://africa.dailynewsegypt.com/strait-of-hormuz-traffic-fujairah/",
+      "url": "https://kfgo.com/2026/12/14/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/",
+      "isLatest": false
+    },
+    {
+      "id": "latest-kuwait-1214",
+      "title": "イラン「クウェートの米軍使用基地を無人機で攻撃」と主張——CENTCOM報道官は「すべて迎撃・主張は虚偽」とDaily Wireが伝える",
+      "body": "Stars and Stripes（12/14）は、イランがクウェートの米軍が使うアリ・アル・サレム空軍基地への無人機攻撃を主張し、米軍無人機の管制通信センターを標的にしたと述べたと伝える。クウェート軍は敵の無人機に対処中と述べ、外務省は非難した。Daily Wireは、CENTCOM報道官がここ数時間のIRGCの無人機攻撃はすべて迎撃されイランの主張は虚偽だと述べたと伝える。独立した被害の確認はない。",
+      "sourceLabel": "Stars and Stripes（12/14）・Daily Wire（12/14）",
+      "date": "2026年12月14日（現地）",
+      "label": "攻撃",
+      "url": "https://www.stripes.com/theaters/middle_east/2026-12-14/iran-trump-veto-ndaa-drone-attack-kuwait-23755321.html",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-almonitor-jeddah-1214",
+      "titleJa": "【Al-Monitor】フーシ派がジッダ港の船舶・作業員に即時退避を要求——港を「正当な標的」と宣言",
+      "titleEn": "Houthis order evacuation of Jeddah port in Saudi Arabia, declare it a target (Al-Monitor)",
+      "title": "【Al-Monitor】フーシ派がジッダ港の船舶・作業員に即時退避を要求——港を「正当な標的」と宣言",
+      "country": "米国",
+      "media": "Al-Monitor",
+      "source": "Al-Monitor",
+      "date": "2026年12月14日（現地）",
+      "summary": "Al-Monitorは、フーシ派が12/14（月）にサウジのジッダ港について、労働者と船舶に「ただちに」退避するよう求め、同港を標的と宣言したと伝える。実際の攻撃や被害は記事にない。サウジ側の確認・否定も取得できていない。サウジのムハンマド皇太子は同日のG20首脳会議にビデオで参加し、ホルムズ海峡とバブエルマンデブ海峡を含む海上交通路の安全は共通の責任だと述べた（Al-Monitor）。",
+      "url": "https://www.al-monitor.com/originals/2026/12/houthis-threaten-jeddah-port-saudi-arabia-reports-drone-attack-what-know",
+      "isLatest": true
+    },
+    {
+      "id": "osint-anadolu-ukmto242-1214",
+      "titleJa": "【Anadolu】UKMTO、海峡に入る向きのタンカーの事案を「攻撃」に分類・乗組員の負傷なし",
+      "titleEn": "British maritime agency reports incident involving tanker in Strait of Hormuz (Anadolu)",
+      "title": "【Anadolu】UKMTO、海峡に入る向きのタンカーの事案を「攻撃」に分類・乗組員の負傷なし",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月14日（現地）",
+      "summary": "Anadoluは、UKMTOが海峡に入る向きのタンカーの事案を「攻撃」に分類し、乗組員の負傷と環境への影響は報告されていないと伝える。UKMTOは「12/13の1950GMTの事案についての遅れた報告」を受けたと書くが、文意は発生時刻か受信時刻かを断定できない。船名・攻撃主体は記事にない。",
+      "url": "https://www.aa.com.tr/en/middle-east/british-maritime-agency-reports-incident-involving-tanker-in-strait-of-hormuz/4158265",
+      "isLatest": false
+    },
     {
       "id": "osint-anadolu-centcom-1213",
       "titleJa": "【Anadolu】CENTCOM「国際的に認められた航路で機雷に触れた船はない」とイランの5隻の主張を否定",
@@ -55,7 +81,7 @@
       "date": "2026年12月13日（現地）",
       "summary": "Anadoluは、CENTCOMがXへの投稿で、IRGCの5隻が機雷に触れたとの主張を退け、海峡の主要航路は米軍が機雷を除去済みで今も安全だと述べたと伝える。投稿の時刻は記事にない。同社の別の記事は、IRGCが2隻を追加して計5隻と述べたと伝えるが、船名はない。",
       "url": "https://aa.com.tr/en/americas/us-rejects-iranian-claim-that-5-ships-hit-mines-in-hormuz/4157697",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-gulfnews-factcheck-1213",
@@ -2857,6 +2883,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月15日",
+      "items": [
+        {
+          "id": "latest-mines5-1213",
+          "title": "IRGC「タンカー計5隻が機雷に触れて炎上」と主張——CENTCOMは否定・船名なし・独立した確認なし",
+          "body": "Times of Israel（Reuters配信・12/13）は、IRGC海軍が12/13の未明以降にホルムズ海峡でタンカー5隻（当初3隻、のち2隻追加）が機雷に触れて炎上したと述べたと伝える。船名・被害の記載はなく、Reutersは独自に検証できないとする。CNBCによると、CENTCOMはXで、国際的に認められた航路を通航中に機雷に触れた船はないと否定した。Gulf Newsは、JMICが機雷接触の主張は公的機関に確認されていないとしたと伝える。",
+          "sourceLabel": "Times of Israel（Reuters配信・12/13）・CNBC（12/13）・Gulf News（12/14）",
+          "date": "2026年12月13日（現地）",
+          "label": "海上",
+          "url": "https://www.timesofisrael.com/liveblog_entry/iran-claims-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-houthi-children-1213",
+          "title": "フーシ派側「空爆で子ども6人を含む死者」と主張・IRGCは米無人機の撃墜を主張——APはいずれも独自に確認できず",
+          "body": "ABC（AP配信・12/13）は、フーシ派が運営する保健省の報道官が、空爆で子ども6人を含む死者が出たと述べたと伝え、APは独自に確認できず、サウジ当局は取材に応じていないとする。同記事は、IRGCが米軍はMQ-9無人機を一晩のうちに失ったと述べたことも伝え、APは独自に確認できないとする。",
+          "sourceLabel": "ABC（AP配信・12/13）",
+          "date": "2026年12月13日（現地）",
+          "label": "攻撃",
+          "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
+          "isLatest": false
+        },
+        {
+          "id": "latest-eisenkot-1213",
+          "title": "イスラエルのアイゼンコット新首相、12/20以降の週にトランプ氏と会談の見通し——サウジ国防相も緊張緩和を米国に伝える予定",
+          "body": "Geo News（Reuters配信・12/14）は、イスラエルと米国の当局者の話として、アイゼンコット氏が12/20以降の週にフロリダのマール・ア・ラーゴでトランプ大統領と会う見通しと伝える。同記事は、サウジのハリド国防相が緊張緩和に向けたサウジの取り組みを米国に伝える予定とも書く（匿名のサウジ当局者の話・Axios経由）。会談の日程は確定していない。",
+          "sourceLabel": "Geo News（Reuters配信・12/14）",
+          "date": "2026年12月13日（現地）",
+          "label": "外交",
+          "url": "https://www.geo.tv/latest/694967-saudi-minister-to-urge-iran-de-escalation-as-israels-eisenkot-prepares-for-trump-talks",
+          "isLatest": false
+        },
+        {
+          "id": "latest-fujairah-1213",
+          "title": "FT「米国がフジャイラ沖の待機海域への防空拡大を検討」と二次的に報道——決定の発表なし",
+          "body": "DNE Africa（12/14）は、Financial Timesの報道をAsharq Business経由で伝え、米国が攻撃の拡大を受けて、フジャイラ沖のタンカー待機海域まで防空の範囲を広げる案を検討していると述べる。広い防空の決定は発表されていない。FTの原文は未確認で、フジャイラの施設・船舶の被害は記事にない。",
+          "sourceLabel": "DNE Africa（12/14。FT〈Asharq Business経由〉の二次的な報道）",
+          "date": "2026年12月13日（現地）",
+          "label": "軍事",
+          "url": "https://africa.dailynewsegypt.com/strait-of-hormuz-traffic-fujairah/",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月14日",
       "items": [

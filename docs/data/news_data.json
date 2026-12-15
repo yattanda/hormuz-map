@@ -1,49 +1,62 @@
 {
-  "updated": "2026年12月15日 07:19 日本時間JST",
+  "updated": "2026年12月16日 07:59 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-ukmto241-1214",
-      "title": "UKMTO警報241・Limah北東11海里でタンカーが不明の飛翔体に被弾し火災——死傷の報告なし・船名と攻撃主体は不明",
-      "body": "UKMTO公式の警報241は、12/14 00:05 UTC（09:05 JST）の事案として、Limah（オマーン）の北東11海里で、ホルムズ海峡を出る向きのタンカーが右舷に不明の飛翔体を受けて船内で火災が起きたと伝える。Asharq Al-Awsat（12/14）は、UKMTOの話として、死傷者の報告はないと書く。公式の本文に船名・船籍・攻撃主体の記載はない。同日にはKhasab近くのダウ船で3人が負傷し2人が行方不明とする警報243も出た。",
-      "sourceLabel": "UKMTO公式（12/15 07:08 JST取得）・Asharq Al-Awsat（12/14）",
-      "date": "2026年12月14日（現地）",
+      "id": "latest-ukmto245-1215",
+      "title": "UKMTO警報245・Khasab西11海里でLNGタンカーが不明の飛翔体に被弾し機関室火災——乗組員は全員無事・船名はAl Kharsaahとgcaptainが伝える・攻撃主体は不明",
+      "body": "UKMTO公式の警報245（発行12/15 08:37 UTC＝17:37 JST）は、ホルムズ海峡内のKhasab（オマーン）の西11海里で、海峡を出る向きのLNGタンカーの保安責任者が、不明の飛翔体を受けて機関室で火災が起きたと報告したと伝える。乗組員は全員無事で、被害の程度と環境への影響は不明。公式の本文に発生時刻・船名・攻撃主体の記載はない。gCaptain（12/15）は、船をNakilat共同所有のLNG運搬船Al Kharsaahとし、Nakilatの声明は火災に触れていないと付記する。同日にはタンカー（244）とバルク船（247）の被弾を伝える警報も出た。",
+      "sourceLabel": "UKMTO公式（12/16 07:50 JST取得）・gCaptain（12/15）",
+      "date": "2026年12月15日（現地）",
       "label": "海上",
-      "url": "https://english.aawsat.com/gulf/5352395-kuwait-condemns-iranian-attacks-its-territory-tanker-hit-near-strait-hormuz",
+      "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
       "isLatest": true
     },
     {
-      "id": "latest-dhow243-1214",
-      "title": "Khasab近くのダウ船で3人負傷・2人行方不明——媒体はUAE船のMSV Emirates 5・インド人乗組員と伝える・攻撃主体は不明",
-      "body": "Kurdistan24（12/14）は、UAE船のMSV Emirates 5がオマーンのKhasab沖で12/13（日曜）に攻撃され、インド人3人が負傷、2人が行方不明、6人が救助されたと伝える。攻撃主体は書かれていない。UKMTO公式の警報243（発行12/14 15:55 UTC）はKhasab近くのダウ船で乗組員3人が負傷し2人が行方不明と伝えるが、本文に発生時刻・船名の記載はなく、媒体の報じる船との対応は公式の本文では確認できない。",
-      "sourceLabel": "Kurdistan24（12/14）・UKMTO公式（12/15 07:08 JST取得）",
-      "date": "2026年12月14日（現地）",
+      "id": "latest-ukmto247-1215",
+      "title": "UKMTO警報247・Khasab北東17海里のバルク船が不明の飛翔体に被弾——乗組員の状況は未確認・事案は月曜（12/14）とTradeWindsが伝える",
+      "body": "UKMTO公式の警報247（発行12/15 12:18 UTC＝21:18 JST）は、time-lateの報告として、Khasab北東17海里で、海峡を出る向きのバルク船が不明の飛翔体を受けたと伝える。乗組員の状況は未確認で、環境への影響の報告はない。公式の本文に発生時刻・船名・攻撃主体の記載はない。TradeWinds（12/15）は、事案は月曜（12/14）に起きたが、UKMTOが報告したのは火曜だと書く。同じ海峡内では、警報244（タンカー・乗組員は全員無事で自力航行を続けた）も出ている。",
+      "sourceLabel": "UKMTO公式（12/16 07:50 JST取得）・TradeWinds（12/15）",
+      "date": "2026年12月15日（現地）",
       "label": "海上",
-      "url": "https://www.kurdistan24.net/en/story/960164/emirati-vessel-attacked-in-strait-of-hormuz-three-indians-injured-and-two-missing",
+      "url": "https://www.tradewindsnews.com/bulkers/bulker-struck-in-strait-of-hormuz-with-crew-status-unknown-says-ukmto/2-1-2089372",
       "isLatest": false
     },
     {
-      "id": "latest-rezaei-1214",
-      "title": "イラン最高国家安全保障会議の書記「封鎖を破る最初の命令が軍に出された」——米艦が一定の距離に近づけば攻撃と指示",
-      "body": "Reuters配信（KFGO・12/14）は、イラン最高国家安全保障会議のモフセン・レザイ書記が国営テレビで、封鎖を破るための最初の命令が軍参謀本部から出されたと述べたと伝える。米艦が一定の距離より近づけば攻撃するよう指示したが、距離は明らかにしなかった。標的は米艦で、商船への命令ではない。米側の反応は確認できていない。",
-      "sourceLabel": "Reuters配信（KFGO・12/14）",
-      "date": "2026年12月14日（現地）",
+      "id": "latest-rezaei-1215",
+      "title": "イラン最高国家安全保障会議の書記「封鎖を破る具体的な措置が取られている」——作戦は段階的に進むと述べ、中身は示さず",
+      "body": "Arab News（Reuters配信・12/15）は、イランの最高国家安全保障会議のレザイ書記がXで12/15（火）、米国の海上封鎖を破るための具体的な措置が取られており、作戦は予定どおり始まり段階的に進むと述べたと伝える。同記事は、書記が12/14（月）に封鎖を破る命令が出たと述べ、米艦が一定の距離より近づけば攻撃するよう指示したことにも触れる。作戦の中身は記事に書かれていない。米側の反応は確認できていない。",
+      "sourceLabel": "Arab News（Reuters配信・12/15）",
+      "date": "2026年12月15日（現地）",
       "label": "軍事",
-      "url": "https://kfgo.com/2026/12/14/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/",
+      "url": "https://www.arabnews.com/middle-east/iran-taking-concrete-steps-to-break-us-blockade-top-security-official-rezaei-says-3016611",
       "isLatest": false
     },
     {
-      "id": "latest-kuwait-1214",
-      "title": "イラン「クウェートの米軍使用基地を無人機で攻撃」と主張——CENTCOM報道官は「すべて迎撃・主張は虚偽」とDaily Wireが伝える",
-      "body": "Stars and Stripes（12/14）は、イランがクウェートの米軍が使うアリ・アル・サレム空軍基地への無人機攻撃を主張し、米軍無人機の管制通信センターを標的にしたと述べたと伝える。クウェート軍は敵の無人機に対処中と述べ、外務省は非難した。Daily Wireは、CENTCOM報道官がここ数時間のIRGCの無人機攻撃はすべて迎撃されイランの主張は虚偽だと述べたと伝える。独立した被害の確認はない。",
-      "sourceLabel": "Stars and Stripes（12/14）・Daily Wire（12/14）",
-      "date": "2026年12月14日（現地）",
+      "id": "latest-houthi-jeddah-1215",
+      "title": "フーシ派「ジッダ港・リヤドの製油所と発電所を攻撃」と主張——サウジ側は即座には確認せず",
+      "body": "Middle East Eye（Reuters配信・12/15 17:46 GMT）は、フーシ派が12/15（火）、サウジの紅海の港ジッダと、リヤドの製油所・発電所に攻撃を行ったと述べ、リヤドのアル・ファイサリア・タワーと東部州の石油化学企業も標的にしたと主張したと伝える。サウジ側は主張を即座には確認しなかった。Arab News（12/15）は、サウジ主導の連合が、フーシ派が発射した無人機6機（リヤド方面3機・西部地域3機）を迎撃したと発表したと伝える。被害の記載はなく、両者の対応は確認できない。",
+      "sourceLabel": "Middle East Eye（Reuters配信・12/15）・Arab News（12/15）",
+      "date": "2026年12月15日（現地）",
       "label": "攻撃",
-      "url": "https://www.stripes.com/theaters/middle_east/2026-12-14/iran-trump-veto-ndaa-drone-attack-kuwait-23755321.html",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-arabnews-taiz-1215",
+      "titleJa": "【Arab News】イエメン軍、タイズなど各戦線でフーシ派拠点への695回の作戦を実施と発表——期間の記載なし",
+      "titleEn": "Yemen's military says it repelled Houthis in Taiz, claims 695 attacks across fronts (Arab News)",
+      "title": "【Arab News】イエメン軍、タイズなど各戦線でフーシ派拠点への695回の作戦を実施と発表——期間の記載なし",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年12月15日（現地）",
+      "summary": "Arab News（12/15）は、イエメン軍が「Dawn of Yemen」作戦の一環として、フーシ派の拠点に対し695回の作戦を行ったと発表したと伝える（空爆83回〈うちタイズ42回〉、野戦砲510回、ドローン40回、ロケット砲18回、狙撃44回）。軍は、フーシ派の指揮官・戦闘員313人を殺傷したと述べたとする。695回の対象期間は記事に明記されておらず、12/14の1,358回とは比べられない。独立した確認はない。",
+      "url": "https://www.arabnews.com/middle-east/yemens-military-says-it-repelled-houthis-in-taiz-claims-695-attacks-across-fronts-3016580",
+      "isLatest": true
+    },
     {
       "id": "osint-almonitor-jeddah-1214",
       "titleJa": "【Al-Monitor】フーシ派がジッダ港の船舶・作業員に即時退避を要求——港を「正当な標的」と宣言",
@@ -55,7 +68,7 @@
       "date": "2026年12月14日（現地）",
       "summary": "Al-Monitorは、フーシ派が12/14（月）にサウジのジッダ港について、労働者と船舶に「ただちに」退避するよう求め、同港を標的と宣言したと伝える。実際の攻撃や被害は記事にない。サウジ側の確認・否定も取得できていない。サウジのムハンマド皇太子は同日のG20首脳会議にビデオで参加し、ホルムズ海峡とバブエルマンデブ海峡を含む海上交通路の安全は共通の責任だと述べた（Al-Monitor）。",
       "url": "https://www.al-monitor.com/originals/2026/12/houthis-threaten-jeddah-port-saudi-arabia-reports-drone-attack-what-know",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-anadolu-ukmto242-1214",
@@ -2883,6 +2896,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月16日",
+      "items": [
+        {
+          "id": "latest-ukmto241-1214",
+          "title": "UKMTO警報241・Limah北東11海里でタンカーが不明の飛翔体に被弾し火災——死傷の報告なし・船名と攻撃主体は不明",
+          "body": "UKMTO公式の警報241は、12/14 00:05 UTC（09:05 JST）の事案として、Limah（オマーン）の北東11海里で、ホルムズ海峡を出る向きのタンカーが右舷に不明の飛翔体を受けて船内で火災が起きたと伝える。Asharq Al-Awsat（12/14）は、UKMTOの話として、死傷者の報告はないと書く。公式の本文に船名・船籍・攻撃主体の記載はない。同日にはKhasab近くのダウ船で3人が負傷し2人が行方不明とする警報243も出た。",
+          "sourceLabel": "UKMTO公式（12/15 07:08 JST取得）・Asharq Al-Awsat（12/14）",
+          "date": "2026年12月14日（現地）",
+          "label": "海上",
+          "url": "https://english.aawsat.com/gulf/5352395-kuwait-condemns-iranian-attacks-its-territory-tanker-hit-near-strait-hormuz",
+          "isLatest": false
+        },
+        {
+          "id": "latest-dhow243-1214",
+          "title": "Khasab近くのダウ船で3人負傷・2人行方不明——媒体はUAE船のMSV Emirates 5・インド人乗組員と伝える・攻撃主体は不明",
+          "body": "Kurdistan24（12/14）は、UAE船のMSV Emirates 5がオマーンのKhasab沖で12/13（日曜）に攻撃され、インド人3人が負傷、2人が行方不明、6人が救助されたと伝える。攻撃主体は書かれていない。UKMTO公式の警報243（発行12/14 15:55 UTC）はKhasab近くのダウ船で乗組員3人が負傷し2人が行方不明と伝えるが、本文に発生時刻・船名の記載はなく、媒体の報じる船との対応は公式の本文では確認できない。",
+          "sourceLabel": "Kurdistan24（12/14）・UKMTO公式（12/15 07:08 JST取得）",
+          "date": "2026年12月14日（現地）",
+          "label": "海上",
+          "url": "https://www.kurdistan24.net/en/story/960164/emirati-vessel-attacked-in-strait-of-hormuz-three-indians-injured-and-two-missing",
+          "isLatest": false
+        },
+        {
+          "id": "latest-rezaei-1214",
+          "title": "イラン最高国家安全保障会議の書記「封鎖を破る最初の命令が軍に出された」——米艦が一定の距離に近づけば攻撃と指示",
+          "body": "Reuters配信（KFGO・12/14）は、イラン最高国家安全保障会議のモフセン・レザイ書記が国営テレビで、封鎖を破るための最初の命令が軍参謀本部から出されたと述べたと伝える。米艦が一定の距離より近づけば攻撃するよう指示したが、距離は明らかにしなかった。標的は米艦で、商船への命令ではない。米側の反応は確認できていない。",
+          "sourceLabel": "Reuters配信（KFGO・12/14）",
+          "date": "2026年12月14日（現地）",
+          "label": "軍事",
+          "url": "https://kfgo.com/2026/12/14/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-kuwait-1214",
+          "title": "イラン「クウェートの米軍使用基地を無人機で攻撃」と主張——CENTCOM報道官は「すべて迎撃・主張は虚偽」とDaily Wireが伝える",
+          "body": "Stars and Stripes（12/14）は、イランがクウェートの米軍が使うアリ・アル・サレム空軍基地への無人機攻撃を主張し、米軍無人機の管制通信センターを標的にしたと述べたと伝える。クウェート軍は敵の無人機に対処中と述べ、外務省は非難した。Daily Wireは、CENTCOM報道官がここ数時間のIRGCの無人機攻撃はすべて迎撃されイランの主張は虚偽だと述べたと伝える。独立した被害の確認はない。",
+          "sourceLabel": "Stars and Stripes（12/14）・Daily Wire（12/14）",
+          "date": "2026年12月14日（現地）",
+          "label": "攻撃",
+          "url": "https://www.stripes.com/theaters/middle_east/2026-12-14/iran-trump-veto-ndaa-drone-attack-kuwait-23755321.html",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月15日",
       "items": [

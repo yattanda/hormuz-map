@@ -4785,6 +4785,34 @@
           "sourceLabel": "Middle East Eye（Reuters配信・12/15）・Arab News（12/15）"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "2026/12/17 07:58",
+      "blockadeDay": 293,
+      "summary": "前回分の裏取り：継続10件（警報205〜236の船名・攻撃主体、IRGCの機雷主張〈12/15の2隻・12/16の4隻とも独立した確認なし〉、ラス・タヌラ・ホデイダ港の被害、イエメン政府軍の主張、Fogasの原文、F-16誤射評価の原文、警報244・245・247の船名・攻撃主体、イランの封鎖突破の措置の中身、ジッダ港攻撃の被害、クウェートの基地攻撃の被害。UKMTO公式・RSS・主要媒体の検索を試したが新しい資料なし）・UKMTO公式の警報250（12/16 17:16 UTC発行）は、ジブチ沿岸の北東33海里（アデン湾）でタンカーが不明の飛翔体を受けて沈没し複数の死傷者が出たと伝えた（公式の本文に船名・乗組員数・攻撃主体の記載なし）。gCaptainは船をドミニカ籍のLilacとし、乗組員23人のうち19人が救助・4人が行方不明と伝える。攻撃主体は確認されていない・警報248（北部ペルシャ湾・Ras Al Khafji東96海里のタンカーで機関室火災）と251（バスラ港近くのタンカーが被弾・時間遅れの報告）、249（フジャイラ投錨地に飛翔体の破片が落下・軽微な被害）も出た。公式の本文に船名・攻撃主体の記載はなく、Maritime Executiveは248の船をMulberryと伝える・IRGCは12/16、海峡の東西でタンカー4隻が機雷で炎上したと主張し、Reutersは独立して確認できないとした（Times of Israel〈Reuters配信〉・Press TV）・サウジ主導の連合は、フーシ派の飛翔体がジャザンの発電所を狙ったと発表した。負傷者はなく大半は停電から復旧（Arab News）・原油12/16終値はブレント2月物86.18ドル・WTI1月物78.34ドルで反発（Rigzone〈Bloomberg配信〉・The Circuitry〈Reuters出典の記載〉が一致）・UKMTO公式にホルムズ海峡内の警報は247が最新（12/17 07:49 JST取得）・危機293日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し（機雷の警戒海域に12/16の主張を追記）",
+      "relatedNews": [
+        {
+          "title": "UKMTO警報250・ジブチ沖でタンカーが被弾して沈没——gCaptainは船をLilacとし乗組員23人のうち19人が救助・4人が行方不明と伝える・攻撃主体は確認されていない",
+          "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+          "sourceLabel": "UKMTO公式（12/17 07:49 JST取得）・gCaptain（12/17）"
+        },
+        {
+          "title": "IRGC「ホルムズ海峡の東西でタンカー4隻が爆発・炎上」と主張——Reutersは独立して確認できず・船名なし",
+          "url": "https://www.timesofisrael.com/liveblog_entry/four-oil-tankers-on-fire-in-strait-of-hormuz-irans-irgc-says/",
+          "sourceLabel": "Times of Israel（Reuters配信・12/16）"
+        },
+        {
+          "title": "UKMTO警報248・北部ペルシャ湾（Ras Al Khafji東96海里）でタンカーが被弾し機関室で火災——Maritime ExecutiveはMulberryと伝える",
+          "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
+          "sourceLabel": "UKMTO公式（12/17 07:49 JST取得）・Maritime Executive（12/16）"
+        },
+        {
+          "title": "連合「フーシ派の飛翔体がジャザンの発電所を狙った」と発表——負傷者なし・一部が停電したが大半は復旧",
+          "url": "https://www.arabnews.com/saudi-arabia/houthis-fired-projectile-at-jazan-power-plant-coalition-3016765",
+          "sourceLabel": "Arab News（12/16〜17）・Anadolu（12/16）"
+        }
+      ]
     }
   ]
 }

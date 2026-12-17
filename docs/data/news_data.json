@@ -1,49 +1,62 @@
 {
-  "updated": "2026年12月17日 07:58 日本時間JST",
+  "updated": "2026年12月18日 07:09 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-ukmto250-1216",
-      "title": "UKMTO警報250・ジブチ沖でタンカーが被弾して沈没——gCaptainは船をLilacとし乗組員23人のうち19人が救助・4人が行方不明と伝える・攻撃主体は確認されていない",
-      "body": "UKMTO公式の警報250（発行12/16 17:16 UTC＝12/17 02:16 JST）は、検証された情報源の報告として、ジブチ沿岸の北東33海里（アデン湾）でタンカーが不明の飛翔体を受けて大きな損傷を負い、複数の死傷者が出て沈没したと伝える。公式の本文に船名・乗組員数・攻撃主体の記載はない。gCaptainは、民間保安会社Vanguardが船をドミニカ籍の石油・化学品タンカーLilacと特定し、通りがかった帆船が乗組員23人のうち19人を救助、4人が行方不明でジブチ沿岸警備隊が捜索を調整していると伝える。同記事は攻撃主体について、フーシ派の関与は確認されていないと書く。ホルムズ海峡の外の事案。",
-      "sourceLabel": "UKMTO公式（12/17 07:49 JST取得）・gCaptain（12/17）",
-      "date": "2026年12月16日（現地）",
+      "id": "latest-reuters8tankers-1217",
+      "title": "Reuters「イランが24時間で少なくとも8隻の石油タンカーを攻撃」——開戦以来1日では最多・6隻は原油を積載・内訳は示されず",
+      "body": "Reuters（gCaptain掲載・12/17）は、海上安全保障筋の話として、イランが過去24時間に少なくとも8隻の石油タンカーを攻撃し、2月の開戦以来、1日では最多だったと伝える。8隻のうち6隻は原油を積んでいた。記事が挙げる事案は、バスラ港近くのドローン攻撃2隻、フジャイラ沖の船から船への積み替え海域付近で損傷した少なくとも2隻、12/17未明の海峡での被弾1隻などだが、8隻の内訳は示されていない。イラク軍はバスラの攻撃を「不明のドローン」とし、イランとは結びつけていない（Al Jazeera）。イラン側は記事の時点で回答していない。",
+      "sourceLabel": "Reuters（gCaptain掲載・12/17）・Al Jazeera（12/17）",
+      "date": "2026年12月17日（現地）",
       "label": "海上",
-      "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+      "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
       "isLatest": true
     },
     {
-      "id": "latest-irgc4tankers-1216",
-      "title": "IRGC「ホルムズ海峡の東西でタンカー4隻が爆発・炎上」と主張——Reutersは独立して確認できず・船名なし",
-      "body": "Times of Israel（Reuters配信・12/16）は、IRGCが12/16、ホルムズ海峡で4隻の石油タンカーが爆発を受けて炎上していると述べたと伝える（原文：Four oil tankers are on fire in the Strait of Hormuz）。Reutersは独立して確認できないと付記する。船名・位置・時刻は示されていない。UKMTOの警報248〜251は、いずれも被弾を不明の飛翔体などと書き、機雷とは書いていない。12/15の2隻の主張と同じ船かは不明。",
-      "sourceLabel": "Times of Israel（Reuters配信・12/16）",
-      "date": "2026年12月16日（現地）",
+      "id": "latest-ukmto252254-1217",
+      "title": "UKMTO警報252・254・ホルムズ海峡内でタンカー2隻が不明の飛翔体に被弾——公式の本文に船名・攻撃主体の記載なし",
+      "body": "UKMTO公式の警報252（発行12/17 05:17 UTC＝14:17 JST）は、海峡を出る向きのタンカーが不明の飛翔体を受け、乗組員は全員無事で環境への影響の報告はないと伝える。警報254（発行12/17 11:09 UTC＝20:09 JST）は、別のタンカーの船長が右舷に不明の飛翔体を受けたと報告し、環境への影響の報告はない。公式の本文に発生時刻・船名・攻撃主体の記載はない。同日、バスラ南でタンカーが被弾した警報253（時間遅れの報告・船の状態は未確認）も出た。",
+      "sourceLabel": "UKMTO公式（12/18 07:01 JST取得）",
+      "date": "2026年12月17日（現地）",
       "label": "海上",
-      "url": "https://www.timesofisrael.com/liveblog_entry/four-oil-tankers-on-fire-in-strait-of-hormuz-irans-irgc-says/",
+      "url": "https://www.ukmto.org/recent-incidents",
       "isLatest": false
     },
     {
-      "id": "latest-ukmto248-1216",
-      "title": "UKMTO警報248・北部ペルシャ湾（Ras Al Khafji東96海里）でタンカーが被弾し機関室で火災——Maritime ExecutiveはMulberryと伝える",
-      "body": "UKMTO公式の警報248（発行12/16 13:07 UTC＝22:07 JST）は、Ras Al Khafji（サウジ）の東96海里で、タンカーの保安責任者が左舷後部に不明の飛翔体を受けて機関室で火災が起きたと報告したと伝える。公式の本文に発生時刻・船名・乗組員の状況・攻撃主体の記載はない。Maritime Executiveは、船を中国系の超大型原油タンカーMulberryとし、少なくとも3人の船員が行方不明と伝える（UKMTOの本文に人的被害の記載はない）。ホルムズ海峡の外の事案。",
-      "sourceLabel": "UKMTO公式（12/17 07:49 JST取得）・Maritime Executive（12/16）",
-      "date": "2026年12月16日（現地）",
+      "id": "latest-ukmto250upd-1217",
+      "title": "UKMTO警報250の続報・ジブチ沖のタンカーは「沈没せず炎上中」・乗組員4人が行方不明——初報の沈没を訂正",
+      "body": "UKMTO公式は12/17 20:06 UTC（12/18 05:06 JST）の続報001で、ジブチ沖のタンカーは沈没しておらず、船は炎上を続け、乗組員4人が行方不明と伝えた（初報は沈没と記載）。Reuters（gCaptain掲載・12/17）によれば、ジブチ大統領府は、ドミニカ籍のタンカーLilacの乗組員23人と保安要員3人のうち19人が救助され、7人が行方不明と述べた（UKMTOの4人との数え方の違いは記事から判断できない）。海上安全保障筋はフーシ派が攻撃した可能性を挙げたが、フーシ派側は回答しておらず、犯行声明は確認できない。ホルムズ海峡の外の事案。",
+      "sourceLabel": "UKMTO公式（12/18 07:01 JST取得）・Reuters（gCaptain掲載・12/17）",
+      "date": "2026年12月17日（現地）",
       "label": "海上",
-      "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
+      "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
       "isLatest": false
     },
     {
-      "id": "latest-jazan-1216",
-      "title": "連合「フーシ派の飛翔体がジャザンの発電所を狙った」と発表——負傷者なし・一部が停電したが大半は復旧",
-      "body": "Arab News（12/16〜17）は、サウジ主導の連合が12/16（水）、イエメンのフーシ派が発射した飛翔体がサウジ南西部ジャザン地域の発電所を狙ったと発表したと伝える。サウジ通信はエネルギー省の情報源の話として、負傷者はなく、限られた数の需要家が停電したが大半は復旧したと伝える。Anadolu（12/16）は、連合が被害の詳細に触れなかったと書く。フーシ派の犯行声明は開いた記事に見当たらない。",
-      "sourceLabel": "Arab News（12/16〜17）・Anadolu（12/16）",
-      "date": "2026年12月16日（現地）",
-      "label": "攻撃",
-      "url": "https://www.arabnews.com/saudi-arabia/houthis-fired-projectile-at-jazan-power-plant-coalition-3016765",
+      "id": "latest-ukmto249-1217",
+      "title": "UKMTO警報249・フジャイラ投錨地の事案を「攻撃」に再分類——Al Jazeeraは同港でドローンがタンカー3隻に当たったと伝える",
+      "body": "UKMTO公式は12/17 16:54 UTC（12/18 01:54 JST）の続報001で、フジャイラ投錨地の事案（警報249・初報は不明の飛翔体の破片が甲板に落ち軽微な被害）を「Attack」に再分類した。Al Jazeera（Reuters併記・12/17）は、フジャイラ港でドローン攻撃がマーシャル諸島籍のOcean Loyaltyを含むタンカー3隻に当たり、同船で火災が起きて船員1人が負傷、同じ運航会社のPlata Singaporeも損傷したとMarisksの話として伝える。この攻撃が警報249と同じ事案かは記事から判断できない。",
+      "sourceLabel": "UKMTO公式（12/18 07:01 JST取得）・Al Jazeera（12/17）",
+      "date": "2026年12月17日（現地）",
+      "label": "海上",
+      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-aljazeera-8tankers-1217",
+      "titleJa": "【Al Jazeera】イランが1日でタンカー8隻を攻撃とReutersが伝える——Al Jazeeraは独自に9件の事案を数え、湾岸・オマーン湾・アデン湾に被害",
+      "titleEn": "Iran attacks most tankers in single day since start of war (Al Jazeera)",
+      "title": "【Al Jazeera】イランが1日でタンカー8隻を攻撃とReutersが伝える——Al Jazeeraは独自に9件の事案を数え、湾岸・オマーン湾・アデン湾に被害",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年12月17日（現地）",
+      "summary": "Al Jazeera（12/17）は、Reutersが海上安全保障筋の話として、イランが24時間で少なくとも8隻の石油タンカー（うち6隻は原油を積載）を攻撃し、開戦以来1日では最多だったと伝えたとし、Al Jazeera自身は湾岸地域で9件の事案を数えたと書く。フジャイラ港のOcean Loyalty（火災・船員1人が負傷）、ラス・アル・ハフジ東のMulberry（機関室火災）、ジブチ沖のタンカー沈没の報も並べる。イラク軍はバスラの攻撃を「不明のドローン」とし、イランとは結びつけていない。イラン側は回答していない。",
+      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+      "isLatest": true
+    },
     {
       "id": "osint-arabnews-taiz-1216",
       "titleJa": "【Arab News】イエメン政府軍、タイズ東部でフーシ派の攻撃2件を撃退し58回の空爆を実施と発表",
@@ -55,7 +68,7 @@
       "date": "2026年12月16日（現地）",
       "summary": "Arab News（12/16）は、イエメン政府軍と同盟する民兵がタイズのアル・ナジュダ周辺でフーシ派の攻撃2件を撃退し、軍機がタイズ東部のフーシ派の拠点と集結地に58回の空爆を行ったと伝える。連合側の発表の引用で、独立した確認はない。モカ・ホデイダ・バブエルマンデブ海峡周辺の動きは記事に書かれていない。",
       "url": "https://www.arabnews.com/middle-east/yemeni-army-pushes-back-against-houthis-in-taiz-as-strikes-on-militia-positions-continue-3016725",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-arabnews-taiz-1215",
@@ -2909,6 +2922,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月18日",
+      "items": [
+        {
+          "id": "latest-ukmto250-1216",
+          "title": "UKMTO警報250・ジブチ沖でタンカーが被弾して沈没——gCaptainは船をLilacとし乗組員23人のうち19人が救助・4人が行方不明と伝える・攻撃主体は確認されていない",
+          "body": "UKMTO公式の警報250（発行12/16 17:16 UTC＝12/17 02:16 JST）は、検証された情報源の報告として、ジブチ沿岸の北東33海里（アデン湾）でタンカーが不明の飛翔体を受けて大きな損傷を負い、複数の死傷者が出て沈没したと伝える。公式の本文に船名・乗組員数・攻撃主体の記載はない。gCaptainは、民間保安会社Vanguardが船をドミニカ籍の石油・化学品タンカーLilacと特定し、通りがかった帆船が乗組員23人のうち19人を救助、4人が行方不明でジブチ沿岸警備隊が捜索を調整していると伝える。同記事は攻撃主体について、フーシ派の関与は確認されていないと書く。ホルムズ海峡の外の事案。",
+          "sourceLabel": "UKMTO公式（12/17 07:49 JST取得）・gCaptain（12/17）",
+          "date": "2026年12月16日（現地）",
+          "label": "海上",
+          "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-irgc4tankers-1216",
+          "title": "IRGC「ホルムズ海峡の東西でタンカー4隻が爆発・炎上」と主張——Reutersは独立して確認できず・船名なし",
+          "body": "Times of Israel（Reuters配信・12/16）は、IRGCが12/16、ホルムズ海峡で4隻の石油タンカーが爆発を受けて炎上していると述べたと伝える（原文：Four oil tankers are on fire in the Strait of Hormuz）。Reutersは独立して確認できないと付記する。船名・位置・時刻は示されていない。UKMTOの警報248〜251は、いずれも被弾を不明の飛翔体などと書き、機雷とは書いていない。12/15の2隻の主張と同じ船かは不明。",
+          "sourceLabel": "Times of Israel（Reuters配信・12/16）",
+          "date": "2026年12月16日（現地）",
+          "label": "海上",
+          "url": "https://www.timesofisrael.com/liveblog_entry/four-oil-tankers-on-fire-in-strait-of-hormuz-irans-irgc-says/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-ukmto248-1216",
+          "title": "UKMTO警報248・北部ペルシャ湾（Ras Al Khafji東96海里）でタンカーが被弾し機関室で火災——Maritime ExecutiveはMulberryと伝える",
+          "body": "UKMTO公式の警報248（発行12/16 13:07 UTC＝22:07 JST）は、Ras Al Khafji（サウジ）の東96海里で、タンカーの保安責任者が左舷後部に不明の飛翔体を受けて機関室で火災が起きたと報告したと伝える。公式の本文に発生時刻・船名・乗組員の状況・攻撃主体の記載はない。Maritime Executiveは、船を中国系の超大型原油タンカーMulberryとし、少なくとも3人の船員が行方不明と伝える（UKMTOの本文に人的被害の記載はない）。ホルムズ海峡の外の事案。",
+          "sourceLabel": "UKMTO公式（12/17 07:49 JST取得）・Maritime Executive（12/16）",
+          "date": "2026年12月16日（現地）",
+          "label": "海上",
+          "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
+          "isLatest": false
+        },
+        {
+          "id": "latest-jazan-1216",
+          "title": "連合「フーシ派の飛翔体がジャザンの発電所を狙った」と発表——負傷者なし・一部が停電したが大半は復旧",
+          "body": "Arab News（12/16〜17）は、サウジ主導の連合が12/16（水）、イエメンのフーシ派が発射した飛翔体がサウジ南西部ジャザン地域の発電所を狙ったと発表したと伝える。サウジ通信はエネルギー省の情報源の話として、負傷者はなく、限られた数の需要家が停電したが大半は復旧したと伝える。Anadolu（12/16）は、連合が被害の詳細に触れなかったと書く。フーシ派の犯行声明は開いた記事に見当たらない。",
+          "sourceLabel": "Arab News（12/16〜17）・Anadolu（12/16）",
+          "date": "2026年12月16日（現地）",
+          "label": "攻撃",
+          "url": "https://www.arabnews.com/saudi-arabia/houthis-fired-projectile-at-jazan-power-plant-coalition-3016765",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月17日",
       "items": [

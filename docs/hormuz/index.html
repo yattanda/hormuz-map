@@ -2621,6 +2621,20 @@ const SHIP_CONFIG = {
 <script src="/assets/js/basemap.js"></script>
 <script>
 // ============================================================
+// JSON の文字を HTML に入れるときの包み（hormuz-map Issue #7・2026-12-18）
+// news_data.json・military.json などは報道の文をもとに日次が書く。データに HTML は書かない決まりなので、
+// innerHTML・bindPopup に入れる値はすべて文字として出す（< > & " ' を置き換える）。
+// リンク先は http(s) で始まるものだけ通し、それ以外（空・javascript: など）は空にする
+// ============================================================
+function escHtml(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function safeUrl(u) {
+  const s = String(u == null ? '' : u).trim();
+  return /^https?:\/\//i.test(s) ? escHtml(s) : '';
+}
+
+// ============================================================
 // MILITARY LAYER（外部JSONから読み込み）
 // ============================================================
 function renderMilitaryLayer() {
@@ -2628,14 +2642,14 @@ function renderMilitaryLayer() {
   function milStatus(text, fallback) {
     const t = String(text || '');
     const st = /^🔴/.test(t) ? 'danger' : /^🟠/.test(t) ? 'alert' : /^🟡/.test(t) ? 'warn' : /^🟢/.test(t) ? 'ok' : fallback;
-    return `<span class="p-badge p-badge--${st}">${t.replace(/^[🔴🟠🟡🟢⚪]\uFE0F?\s*/u, '')}</span>`;
+    return `<span class="p-badge p-badge--${st}">${escHtml(t.replace(/^[🔴🟠🟡🟢⚪]\uFE0F?\s*/u, ''))}</span>`;
   }
   fetch('/data/military.json')
     .then(r => r.json())
     .then(data => {
       // 本文を変えた日（updated）と、日次更新で見直した日（checked）。同じ日なら更新日だけを出す
-      const milDates = '更新：' + data.updated
-        + (data.checked && data.checked !== data.updated ? '（' + data.checked + ' 確認）' : '');
+      const milDates = escHtml('更新：' + data.updated
+        + (data.checked && data.checked !== data.updated ? '（' + data.checked + ' 確認）' : ''));
 
       // --- 封鎖ゾーン（ポリゴン）---
       if (data.blockadeZones) {
@@ -2652,9 +2666,9 @@ function renderMilitaryLayer() {
           })
           .bindPopup(`
             <div class="mil-pop">
-              <strong class="mil-pop-name">${zone.name}</strong><br>
-              <span class="mil-pop-detail">${zone.detail}</span><br>
-              <small class="mil-pop-src">出典：${zone.source}　${milDates}</small>
+              <strong class="mil-pop-name">${escHtml(zone.name)}</strong><br>
+              <span class="mil-pop-detail">${escHtml(zone.detail)}</span><br>
+              <small class="mil-pop-src">出典：${escHtml(zone.source)}　${milDates}</small>
             </div>
           `)
           .addTo(map);
@@ -2668,10 +2682,10 @@ function renderMilitaryLayer() {
           L.marker([f.lat, f.lng], { icon })
             .bindPopup(`
               <div class="mil-pop">
-                <strong class="mil-pop-name">${f.name}</strong><br>
+                <strong class="mil-pop-name">${escHtml(f.name)}</strong><br>
                 ${milStatus(f.status, 'alert')}<br>
-                <span class="mil-pop-detail">${f.detail}</span><br>
-                <small class="mil-pop-src">出典：${f.source}　${milDates}</small>
+                <span class="mil-pop-detail">${escHtml(f.detail)}</span><br>
+                <small class="mil-pop-src">出典：${escHtml(f.source)}　${milDates}</small>
               </div>
             `)
             .addTo(map);
@@ -2693,10 +2707,10 @@ function renderMilitaryLayer() {
           L.marker([p.lat, p.lng], { icon })
             .bindPopup(`
               <div class="mil-pop">
-                <strong class="mil-pop-name">${p.name}</strong><br>
+                <strong class="mil-pop-name">${escHtml(p.name)}</strong><br>
                 ${milStatus(p.status, pst)}<br>
-                <span class="mil-pop-detail">${p.detail}</span><br>
-                <small class="mil-pop-src">出典：${p.source}　${milDates}</small>
+                <span class="mil-pop-detail">${escHtml(p.detail)}</span><br>
+                <small class="mil-pop-src">出典：${escHtml(p.source)}　${milDates}</small>
               </div>
             `)
             .addTo(map);
@@ -4230,20 +4244,20 @@ function _newsLabel(label) {
 function _buildNewsItem(item, n) {
   if (!item.body) {
     return `<div class="news-item">
-  <div class="news-meta"><span class="news-date">${item.date}</span>${_newsLabel(item.label)}</div>
-  <div class="news-title"><a href="${item.url}" target="_blank" rel="noopener">${item.title}</a></div>
-  <div class="news-source">出典：${item.sourceLabel}</div>
+  <div class="news-meta"><span class="news-date">${escHtml(item.date)}</span>${_newsLabel(item.label)}</div>
+  <div class="news-title"><a href="${safeUrl(item.url)}" target="_blank" rel="noopener">${escHtml(item.title)}</a></div>
+  <div class="news-source">出典：${escHtml(item.sourceLabel)}</div>
 </div>`;
   }
   return `<details class="news-item news-more" data-item="${n}">
   <summary>
-    <span class="news-meta"><span class="news-date">${item.date}</span>${_newsLabel(item.label)}</span>
-    <span class="news-title">${item.title}</span>
+    <span class="news-meta"><span class="news-date">${escHtml(item.date)}</span>${_newsLabel(item.label)}</span>
+    <span class="news-title">${escHtml(item.title)}</span>
     <span class="more-chip" aria-hidden="true"></span>
   </summary>
   <div class="news-detail">
-    <div class="news-body">${item.body}</div>
-    <div class="news-source">出典：${item.sourceLabel}<a class="news-open" href="${item.url}" target="_blank" rel="noopener">記事を開く ↗</a></div>
+    <div class="news-body">${escHtml(item.body)}</div>
+    <div class="news-source">出典：${escHtml(item.sourceLabel)}<a class="news-open" href="${safeUrl(item.url)}" target="_blank" rel="noopener">記事を開く ↗</a></div>
   </div>
 </details>`;
 }
@@ -4259,7 +4273,7 @@ function renderLatestNews(data) {
       <button class="news-more-btn" id="news-latest-more-btn" onclick="toggleNewsExtra()">▼ さらに見る（${rest.length}件）</button>`;
   }
   if (data.staleNotice) {
-    const notice = `<div class="news-stale-notice">${data.staleNotice}</div>`;
+    const notice = `<div class="news-stale-notice">${escHtml(data.staleNotice)}</div>`;
     c.innerHTML = notice + html;
   } else {
     c.innerHTML = html;
@@ -4270,7 +4284,7 @@ function renderArchive(data) {
   if (!c) return;
   const batchHtml = data.archive.map(batch =>
     `<div class="news-archive-batch">
-  <div class="news-archive-label">${batch.batchLabel}</div>
+  <div class="news-archive-label">${escHtml(batch.batchLabel)}</div>
   ${batch.items.map(it => _buildNewsItem(it, 'archive')).join('')}
 </div>`
   ).join('');
@@ -4283,13 +4297,13 @@ function renderOsint(data) {
   const LIMIT = 3;
   const items = data.osint;
   const makeCard = item => `
-    <a class="osint-card" href="${item.url}" target="_blank" rel="noopener">
+    <a class="osint-card" href="${safeUrl(item.url)}" target="_blank" rel="noopener">
       <div class="osint-head">
-        <span class="osint-country">${item.country}</span>
-        <span class="osint-media">${item.media}</span>
-        <span class="osint-date">${item.date}</span>
+        <span class="osint-country">${escHtml(item.country)}</span>
+        <span class="osint-media">${escHtml(item.media)}</span>
+        <span class="osint-date">${escHtml(item.date)}</span>
       </div>
-      <div class="osint-title">${item.titleJa}</div>
+      <div class="osint-title">${escHtml(item.titleJa)}</div>
     </a>
   `;
   const topItems = items.slice(0, LIMIT);

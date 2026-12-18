@@ -1,7 +1,27 @@
 {
-  "updated": "2026年12月18日 07:09 日本時間JST",
+  "updated": "2026年12月19日 07:03 日本時間JST",
   "staleNotice": "",
   "latest": [
+    {
+      "id": "latest-iranmine-1218",
+      "title": "イラン海軍「機雷に触れたタンカーがホルムズ海峡の東で炎上」と主張——船名・死傷者は示されず・独立した確認なし",
+      "body": "Anadolu（12/18）は、イラン海軍が12/18（金）、ホルムズ海峡の東で石油タンカーが機雷に触れて炎上したと述べたと伝える。船名・死傷者・機雷の敷設主体は記事に示されておらず、独立した確認の記載もない。UKMTO公式に、12/18 07:09 JST以降に発行された対応する警報はない。12/16・12/17のIRGCの機雷の主張と同じ船かは不明。",
+      "sourceLabel": "Anadolu（12/18）・UKMTO公式",
+      "date": "2026年12月18日（現地）",
+      "label": "海上",
+      "url": "https://aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-striking-naval-mine-east-of-strait-of-hormuz-iranian-navy/4164230",
+      "isLatest": true
+    },
+    {
+      "id": "latest-jazan-1218",
+      "title": "連合「フーシ派がジャザン地方の配電施設を攻撃」——小規模火災・電力への影響は限定的、フーシ派は製油所などの攻撃を主張",
+      "body": "Arab News（12/18）は、サウジ主導の連合が、フーシ派がジャザン地方のアル・マダヤの施設を攻撃したと発表したと伝える。サウジのエネルギー省は、小規模な火災はすぐに鎮火し、電力供給への影響は非常に限定的だったと述べた。フーシ派は12/18、リヤドとジャザンの製油所・発電所、東部州のガス施設などを攻撃したと主張したが、独立した検証はなく、サウジの石油の生産・輸出への確認された支障はない（OilPrice）。",
+      "sourceLabel": "Arab News（12/18）・OilPrice（12/18）",
+      "date": "2026年12月18日（現地）",
+      "label": "攻撃",
+      "url": "https://www.arabnews.com/saudi-arabia/houthis-attack-second-power-facility-in-space-of-3-days-in-saudi-arabias-jazan-region-3017017",
+      "isLatest": false
+    },
     {
       "id": "latest-reuters8tankers-1217",
       "title": "Reuters「イランが24時間で少なくとも8隻の石油タンカーを攻撃」——開戦以来1日では最多・6隻は原油を積載・内訳は示されず",
@@ -10,7 +30,7 @@
       "date": "2026年12月17日（現地）",
       "label": "海上",
       "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "latest-ukmto252254-1217",
@@ -21,29 +41,22 @@
       "label": "海上",
       "url": "https://www.ukmto.org/recent-incidents",
       "isLatest": false
-    },
-    {
-      "id": "latest-ukmto250upd-1217",
-      "title": "UKMTO警報250の続報・ジブチ沖のタンカーは「沈没せず炎上中」・乗組員4人が行方不明——初報の沈没を訂正",
-      "body": "UKMTO公式は12/17 20:06 UTC（12/18 05:06 JST）の続報001で、ジブチ沖のタンカーは沈没しておらず、船は炎上を続け、乗組員4人が行方不明と伝えた（初報は沈没と記載）。Reuters（gCaptain掲載・12/17）によれば、ジブチ大統領府は、ドミニカ籍のタンカーLilacの乗組員23人と保安要員3人のうち19人が救助され、7人が行方不明と述べた（UKMTOの4人との数え方の違いは記事から判断できない）。海上安全保障筋はフーシ派が攻撃した可能性を挙げたが、フーシ派側は回答しておらず、犯行声明は確認できない。ホルムズ海峡の外の事案。",
-      "sourceLabel": "UKMTO公式（12/18 07:01 JST取得）・Reuters（gCaptain掲載・12/17）",
-      "date": "2026年12月17日（現地）",
-      "label": "海上",
-      "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
-      "isLatest": false
-    },
-    {
-      "id": "latest-ukmto249-1217",
-      "title": "UKMTO警報249・フジャイラ投錨地の事案を「攻撃」に再分類——Al Jazeeraは同港でドローンがタンカー3隻に当たったと伝える",
-      "body": "UKMTO公式は12/17 16:54 UTC（12/18 01:54 JST）の続報001で、フジャイラ投錨地の事案（警報249・初報は不明の飛翔体の破片が甲板に落ち軽微な被害）を「Attack」に再分類した。Al Jazeera（Reuters併記・12/17）は、フジャイラ港でドローン攻撃がマーシャル諸島籍のOcean Loyaltyを含むタンカー3隻に当たり、同船で火災が起きて船員1人が負傷、同じ運航会社のPlata Singaporeも損傷したとMarisksの話として伝える。この攻撃が警報249と同じ事案かは記事から判断できない。",
-      "sourceLabel": "UKMTO公式（12/18 07:01 JST取得）・Al Jazeera（12/17）",
-      "date": "2026年12月17日（現地）",
-      "label": "海上",
-      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-      "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-anadolu-mine-1218",
+      "titleJa": "【Anadolu】イラン海軍、ホルムズ海峡の東でタンカーが機雷に触れて炎上したと主張——詳細は示されず",
+      "titleEn": "Oil tanker catches fire after striking naval mine east of Strait of Hormuz: Iranian navy (Anadolu)",
+      "title": "【Anadolu】イラン海軍、ホルムズ海峡の東でタンカーが機雷に触れて炎上したと主張——詳細は示されず",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月18日（現地）",
+      "summary": "Anadolu（12/18）は、イラン海軍が12/18（金）、ホルムズ海峡の東で石油タンカーが機雷に触れて炎上したと述べたと伝える。船名・死傷者・機雷の敷設主体は記事に示されていない。イラン側の主張の報道で、独立した確認はない。",
+      "url": "https://aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-striking-naval-mine-east-of-strait-of-hormuz-iranian-navy/4164230",
+      "isLatest": true
+    },
     {
       "id": "osint-aljazeera-8tankers-1217",
       "titleJa": "【Al Jazeera】イランが1日でタンカー8隻を攻撃とReutersが伝える——Al Jazeeraは独自に9件の事案を数え、湾岸・オマーン湾・アデン湾に被害",
@@ -55,7 +68,7 @@
       "date": "2026年12月17日（現地）",
       "summary": "Al Jazeera（12/17）は、Reutersが海上安全保障筋の話として、イランが24時間で少なくとも8隻の石油タンカー（うち6隻は原油を積載）を攻撃し、開戦以来1日では最多だったと伝えたとし、Al Jazeera自身は湾岸地域で9件の事案を数えたと書く。フジャイラ港のOcean Loyalty（火災・船員1人が負傷）、ラス・アル・ハフジ東のMulberry（機関室火災）、ジブチ沖のタンカー沈没の報も並べる。イラク軍はバスラの攻撃を「不明のドローン」とし、イランとは結びつけていない。イラン側は回答していない。",
       "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-arabnews-taiz-1216",
@@ -2922,6 +2935,31 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月19日",
+      "items": [
+        {
+          "id": "latest-ukmto250upd-1217",
+          "title": "UKMTO警報250の続報・ジブチ沖のタンカーは「沈没せず炎上中」・乗組員4人が行方不明——初報の沈没を訂正",
+          "body": "UKMTO公式は12/17 20:06 UTC（12/18 05:06 JST）の続報001で、ジブチ沖のタンカーは沈没しておらず、船は炎上を続け、乗組員4人が行方不明と伝えた（初報は沈没と記載）。Reuters（gCaptain掲載・12/17）によれば、ジブチ大統領府は、ドミニカ籍のタンカーLilacの乗組員23人と保安要員3人のうち19人が救助され、7人が行方不明と述べた（UKMTOの4人との数え方の違いは記事から判断できない）。海上安全保障筋はフーシ派が攻撃した可能性を挙げたが、フーシ派側は回答しておらず、犯行声明は確認できない。ホルムズ海峡の外の事案。",
+          "sourceLabel": "UKMTO公式（12/18 07:01 JST取得）・Reuters（gCaptain掲載・12/17）",
+          "date": "2026年12月17日（現地）",
+          "label": "海上",
+          "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-ukmto249-1217",
+          "title": "UKMTO警報249・フジャイラ投錨地の事案を「攻撃」に再分類——Al Jazeeraは同港でドローンがタンカー3隻に当たったと伝える",
+          "body": "UKMTO公式は12/17 16:54 UTC（12/18 01:54 JST）の続報001で、フジャイラ投錨地の事案（警報249・初報は不明の飛翔体の破片が甲板に落ち軽微な被害）を「Attack」に再分類した。Al Jazeera（Reuters併記・12/17）は、フジャイラ港でドローン攻撃がマーシャル諸島籍のOcean Loyaltyを含むタンカー3隻に当たり、同船で火災が起きて船員1人が負傷、同じ運航会社のPlata Singaporeも損傷したとMarisksの話として伝える。この攻撃が警報249と同じ事案かは記事から判断できない。",
+          "sourceLabel": "UKMTO公式（12/18 07:01 JST取得）・Al Jazeera（12/17）",
+          "date": "2026年12月17日（現地）",
+          "label": "海上",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月18日",
       "items": [

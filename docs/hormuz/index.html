@@ -2825,6 +2825,7 @@ function renderMilitaryLayer() {
 // ============================================================
 // 地図の背景（課題46 D3 PR 6a・2026-10-21）。'own'：同梱のデータで描く（assets/js/basemap.js）／'carto'：前の CARTO のタイルに戻す。
 // 戻すときはここを 'carto' にするだけでよい（タイル・国の面・国名と海の名前の印は、下で 'carto' のときだけ出す）
+// CARTO の API キーは 2026-12-19 に外した（公開のリポジトリに置かないため。CARTO の公開の地図はキー無しでも出る。戻すときに /privacy/ 第5章も戻す）
 const BASEMAP = 'own';
 // 地図の色（tokens.css の --map-*）
 const MAPC = n => getComputedStyle(document.documentElement).getPropertyValue('--map-' + n).trim();
@@ -3063,8 +3064,8 @@ japanRefineryMarker.bindPopup(`
 `, { maxWidth: 260 });
 
 if (BASEMAP === 'carto') {
-L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png?key=cb1_2s0x_1_d2198075b42c95a25dd0ce18',{attribution:'© OpenStreetMap contributors © CARTO'}).addTo(map);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}{r}.png?key=cb1_2s0x_1_d2198075b42c95a25dd0ce18',{
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{attribution:'© OpenStreetMap contributors © CARTO'}).addTo(map);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}{r}.png',{
   attribution:'',
   pane:'overlayPane',
   zIndex:650,

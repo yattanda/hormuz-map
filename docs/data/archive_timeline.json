@@ -4854,6 +4854,29 @@
           "sourceLabel": "Arab News"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "dateLabel": "2026/12/20 07:31",
+      "blockadeDay": 296,
+      "summary": "前回分の裏取り：解消1件（ブレント2月物の12/18終値90.02ドル・Rigzone〈Bloomberg配信〉とCNBCが一致）・継続9件（警報234・236の船名・攻撃主体、IRGCの機雷主張〈12/19の2隻の主張もAl Jazeeraが独立した確認なしと伝える〉、イエメン政府軍の主張〈Arab Newsは12/19に1,323件の作戦・402人殺害の主張を伝えるが期間は「ここ数時間」としか書かれず独立した確認なし〉、F-16誤射評価の原文、警報244・245・247・252・254の船名・攻撃主体、イランの封鎖突破の措置の中身、ジッダ港攻撃の被害〈フーシ派が12/19に港を標的と通告したが実際の攻撃は確認できず〉、クウェートの基地攻撃の被害、ベルリン8か国協議の結果〈二次的な媒体のみ・原文未確認〉。UKMTO公式・RSS・主要媒体の検索を試したが新しい資料なし）・UKMTO公式は12/18 05:12 JST以降に新しい警報を出していない（最新は警報250の続報001）・IRGCは12/19、違反した石油タンカー2隻が機雷に触れて爆発したと主張した（ウンム・ガナム島の北と海峡の東・船名なし・Al Jazeeraは独立した確認なしと伝える）・サウジ主導の連合は12/19、フーシ派が支配するラス・イサ港のフーシ派の資源を攻撃し、密輸に関わった3隻に対処したと発表した（被害の詳細は示されず・Arab News）・フーシ派は12/19、サウジの紅海の港を標的にするとして退避を求めた（Irish Times〈Reuters配信〉。A Newsはジッダ港を挙げる）・フーシ派はジャザンの発電所3か所を攻撃したと主張した（サウジ側の確認なし・JPost〈Reuters配信〉）・原油12/18終値はブレント2月物90.02ドル（+0.36ドル）・WTI1月物81.25ドル（-0.26ドル）で、Rigzoneは週間で2か月ぶりの大きな上昇と伝えた・速報インシデントに3件を追加しベルリン8か国の項目に追記・危機296日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し（機雷の警戒海域の説明を更新）",
+      "relatedNews": [
+        {
+          "title": "IRGC「違反した2隻のタンカーが機雷で爆発」と主張——船名なし・独立した確認なし",
+          "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+          "sourceLabel": "Al Jazeera（12/19）・UKMTO公式"
+        },
+        {
+          "title": "連合「ラス・イサ港のフーシ派の資源を攻撃」——密輸に関わった3隻に対処・リヤド方面のミサイルとドローンを迎撃",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-targets-houthi-resources-at-yemens-ras-issa-port-3017104",
+          "sourceLabel": "Arab News（12/19）"
+        },
+        {
+          "title": "フーシ派「サウジの紅海の港を標的」と退避を要求——実際の攻撃とサウジ側の反応は確認できず",
+          "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+          "sourceLabel": "Irish Times（Reuters配信・12/19）・A News（12/19）"
+        }
+      ]
     }
   ]
 }

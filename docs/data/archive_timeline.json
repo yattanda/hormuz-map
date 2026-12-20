@@ -4877,6 +4877,29 @@
           "sourceLabel": "Irish Times（Reuters配信・12/19）・A News（12/19）"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "2026/12/21 07:22",
+      "blockadeDay": 297,
+      "summary": "前回分の裏取り：解消2件（F-16誤射評価の原文＝CENTCOMの12/6の声明は「別の米軍機による誤った標的設定」とする予備評価で全面調査は継続中・Al Jazeera／ベルリン8か国協議の結果＝外相が商船への攻撃の停止を求める共同声明・Reuters〈Al-Monitor掲載〉）・継続7件（警報234・236の船名・攻撃主体、IRGCの機雷主張〈12/20深夜のイラン軍の主張を含め独立した確認なし〉、イエメン政府軍の主張、警報244・245・247・252・254の船名・攻撃主体、イランの封鎖突破の措置の中身、ジッダ港攻撃の被害〈ガス会社への攻撃は連合が発表・港への攻撃と被害は示されず〉、クウェートの基地攻撃の被害。UKMTO公式・RSS・主要媒体の検索を試したが新しい資料なし）・UKMTO公式は12/20 22:39 JSTに警報255を発行した（イラク・ファオの南22.5海里でタンカーが不明の飛翔体に被弾・死傷者の報告なし・本文に発生時刻と船名の記載なし。Reuters〈gCaptain掲載〉は同日バスラ港の積み替え海域でSHT2にドローンが当たったと伝えるが同じ事案かは不明）・バスラの送油は予防措置として一時停止された（Euronews・期間は不明）・イラン軍は12/20深夜、ホルムズ海峡の東で別のタンカーが機雷に触れて炎上したと主張した（船名なし・独立した確認なし・Anadolu）・連合は12/20、ジッダのガス会社がフーシ派のドローンに攻撃されたと発表した（被害は示されず・Al Jazeera）・テヘラン西方で車が爆発し2人が死亡、イラン側メディアは暗殺と主張した（公式な原因の説明なし・Jerusalem Post〈Reuters配信〉）・原油の最新の終値は12/18のブレント2月物90.02ドル・WTI1月物81.25ドルで変わらず、12/21の清算値は未発生（Yahoo Finance〈NYMEXのデータ〉・CNBC由来の記事）・速報インシデントに4件を追加しベルリン8か国の項目に追記・危機297日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し（機雷の警戒海域の説明を更新）",
+      "relatedNews": [
+        {
+          "title": "UKMTO警報255・ファオ沖でタンカーが不明の飛翔体に被弾——バスラ港の積み替え海域でSHT2にドローンとの報道・攻撃主体は不明",
+          "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+          "sourceLabel": "UKMTO公式・Reuters（gCaptain掲載・12/20）・Euronews（12/20）"
+        },
+        {
+          "title": "イラン軍「別のタンカーが海峡の東で機雷に触れて炎上」と主張——船名なし・独立した確認なし",
+          "url": "https://aa.com.tr/en/middle-east/iranian-army-says-another-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/4165437",
+          "sourceLabel": "Anadolu（12/21）・UKMTO公式"
+        },
+        {
+          "title": "連合「ジッダのガス会社がフーシ派のドローンに攻撃された」と発表——被害は示されず",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+          "sourceLabel": "Al Jazeera（12/20）"
+        }
+      ]
     }
   ]
 }

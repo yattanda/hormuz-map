@@ -1,7 +1,37 @@
 {
-  "updated": "2026年12月20日 07:31 日本時間JST",
+  "updated": "2026年12月21日 07:22 日本時間JST",
   "staleNotice": "",
   "latest": [
+    {
+      "id": "latest-ukmto255-1220",
+      "title": "UKMTO警報255・ファオ沖でタンカーが不明の飛翔体に被弾——バスラ港の積み替え海域でSHT2にドローンとの報道・攻撃主体は不明",
+      "body": "UKMTO公式の警報255（12/20 22:39 JST発行）の本文は、イラク・ファオの南22.5海里でタンカーが不明の飛翔体に被弾して損傷し、死傷者は報告されていないとする。Reuters（gCaptain掲載・12/20）は、バスラ港の船から船への積み替え海域でマーシャル諸島籍のSHT2にドローンが当たり、近くのOPHELIA1にドローンの破片が落ちたとイラク軍総司令官の報道室の声明を引いて伝えるが、警報255と同じ事案かは不明とする。Euronews（12/20）は、バスラ石油会社の関係者の話として、原油の送油が予防措置として一時停止されたと伝える（期間は不明）。",
+      "sourceLabel": "UKMTO公式・Reuters（gCaptain掲載・12/20）・Euronews（12/20）",
+      "date": "2026年12月20日（現地）",
+      "label": "海上",
+      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+      "isLatest": true
+    },
+    {
+      "id": "latest-iranarmymine-1220",
+      "title": "イラン軍「別のタンカーが海峡の東で機雷に触れて炎上」と主張——船名なし・独立した確認なし",
+      "body": "Anadolu（12/21）は、イラン軍が12/20（日）深夜、ホルムズ海峡の東で別のタンカーが機雷に触れて炎上したと述べたと伝える。船は位置を隠して制限区域を通っていたとイラン軍の声明は述べ、Fars通信が伝えた。船名・死傷者・機雷を敷設した主体は示されていない。同記事は、IRGC海軍が12/19にタンカー4隻が海峡で爆発したと報告したとも伝える。UKMTO公式にホルムズ海峡内で対応する新しい警報はない。",
+      "sourceLabel": "Anadolu（12/21）・UKMTO公式",
+      "date": "2026年12月20日（現地）",
+      "label": "海上",
+      "url": "https://aa.com.tr/en/middle-east/iranian-army-says-another-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/4165437",
+      "isLatest": false
+    },
+    {
+      "id": "latest-jeddahgas-1220",
+      "title": "連合「ジッダのガス会社がフーシ派のドローンに攻撃された」と発表——被害は示されず",
+      "body": "Al Jazeera（12/20）は、サウジ主導の連合の報道官トゥルキ・アル・マリキ氏がXで、ジッダのKhazeenガス会社がフーシ派のドローンに攻撃され、当局が対応していると発表したと伝える。被害・死傷者は記事に示されていない。同記事によれば、連合は12/19、ラス・イサ港向けの物資を密輸したとする船3隻を標的にしたと述べていた。",
+      "sourceLabel": "Al Jazeera（12/20）",
+      "date": "2026年12月20日（現地）",
+      "label": "攻撃",
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+      "isLatest": false
+    },
     {
       "id": "latest-irgcmine-1219",
       "title": "IRGC「違反した2隻のタンカーが機雷で爆発」と主張——船名なし・独立した確認なし",
@@ -10,40 +40,23 @@
       "date": "2026年12月19日（現地）",
       "label": "海上",
       "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
-      "isLatest": true
-    },
-    {
-      "id": "latest-rasissa-1219",
-      "title": "連合「ラス・イサ港のフーシ派の資源を攻撃」——密輸に関わった3隻に対処・リヤド方面のミサイルとドローンを迎撃",
-      "body": "Arab News（12/19）は、サウジ主導の連合が12/19（土）、フーシ派が支配するラス・イサ港でフーシ派の資源を標的にしたと発表したと伝える。連合は、密輸と物資の輸送に関わった3隻に対処したと述べ、リヤド方面へ撃たれた巡航ミサイル1発とドローン1機を迎撃・破壊したとも発表した。港や船の被害・死傷者は記事に示されておらず、連合の発表で独立した確認はない。",
-      "sourceLabel": "Arab News（12/19）",
-      "date": "2026年12月19日（現地）",
-      "label": "攻撃",
-      "url": "https://www.arabnews.com/saudi-arabia/coalition-targets-houthi-resources-at-yemens-ras-issa-port-3017104",
-      "isLatest": false
-    },
-    {
-      "id": "latest-houthiports-1219",
-      "title": "フーシ派「サウジの紅海の港を標的」と退避を要求——実際の攻撃とサウジ側の反応は確認できず",
-      "body": "Irish Times（Reuters配信・12/19）は、フーシ派の軍報道官ヤヒヤ・サリー氏が声明で、これらの港の職員・労働者・周辺にいる人に直ちに退避するよう警告し、海運会社にも港からの船の退避を求めたと伝える。同記事に港名はなく、A News（12/19）は声明がジッダ港とサウジの紅海沿岸のすべての港を標的にすると述べたと伝える。実際の攻撃・被害・サウジ側の反応は記事に示されていない。",
-      "sourceLabel": "Irish Times（Reuters配信・12/19）・A News（12/19）",
-      "date": "2026年12月19日（現地）",
-      "label": "攻撃",
-      "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
-      "isLatest": false
-    },
-    {
-      "id": "latest-iranmine-1218",
-      "title": "イラン海軍「機雷に触れたタンカーがホルムズ海峡の東で炎上」と主張——船名・死傷者は示されず・独立した確認なし",
-      "body": "Anadolu（12/18）は、イラン海軍が12/18（金）、ホルムズ海峡の東で石油タンカーが機雷に触れて炎上したと述べたと伝える。船名・死傷者・機雷の敷設主体は記事に示されておらず、独立した確認の記載もない。UKMTO公式に、12/18 07:09 JST以降に発行された対応する警報はない。12/16・12/17のIRGCの機雷の主張と同じ船かは不明。",
-      "sourceLabel": "Anadolu（12/18）・UKMTO公式",
-      "date": "2026年12月18日（現地）",
-      "label": "海上",
-      "url": "https://aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-striking-naval-mine-east-of-strait-of-hormuz-iranian-navy/4164230",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-anadolu-iranarmymine-1220",
+      "titleJa": "【Anadolu】イラン軍「別のタンカーが機雷に触れて炎上」と主張——ホルムズ海峡の東・船名なし",
+      "titleEn": "Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz (Anadolu)",
+      "title": "【Anadolu】イラン軍「別のタンカーが機雷に触れて炎上」と主張——ホルムズ海峡の東・船名なし",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月21日（現地）",
+      "summary": "Anadolu（12/21）は、イラン軍が12/20（日）深夜、ホルムズ海峡の東で別のタンカーが機雷に触れて炎上したと述べたと伝える。船は位置を隠して制限区域を通っていたとイラン軍は述べた。船名・死傷者・機雷を敷設した主体は示されておらず、独立した確認の記載もない。同記事は、IRGC海軍が12/19にタンカー4隻が爆発したと報告したとも伝える。",
+      "url": "https://aa.com.tr/en/middle-east/iranian-army-says-another-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/4165437",
+      "isLatest": true
+    },
     {
       "id": "osint-arabnews-rasissa-1219",
       "titleJa": "【Arab News】連合、ラス・イサ港のフーシ派の資源を攻撃したと発表——3隻に対処・被害の詳細は示されず",
@@ -55,7 +68,7 @@
       "date": "2026年12月19日（現地）",
       "summary": "Arab News（12/19）は、サウジ主導の連合が12/19（土）、フーシ派が支配するラス・イサ港でフーシ派の資源を標的にし、密輸に関わった3隻に対処したと発表したと伝える。リヤド方面への巡航ミサイル1発とドローン1機も迎撃したとする。連合の発表の報道で、港や船の被害は記事に示されていない。",
       "url": "https://www.arabnews.com/saudi-arabia/coalition-targets-houthi-resources-at-yemens-ras-issa-port-3017104",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-anadolu-mine-1218",
@@ -2948,6 +2961,41 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月21日",
+      "items": [
+        {
+          "id": "latest-rasissa-1219",
+          "title": "連合「ラス・イサ港のフーシ派の資源を攻撃」——密輸に関わった3隻に対処・リヤド方面のミサイルとドローンを迎撃",
+          "body": "Arab News（12/19）は、サウジ主導の連合が12/19（土）、フーシ派が支配するラス・イサ港でフーシ派の資源を標的にしたと発表したと伝える。連合は、密輸と物資の輸送に関わった3隻に対処したと述べ、リヤド方面へ撃たれた巡航ミサイル1発とドローン1機を迎撃・破壊したとも発表した。港や船の被害・死傷者は記事に示されておらず、連合の発表で独立した確認はない。",
+          "sourceLabel": "Arab News（12/19）",
+          "date": "2026年12月19日（現地）",
+          "label": "攻撃",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-targets-houthi-resources-at-yemens-ras-issa-port-3017104",
+          "isLatest": false
+        },
+        {
+          "id": "latest-houthiports-1219",
+          "title": "フーシ派「サウジの紅海の港を標的」と退避を要求——実際の攻撃とサウジ側の反応は確認できず",
+          "body": "Irish Times（Reuters配信・12/19）は、フーシ派の軍報道官ヤヒヤ・サリー氏が声明で、これらの港の職員・労働者・周辺にいる人に直ちに退避するよう警告し、海運会社にも港からの船の退避を求めたと伝える。同記事に港名はなく、A News（12/19）は声明がジッダ港とサウジの紅海沿岸のすべての港を標的にすると述べたと伝える。実際の攻撃・被害・サウジ側の反応は記事に示されていない。",
+          "sourceLabel": "Irish Times（Reuters配信・12/19）・A News（12/19）",
+          "date": "2026年12月19日（現地）",
+          "label": "攻撃",
+          "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-iranmine-1218",
+          "title": "イラン海軍「機雷に触れたタンカーがホルムズ海峡の東で炎上」と主張——船名・死傷者は示されず・独立した確認なし",
+          "body": "Anadolu（12/18）は、イラン海軍が12/18（金）、ホルムズ海峡の東で石油タンカーが機雷に触れて炎上したと述べたと伝える。船名・死傷者・機雷の敷設主体は記事に示されておらず、独立した確認の記載もない。UKMTO公式に、12/18 07:09 JST以降に発行された対応する警報はない。12/16・12/17のIRGCの機雷の主張と同じ船かは不明。",
+          "sourceLabel": "Anadolu（12/18）・UKMTO公式",
+          "date": "2026年12月18日（現地）",
+          "label": "海上",
+          "url": "https://aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-striking-naval-mine-east-of-strait-of-hormuz-iranian-navy/4164230",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月20日",
       "items": [

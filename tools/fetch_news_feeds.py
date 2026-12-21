@@ -59,6 +59,11 @@ BING_RSS = "https://www.bing.com/news/search?q={q}&format=rss"
 DEFAULT_QUERIES = [
     ("ja", "ホルムズ海峡 タンカー"),
     ("ja", "ホルムズ 日本 船舶"),
+    # 湾内に残る日本関係船の動き（2026-12-21 追加）。該当0件の日が多い
+    ("ja", "日本関係船舶"),
+    ("ja", "日本船主協会 会長"),
+    ("ja", "ペルシャ湾 日本 隻"),
+    ("en", "Japan-linked vessels Hormuz"),
     ("ja", "原油 WTI ブレント"),
     ("ja", "イラン 米国 攻撃"),
     ("en", "Strait of Hormuz tanker"),

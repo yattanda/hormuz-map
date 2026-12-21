@@ -40,6 +40,8 @@ docs/ 配下の更新結果を読み取り専用で検査する。ファイル�
       217 のまま残っていた（2026-10-04 に発見）。日次更新が毎回書き換え、基準日から計算した日数と違えば WARN を出す
     - 特別解説コラムのピルの「NEW」「◯月更新」の札は、ピルの data-published / data-updated から決まる。
       記事ページ（datePublished / dateModified）と揃っていなければ WARN を出す
+    - 地図の「日本関連船」の隻数は、確認した日だけが毎日新しくなり、公表の日が古いことに気づけなかった
+      （2026-12-21 に発覚）。SHIP_CONFIG.date が実測の今日から 30日を超えたら WARN を出す
 """
 from __future__ import annotations
 
@@ -191,6 +193,11 @@ PAT_STOCKPILE_HUB = re.compile(
     r'id="hub-stockpile">(\d+)<span[^>]*>日分</span></div>\s*'
     r'<div class="hub-stat-note">(\d{4})年(\d{1,2})月(\d{1,2})日時点（速報）')
 STOCKPILE_WARN_DAYS = 40  # 月1回の更新で最長 約34日。PC が止まった数日分の余裕を足す
+
+# 地図の「日本関連船」の欄。date は隻数が公表された日（確認した日ではない）
+PAT_SHIP_CONFIG = re.compile(
+    r"const SHIP_CONFIG = \{\s*totalShips:\s*(\d+),.*?\bdate:\s*'(\d{4})年(\d{1,2})月(\d{1,2})日'", re.S)
+SHIP_WARN_DAYS = 30
 
 # <body> に残してよいインライン style（JS が style.display / style.width を状態として読み書きする要素の初期値）
 STYLE_ALLOWED = {
@@ -800,6 +807,28 @@ def check_stockpile(html: str) -> None:
     if len(found) >= 2 and len(set(found.values())) != 1:
         detail = "／".join(f"{k} {t}日分・{a.isoformat()}" for k, (t, a) in found.items())
         warn(f"石油備蓄日数の{len(found)}か所が食い違っています: {detail}")
+
+
+def check_ship_count(html: str) -> None:
+    """湾内に残る日本関係船の隻数の、公表の日が古すぎないか。
+
+    WARN のみ。新しい公表が無いだけのこともあり、隻数の正しさは機械では確かめられない。
+    基準日ではなく実測の今日（JST）から数える。
+    """
+    m = PAT_SHIP_CONFIG.search(html)
+    if not m:
+        warn("日本関連船の隻数（SHIP_CONFIG）を検出できません（書式が変わった可能性）")
+        return
+    asof = date(*map(int, m.group(2, 3, 4)))
+    age = (date.fromisoformat(today_jst()) - asof).days
+    if age < 0:
+        warn(f"日本関連船の隻数の公表日が未来です: {asof.isoformat()}")
+    elif age > SHIP_WARN_DAYS:
+        warn(f"日本関連船の隻数（{m.group(1)}隻）は {asof.isoformat()} の公表のまま（{age}日前）。"
+             f"tools/fetch_mlit_kaiken.py と tools/fetch_kokkai_ships.py で新しい公表が無いことを確かめ、"
+             f"国土交通省海事局への問い合わせを運営者に提案すること（報告に1行書く）")
+    else:
+        ok(f"日本関連船の隻数 {m.group(1)}隻・{asof.isoformat()}の公表（{age}日前）")
 
 
 def check_column_pills(html: str) -> None:
@@ -2305,6 +2334,7 @@ def main() -> int:
     check_military(base)
     check_oil_flow()
     check_stockpile(html)
+    check_ship_count(html)
     check_column_pills(html)
     check_glossary()
     check_glossary_zones(html)

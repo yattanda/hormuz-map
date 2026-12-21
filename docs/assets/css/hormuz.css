@@ -1259,7 +1259,7 @@ details.news-more { display:block; padding:0 !important; border:1px solid var(--
   font-size: 17px; line-height: 1.1; cursor: default; transition: transform 0.15s;
   filter: drop-shadow(0 0 3px var(--c-text-mute)); user-select: none;   /* 以前は JS が rgba(148,163,184,0.9) を style で上書きしていた（D3 PR 7a でトークンに） */
 }
-/* 船の絵は A のタンカー（1色・--a）。大きさは font-size に合わせる（課題46 D3 PR 5b-2） */
+/* 船の絵は A の錨（1色・--a）。大きさは font-size に合わせる（課題46 D3 PR 5b-2） */
 .ship-icon svg { display:block; width:1.25em; height:1.25em; --a:var(--c-text); }
 .ship-icon:hover { transform: scale(1.35); z-index: 1; }
 #tanker-stats { margin-top: 7px; font-size: 10px; color: var(--c-text-mute); }

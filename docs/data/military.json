@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "checked": "2026-12-21",
+  "updated": "2026-12-22",
+  "checked": "2026-12-22",
   "comment": "地図の艦隊・港・海域の説明。日次更新で毎回見直す（daily-site-update スキル「地図の軍事レイヤー」）。checked は見直した日、updated は本文を変えた日。艦艇の位置と海域の範囲は公表されていないため座標は目安で、日次では id・type・emoji・座標・色を変えず、印の追加・削除もしない。",
   "fleets": [
     {
@@ -11,9 +11,9 @@
       "lat": 24.2,
       "lng": 58.5,
       "status": "対イラン海上封鎖を実施中・空母2隻体制",
-      "detail": "米中央軍（CENTCOM）は4/13に対イラン海上封鎖を発動し、7/14に再発効させた。APは11/18、日本を拠点とする空母ジョージ・ワシントンが中東から戻り、中東の米空母は2隻になった（ジョージ・H・W・ブッシュが残る）と米太平洋艦隊の報道官の話として伝える（KTVN掲載）。CENTCOMは11/16、空母セオドア・ルーズベルト（CVN 71）が担当海域で予定された展開の一環として活動しているとXに投稿した（Fox News）。到着日は報道で11/15と11/16に分かれる。9/5にはIRGCが米空母へ弾道ミサイルを発射したとCENTCOMが発表した（被害なし）。艦艇の位置は公表されておらず、この印はおおよその展開海域を示す。",
-      "source": "AP（11/18・KTVN掲載）・Fox News（11/16）・Al Jazeera（11/16）・CENTCOM（9/5）",
-      "updated": "2026-11-19"
+      "detail": "米中央軍（CENTCOM）は4/13に対イラン海上封鎖を発動し、7/14に再発効させた。TWZ（12/21）は、空母ジョージ・H・W・ブッシュが展開を延長して（3度目）セオドア・ルーズベルトとともにアラビア海におり、揚陸艦マキン・アイランドの即応群もアラビア海にいると伝える。9/5にはIRGCが米空母へ弾道ミサイルを発射したとCENTCOMが発表した（被害なし）。艦艇の位置は公表されておらず、この印はおおよその展開海域を示す。",
+      "source": "TWZ（12/21）・CENTCOM（9/5）",
+      "updated": "2026-12-22"
     }
   ],
   "ports": [
@@ -126,9 +126,9 @@
           56.6
         ]
       ],
-      "detail": "米中央軍（CENTCOM）が4/13に発動し、7/14に再発効させた対イラン海上封鎖の、おおよその実施海域（ホルムズ海峡〜オマーン湾）。国籍を問わず、イランの港に出入りする船が対象と説明されている（ケイン統合参謀本部議長・4/24）。境界は公表されておらず図は目安。11/18の通知で、洋上の積み替えで貨物を受けた船も封鎖回避とみなし得ると示した。CENTCOMは12/11、Xへの投稿で、封鎖により進路を変えた商船は170隻になったと発表した（Gulf News。12/6は166隻）。クーパー司令官は12/10、約20隻の軍艦と数百機の航空機が封鎖を執行しており、イランは石油収入350億ドル超を得られなかったと述べた（米軍側の推定）。",
-      "source": "CENTCOM（10/10）・Arab News（11/8）・Reuters（4/24・Marine Insight 掲載）・gCaptain（11/18）・CNBC（11/28）・Middle East Eye（12/3）・Iran International（12/3）・Tribune India（ANI配信・12/7）・Wisevoter（12/10）・Arab News（12/10）・Gulf News（12/11）",
-      "updated": "2026-12-12"
+      "detail": "米中央軍（CENTCOM）が4/13に発動し、7/14に再発効させた対イラン海上封鎖の、おおよその実施海域（ホルムズ海峡〜オマーン湾）。国籍を問わず、イランの港に出入りする船が対象と説明されている（ケイン統合参謀本部議長・4/24）。境界は公表されておらず図は目安。11/18の通知で、洋上の積み替えで貨物を受けた船も封鎖回避とみなし得ると示した。Gulf News（12/21）は、引き返させた商船は174隻で、CENTCOMによると12/20時点で7隻を航行不能にしたと伝える。",
+      "source": "Reuters（4/24・Marine Insight 掲載）・gCaptain（11/18）・Gulf News（12/21）",
+      "updated": "2026-12-22"
     },
     {
       "id": "hormuz-surveillance-zone",
@@ -198,9 +198,9 @@
           56.5
         ]
       ],
-      "detail": "オマーン湾からアラビア海北部にかけての海域。11/26には、オマーン湾でバンダルアッバスを出たパラオ籍のばら積み船M/V Pacific Archerが、米軍機の精密誘導弾で航行不能にされた（CENTCOM発表・AP 11/27）。12/5〜7には、UKMTO公式が、オマーン湾のフジャイラ東・ディバ東・コルファカン東、海峡内（警報236）、Khasab北東（警報237・LNG船で火災）でのタンカーの被弾を報告した（攻撃主体は不明）。12/6、CENTCOMはアンゴラ籍のタンカーM/T Fogasを米軍機で無力化したと発表した（Tribune India〈ANI配信〉。原文は未確認）。境界は公表されておらず、図は目安。",
-      "source": "AP（PBS転載・11/27）・UKMTO公式（12/8取得）・Tribune India（ANI配信・12/7）",
-      "updated": "2026-12-08"
+      "detail": "オマーン湾からアラビア海北部にかけての海域。11/26にはオマーン湾で、バンダルアッバスを出た船が米軍機に航行不能にされた（CENTCOM発表・AP 11/27）。12/6にはアンゴラ籍タンカーの無力化がCENTCOMの発表として伝えられた（原文は未確認）。12/21にはUKMTO公式が、オマーンのソハール北8海里でタンカーの被弾を報告した（警報258・攻撃主体は不明）。境界は公表されておらず、図は目安。",
+      "source": "AP（PBS転載・11/27）・Tribune India（ANI配信・12/7）・UKMTO公式（12/22取得）",
+      "updated": "2026-12-22"
     },
     {
       "id": "mine-warning-zone",
@@ -238,9 +238,9 @@
           56.8
         ]
       ],
-      "detail": "ララク島の周辺。イランが敷設したとされる機雷は位置不明で、米中央軍は主要航路は除去済みと述べた。IRGC側は12/7〜12/20に機雷炎上を繰り返し主張し（12/16は海峡の東西で4隻、12/19は同島の北と海峡の東で2隻、12/20深夜はイラン軍が海峡の東の1隻など）、船名はなく独立した確認はない（Al Jazeera 12/19・Anadolu 12/21）。CENTCOMは12/14の主張を虚偽と否定し、12/16にも主要航路から機雷は除去済みと述べたとKorea Timesが伝える。UKMTO警報214〜241の多くの原因は「unknown projectile」。図は警戒の目安で、機雷の位置ではない。",
-      "source": "BBC News（8/26）・Al Jazeera（10/17・10/22）・Fox News（10/29）・Gulf News（10/30・11/9）・AFP配信（Kashmir Reader 11/9）・Reuters配信（Jerusalem Post 11/8）・Arab News（11/10）・gCaptain（Reuters配信・11/13）・Arab News（AFP配信・11/14）・Gulf News（11/15）・Arab News（Reuters配信・11/15）・Arab News（11/16）・dpa（Yahoo 11/18）・Anadolu（11/20）・Al Jazeera（11/21）・The National（11/21）・Middle East Monitor（11/22）・Caspian Post・Operativ MM（11/23〜24）・Middle East Eye（11/24）・Arab News（11/26）・UKMTO公式（11/27取得）・AP配信（Asharq Al-Awsat 11/27）・IANS配信（National Herald 11/28）・Tasnim（11/29）・Anadolu（11/30）・Asharq Al-Awsat（11/29）・gCaptain（11/30）・Marine Log（11/30）・Arab News・Middle East Eye・UPI（12/1）・UKMTO公式（12/2取得）・Maritime Executive（12/4）・Apa.az（12/5〜6）・Arab News（12/6〜7）・Times of Israel（12/7）・Asharq Al-Awsat（Reuters配信・12/11）・Anadolu（12/12）・Times of Israel（Reuters配信・12/13）・CNBC（12/13）・UKMTO公式（12/14取得）・Marine Insight（12/14）・UKMTO公式（12/15取得）・Iran International（12/15）・Times of Israel（Reuters配信・12/16）・Korea Times（12/17）・Anadolu（12/18）・Al Jazeera（12/19）・Anadolu（12/21）",
-      "updated": "2026-12-21"
+      "detail": "ララク島の周辺。イランが敷設したとされる機雷は位置不明で、米中央軍は主要航路は除去済みと述べた。IRGCとイラン軍は12/7〜12/21に機雷炎上を繰り返し主張した（12/21夜はイラン軍が海峡の東の1隻）が、船名はなく独立した確認はない（Anadolu 12/21）。CENTCOMは12/14の主張を虚偽と否定し、12/16にも主要航路から機雷は除去済みと述べたとKorea Timesが伝える。UKMTO警報214〜258の多くの原因は「unknown projectile」。図は警戒の目安で、機雷の位置ではない。",
+      "source": "BBC News（8/26）・Al Jazeera（10/17・10/22）・Fox News（10/29）・Gulf News（10/30・11/9）・AFP配信（Kashmir Reader 11/9）・Reuters配信（Jerusalem Post 11/8）・Arab News（11/10）・gCaptain（Reuters配信・11/13）・Arab News（AFP配信・11/14）・Gulf News（11/15）・Arab News（Reuters配信・11/15）・Arab News（11/16）・dpa（Yahoo 11/18）・Anadolu（11/20）・Al Jazeera（11/21）・The National（11/21）・Middle East Monitor（11/22）・Caspian Post・Operativ MM（11/23〜24）・Middle East Eye（11/24）・Arab News（11/26）・UKMTO公式（11/27取得）・AP配信（Asharq Al-Awsat 11/27）・IANS配信（National Herald 11/28）・Tasnim（11/29）・Anadolu（11/30）・Asharq Al-Awsat（11/29）・gCaptain（11/30）・Marine Log（11/30）・Arab News・Middle East Eye・UPI（12/1）・UKMTO公式（12/2取得）・Maritime Executive（12/4）・Apa.az（12/5〜6）・Arab News（12/6〜7）・Times of Israel（12/7）・Asharq Al-Awsat（Reuters配信・12/11）・Anadolu（12/12）・Times of Israel（Reuters配信・12/13）・CNBC（12/13）・UKMTO公式（12/14取得）・Marine Insight（12/14）・UKMTO公式（12/15取得）・Iran International（12/15）・Times of Israel（Reuters配信・12/16）・Korea Times（12/17）・Anadolu（12/18）・Al Jazeera（12/19）・Anadolu（12/21）・Anadolu（12/22取得・12/21の主張）",
+      "updated": "2026-12-22"
     }
   ]
 }

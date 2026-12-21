@@ -4900,6 +4900,34 @@
           "sourceLabel": "Al Jazeera（12/20）"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "dateLabel": "2026/12/22 07:25",
+      "blockadeDay": 298,
+      "summary": "前回分の裏取り：解消1件（ラス・イサ港でタンカー最大3隻が被弾・Maritime Executive）・継続10件（警報244〜254の船名、警報255とSHT2の同一性、バスラの送油の再開、IRGC・イラン軍の機雷主張、ジッダのガス会社の被害、ジッダ港攻撃の被害、テヘランの爆発の原因、イエメン政府軍の主張、封鎖突破の措置の中身、クウェートの基地攻撃の被害）・打ち切り1件（警報234・236の船名・攻撃主体）・UKMTO公式は12/21、ホルムズ海峡内でバルク船とタンカー（警報256・257）、ソハールの北8海里でタンカー（警報258）が被弾したと伝えた（攻撃主体は不明。258はBani Yasとの報道がある）・イラン軍は12/21夜、海峡の東でタンカーが機雷で炎上と主張し、米ドローン2機の撃墜も主張した（独立した確認なし）・IRGC報道官は米国の海上封鎖を近く破ると述べた（PressTV）・サウジはジャザン港への攻撃で労働者1人が死亡と発表した（The National）・イラク南部で車両が空爆され4人が死亡し、米当局者は匿名で米軍の攻撃と認めたと報じられた・BBCの分析では12/14〜20の攻撃報告は13隻以上で週間の最多・原油の12/21終値はブレント2月物90.61ドル（+0.59ドル）・WTI1月物81.94ドル（+0.69ドル）・封鎖で針路変更した商船は12/20時点で174隻（Gulf News）・速報インシデントに10件を追加し3件に追記・危機298日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し・今後の予定に米イスラエル首脳会談を追加",
+      "relatedNews": [
+        {
+          "title": "UKMTO警報256〜258・海峡内とソハール沖でタンカーなど3隻が被弾——258はADNOC系のBani Yasとの報道・攻撃主体は不明",
+          "url": "https://www.rivieramm.com/news-content-hub/attacks-on-commercial-ships-again-spread-across-middle-eastern-waters-90947",
+          "sourceLabel": "UKMTO公式・Riviera（12/21）"
+        },
+        {
+          "title": "ジャザン港の桟橋に飛来物・労働者1人死亡——サウジのエネルギー省が発表・フーシ派が攻撃を主張",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/",
+          "sourceLabel": "The National（12/21）・Al-Monitor（12/21）"
+        },
+        {
+          "title": "イラク南部で車両が空爆され4人死亡——米当局者は匿名で米軍の攻撃と認めたと報道・米中央軍はコメント控える",
+          "url": "https://www.iranintl.com/en/202612211687",
+          "sourceLabel": "Iran International（12/21）"
+        },
+        {
+          "title": "ホルムズ周辺の攻撃報告が週13隻以上で過去最多——BBCがUKMTOのデータを分析（12/14〜20）",
+          "url": "https://www.dailymirror.lk/international/Hormuz-ship-attacks-reach-new-weekly-record/107-357829",
+          "sourceLabel": "BBC（Daily Mirror転載・12/21）"
+        }
+      ]
     }
   ]
 }

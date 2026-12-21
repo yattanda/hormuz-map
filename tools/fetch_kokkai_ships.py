@@ -29,7 +29,7 @@ API = "https://kokkai.ndl.go.jp/api/"
 USER_AGENT = "chokepointlab-daily/1.0 (+https://chokepointlab.com/contact/)"
 JST = datetime.timezone(datetime.timedelta(hours=9))
 QUERIES = ["日本関係船 隻", "日本関連船 隻", "湾内 隻"]  # 空白区切りは AND
-SHIPS = re.compile("日本関係船|日本関連船|湾内|残る[^。]{0,12}隻")
+SHIPS = re.compile("日本関係船|日本関連船|湾内")
 
 
 def search(kind, key, **params):
@@ -49,7 +49,14 @@ def search(kind, key, **params):
 
 
 def ship_sentences(speech):
-    return [s.strip() for s in re.findall(r"[^。]*。", speech) if "隻" in s and SHIPS.search(s)]
+    """日本関係船・湾内に触れた発言から、「隻」を含む文をすべて抜き出す。
+
+    「日本関係船舶についてお答えします。現在は二隻です。」のように、船の語と隻数が別の文に分かれる答弁がある。
+    同じ文にあることを条件にすると隻数を黙って落とすので、関係の薄い隻数が混じっても全部出す。
+    """
+    if not SHIPS.search(speech):
+        return []
+    return [s.strip() for s in speech.split("。") if "隻" in s]
 
 
 def main():
@@ -83,7 +90,7 @@ def main():
             r["date"], r["nameOfHouse"], r["nameOfMeeting"], r["speaker"],
             r.get("speakerPosition") or "役職の記載なし＝議員の発言", r["speechURL"]))
         for s in found:
-            print("  " + s)
+            print("  " + s + "。")
     print("【判定】{} 以降の会議 {}件・隻数の発言 {}件（載っている最新の会議は {}。それより後は未収録）".format(
         since, len(meetings), hits, latest or "なし"))
     return 0

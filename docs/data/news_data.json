@@ -1,49 +1,101 @@
 {
-  "updated": "2026年12月21日 07:22 日本時間JST",
+  "updated": "2026年12月22日 07:25 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-ukmto255-1220",
-      "title": "UKMTO警報255・ファオ沖でタンカーが不明の飛翔体に被弾——バスラ港の積み替え海域でSHT2にドローンとの報道・攻撃主体は不明",
-      "body": "UKMTO公式の警報255（12/20 22:39 JST発行）の本文は、イラク・ファオの南22.5海里でタンカーが不明の飛翔体に被弾して損傷し、死傷者は報告されていないとする。Reuters（gCaptain掲載・12/20）は、バスラ港の船から船への積み替え海域でマーシャル諸島籍のSHT2にドローンが当たり、近くのOPHELIA1にドローンの破片が落ちたとイラク軍総司令官の報道室の声明を引いて伝えるが、警報255と同じ事案かは不明とする。Euronews（12/20）は、バスラ石油会社の関係者の話として、原油の送油が予防措置として一時停止されたと伝える（期間は不明）。",
-      "sourceLabel": "UKMTO公式・Reuters（gCaptain掲載・12/20）・Euronews（12/20）",
-      "date": "2026年12月20日（現地）",
+      "id": "latest-ukmto256-258-1221",
+      "title": "UKMTO警報256〜258・海峡内とソハール沖でタンカーなど3隻が被弾——258はADNOC系のBani Yasとの報道・攻撃主体は不明",
+      "body": "UKMTO公式は12/21（JST）、ホルムズ海峡内でバルク船（警報256）とタンカー（257）が飛翔体を受けて火災が起き、257は鎮火したと伝えた。オマーンのソハールの北8海里でもタンカーが被弾し、乗組員の無事が報告された（258）。公式の本文に船名・攻撃主体の記載はない。Riviera（12/21）は、258はADNOC系のリベリア籍タンカーBani Yasだと伝える（ADNOCの確認は見つからない）。",
+      "sourceLabel": "UKMTO公式・Riviera（12/21）",
+      "date": "2026年12月21日（現地）",
       "label": "海上",
-      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+      "url": "https://www.rivieramm.com/news-content-hub/attacks-on-commercial-ships-again-spread-across-middle-eastern-waters-90947",
       "isLatest": true
     },
     {
-      "id": "latest-iranarmymine-1220",
-      "title": "イラン軍「別のタンカーが海峡の東で機雷に触れて炎上」と主張——船名なし・独立した確認なし",
-      "body": "Anadolu（12/21）は、イラン軍が12/20（日）深夜、ホルムズ海峡の東で別のタンカーが機雷に触れて炎上したと述べたと伝える。船は位置を隠して制限区域を通っていたとイラン軍の声明は述べ、Fars通信が伝えた。船名・死傷者・機雷を敷設した主体は示されていない。同記事は、IRGC海軍が12/19にタンカー4隻が海峡で爆発したと報告したとも伝える。UKMTO公式にホルムズ海峡内で対応する新しい警報はない。",
-      "sourceLabel": "Anadolu（12/21）・UKMTO公式",
-      "date": "2026年12月20日（現地）",
-      "label": "海上",
-      "url": "https://aa.com.tr/en/middle-east/iranian-army-says-another-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/4165437",
-      "isLatest": false
-    },
-    {
-      "id": "latest-jeddahgas-1220",
-      "title": "連合「ジッダのガス会社がフーシ派のドローンに攻撃された」と発表——被害は示されず",
-      "body": "Al Jazeera（12/20）は、サウジ主導の連合の報道官トゥルキ・アル・マリキ氏がXで、ジッダのKhazeenガス会社がフーシ派のドローンに攻撃され、当局が対応していると発表したと伝える。被害・死傷者は記事に示されていない。同記事によれば、連合は12/19、ラス・イサ港向けの物資を密輸したとする船3隻を標的にしたと述べていた。",
-      "sourceLabel": "Al Jazeera（12/20）",
+      "id": "latest-jazan-1220",
+      "title": "ジャザン港の桟橋に飛来物・労働者1人死亡——サウジのエネルギー省が発表・フーシ派が攻撃を主張",
+      "body": "The National（12/21）は、サウジのエネルギー省が、ジャザンの工業都市の港の桟橋への飛来物の攻撃で限定的な火災が起きたが鎮圧され、操業に影響はないと発表したと伝える。フィリピン人労働者1人が死亡、2人が負傷した。Al-Monitorは攻撃を12/20とし、フーシ派が攻撃を主張し、ジッダの港も標的にしたと述べたと伝える（ジッダ港の被害は確認できない）。",
+      "sourceLabel": "The National（12/21）・Al-Monitor（12/21）",
       "date": "2026年12月20日（現地）",
       "label": "攻撃",
-      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/",
       "isLatest": false
     },
     {
-      "id": "latest-irgcmine-1219",
-      "title": "IRGC「違反した2隻のタンカーが機雷で爆発」と主張——船名なし・独立した確認なし",
-      "body": "Al Jazeera（12/19）は、IRGCが12/19（土）に、石油タンカー2隻が機雷に触れて爆発したと主張したと伝える。1隻はオマーンのウンム・ガナム島の北、もう1隻はホルムズ海峡の東で、どちらも炎上を続けているとIRGCは述べた。IRGCは船名を示しておらず、主張は独立して確認されていない。UKMTO公式に、12/18 05:12 JST以降に発行された対応する警報はない。12/16のIRGCの主張・12/18のイラン海軍の主張と同じ船かは不明。",
-      "sourceLabel": "Al Jazeera（12/19）・UKMTO公式",
-      "date": "2026年12月19日（現地）",
+      "id": "latest-iraqstrike-1221",
+      "title": "イラク南部で車両が空爆され4人死亡——米当局者は匿名で米軍の攻撃と認めたと報道・米中央軍はコメント控える",
+      "body": "Iran International（12/21）は、イラク南部ジーカール県のバグダッド・バスラ街道で車両が空爆され、イラン人3人を含む4人が死亡したと伝える。米当局者の話として米軍の攻撃と報じられる一方、米中央軍はコメントを控えた。イラン人の死者数は2人とする報道もある。米政府の公式発表は確認できない。",
+      "sourceLabel": "Iran International（12/21）",
+      "date": "2026年12月21日（現地）",
+      "label": "攻撃",
+      "url": "https://www.iranintl.com/en/202612211687",
+      "isLatest": false
+    },
+    {
+      "id": "latest-bbcrecord-1221",
+      "title": "ホルムズ周辺の攻撃報告が週13隻以上で過去最多——BBCがUKMTOのデータを分析（12/14〜20）",
+      "body": "BBCの分析（Daily Mirrorの転載・12/21）は、12月14〜20日にホルムズ海峡とその周辺で少なくとも13隻が攻撃を受け、2月の開戦以来、週間の報告数が最多になったと伝える。海峡の中だけの数ではない。JMICが12/1以降に海峡内で公式に確認した被弾は12隻とされ（gCaptain）、数え方が異なる。",
+      "sourceLabel": "BBC（Daily Mirror転載・12/21）",
+      "date": "2026年12月21日（現地）",
       "label": "海上",
-      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+      "url": "https://www.dailymirror.lk/international/Hormuz-ship-attacks-reach-new-weekly-record/107-357829",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-anadolu-mine-1221",
+      "titleJa": "【Anadolu】イラン軍「タンカーが海峡の東で機雷に触れて炎上」と主張——船名・旗国は非公表",
+      "titleEn": "Oil tanker catches fire after hitting mine in Strait of Hormuz: Iran",
+      "title": "【Anadolu】イラン軍「タンカーが海峡の東で機雷に触れて炎上」と主張——船名・旗国は非公表",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月22日（現地）",
+      "summary": "Anadolu（12/21）は、イラン軍が現地時間12/21 22:45に、ホルムズ海峡の東でタンカーが機雷に触れて炎上したと述べたと伝える。独立した確認はない。",
+      "url": "https://www.aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-iran/4166566",
+      "isLatest": true
+    },
+    {
+      "id": "osint-presstv-irgc-1221",
+      "titleJa": "【PressTV】IRGC報道官「米国の海上封鎖を近く破る」——具体的な手段は示さず",
+      "titleEn": "Iran to soon break US blockade through hybrid, multifaceted operation: IRGC spokesman",
+      "title": "【PressTV】IRGC報道官「米国の海上封鎖を近く破る」——具体的な手段は示さず",
+      "country": "イラン",
+      "media": "PressTV",
+      "source": "PressTV",
+      "date": "2026年12月21日（現地）",
+      "summary": "PressTV（12/21）は、IRGCのモヘビ報道官が、米国の海上封鎖を近く破る複合的な取り組みがあると述べたと伝える。具体策の記載はない。",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/21/783732/iran-to-soon-break-us-blockade-through-hybrid-multifaceted-operation-irgc-spokesman",
+      "isLatest": false
+    },
+    {
+      "id": "osint-thenational-jazan-1221",
+      "titleJa": "【The National】ジャザン港への攻撃で労働者1人死亡——サウジが操業に影響なしと発表",
+      "titleEn": "Filipino worker killed and two others injured in Houthi attack on Saudi port of Jazan",
+      "title": "【The National】ジャザン港への攻撃で労働者1人死亡——サウジが操業に影響なしと発表",
+      "country": "UAE",
+      "media": "The National",
+      "source": "The National",
+      "date": "2026年12月21日（現地）",
+      "summary": "The National（12/21）は、サウジのエネルギー省がジャザン港の桟橋への攻撃で火災が起きたが鎮圧したと発表したと伝える。労働者1人が死亡、2人が負傷した。",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/",
+      "isLatest": false
+    },
+    {
+      "id": "osint-iranintl-iraq-1221",
+      "titleJa": "【Iran International】イラク南部で車両空爆・イラン人3人を含む4人死亡と報道——米中央軍はコメントを控える",
+      "titleEn": "Three Iranians killed in reported US strike on vehicle in southern Iraq",
+      "title": "【Iran International】イラク南部で車両空爆・イラン人3人を含む4人死亡と報道——米中央軍はコメントを控える",
+      "country": "英国",
+      "media": "Iran International",
+      "source": "Iran International",
+      "date": "2026年12月21日（現地）",
+      "summary": "Iran International（12/21）は、イラク南部の車両空爆で4人が死亡し、米当局者の話として米軍の攻撃と報じられたと伝える。米政府の公式発表は確認できない。",
+      "url": "https://www.iranintl.com/en/202612211687",
+      "isLatest": false
+    },
     {
       "id": "osint-anadolu-iranarmymine-1220",
       "titleJa": "【Anadolu】イラン軍「別のタンカーが機雷に触れて炎上」と主張——ホルムズ海峡の東・船名なし",
@@ -55,7 +107,7 @@
       "date": "2026年12月21日（現地）",
       "summary": "Anadolu（12/21）は、イラン軍が12/20（日）深夜、ホルムズ海峡の東で別のタンカーが機雷に触れて炎上したと述べたと伝える。船は位置を隠して制限区域を通っていたとイラン軍は述べた。船名・死傷者・機雷を敷設した主体は示されておらず、独立した確認の記載もない。同記事は、IRGC海軍が12/19にタンカー4隻が爆発したと報告したとも伝える。",
       "url": "https://aa.com.tr/en/middle-east/iranian-army-says-another-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/4165437",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-arabnews-rasissa-1219",
@@ -2961,6 +3013,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月22日",
+      "items": [
+        {
+          "id": "latest-ukmto255-1220",
+          "title": "UKMTO警報255・ファオ沖でタンカーが不明の飛翔体に被弾——バスラ港の積み替え海域でSHT2にドローンとの報道・攻撃主体は不明",
+          "body": "UKMTO公式の警報255（12/20 22:39 JST発行）の本文は、イラク・ファオの南22.5海里でタンカーが不明の飛翔体に被弾して損傷し、死傷者は報告されていないとする。Reuters（gCaptain掲載・12/20）は、バスラ港の船から船への積み替え海域でマーシャル諸島籍のSHT2にドローンが当たり、近くのOPHELIA1にドローンの破片が落ちたとイラク軍総司令官の報道室の声明を引いて伝えるが、警報255と同じ事案かは不明とする。Euronews（12/20）は、バスラ石油会社の関係者の話として、原油の送油が予防措置として一時停止されたと伝える（期間は不明）。",
+          "sourceLabel": "UKMTO公式・Reuters（gCaptain掲載・12/20）・Euronews（12/20）",
+          "date": "2026年12月20日（現地）",
+          "label": "海上",
+          "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+          "isLatest": true
+        },
+        {
+          "id": "latest-iranarmymine-1220",
+          "title": "イラン軍「別のタンカーが海峡の東で機雷に触れて炎上」と主張——船名なし・独立した確認なし",
+          "body": "Anadolu（12/21）は、イラン軍が12/20（日）深夜、ホルムズ海峡の東で別のタンカーが機雷に触れて炎上したと述べたと伝える。船は位置を隠して制限区域を通っていたとイラン軍の声明は述べ、Fars通信が伝えた。船名・死傷者・機雷を敷設した主体は示されていない。同記事は、IRGC海軍が12/19にタンカー4隻が海峡で爆発したと報告したとも伝える。UKMTO公式にホルムズ海峡内で対応する新しい警報はない。",
+          "sourceLabel": "Anadolu（12/21）・UKMTO公式",
+          "date": "2026年12月20日（現地）",
+          "label": "海上",
+          "url": "https://aa.com.tr/en/middle-east/iranian-army-says-another-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/4165437",
+          "isLatest": false
+        },
+        {
+          "id": "latest-jeddahgas-1220",
+          "title": "連合「ジッダのガス会社がフーシ派のドローンに攻撃された」と発表——被害は示されず",
+          "body": "Al Jazeera（12/20）は、サウジ主導の連合の報道官トゥルキ・アル・マリキ氏がXで、ジッダのKhazeenガス会社がフーシ派のドローンに攻撃され、当局が対応していると発表したと伝える。被害・死傷者は記事に示されていない。同記事によれば、連合は12/19、ラス・イサ港向けの物資を密輸したとする船3隻を標的にしたと述べていた。",
+          "sourceLabel": "Al Jazeera（12/20）",
+          "date": "2026年12月20日（現地）",
+          "label": "攻撃",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+          "isLatest": false
+        },
+        {
+          "id": "latest-irgcmine-1219",
+          "title": "IRGC「違反した2隻のタンカーが機雷で爆発」と主張——船名なし・独立した確認なし",
+          "body": "Al Jazeera（12/19）は、IRGCが12/19（土）に、石油タンカー2隻が機雷に触れて爆発したと主張したと伝える。1隻はオマーンのウンム・ガナム島の北、もう1隻はホルムズ海峡の東で、どちらも炎上を続けているとIRGCは述べた。IRGCは船名を示しておらず、主張は独立して確認されていない。UKMTO公式に、12/18 05:12 JST以降に発行された対応する警報はない。12/16のIRGCの主張・12/18のイラン海軍の主張と同じ船かは不明。",
+          "sourceLabel": "Al Jazeera（12/19）・UKMTO公式",
+          "date": "2026年12月19日（現地）",
+          "label": "海上",
+          "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月21日",
       "items": [

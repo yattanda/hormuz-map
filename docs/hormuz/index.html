@@ -545,6 +545,8 @@ UKMTO公式は12/20、イラク・ファオの南22.5海里でタンカーが不
       const data = ev.data;
       if (!data || data.type !== 'iframeHeight' || typeof data.height !== 'number') return;
       if (iframe.contentWindow && ev.source !== iframe.contentWindow) return;
+      // 「日本向け調達フロー」カードの位置（scrollToJapanFlow() が使う）
+      if (data.japanFlowTop > 0 && data.japanFlowTop < data.height) window.japanFlowTop = data.japanFlowTop;
       // 直接測定が効いている間は無視する（子側が誤った高さを送っても壊れないようにする保険）
       if (directMeasureOk) return;
       measured = true;
@@ -5198,14 +5200,26 @@ document.addEventListener('DOMContentLoaded', () => {
 <script>
 function scrollToJapanFlow(e) {
   e.preventDefault();
-  const anchor = document.getElementById('japan-flow');
-  if (!anchor) return;
-  // iframeのトップ位置 + iframe内でのカード位置（推定px）を加算
-  const iframeTop = anchor.getBoundingClientRect().top + window.scrollY;
-  const cardOffsetInIframe = 420; // カードがiframe内の何px下にあるか
-  window.scrollTo({
-    top: iframeTop + cardOffsetInIframe - 60,
-    behavior: 'smooth'
+  const iframe = document.getElementById('hormuz-dashboard');
+  if (!iframe) return;
+  iframe.loading = 'eager'; // 遅延読み込みの前に押されても、カードの位置がすぐ届くようにする
+
+  // カードの位置はダッシュボードが送ってくる（japanFlowTop）。届くまでは概算（2026-12-21 の実測）
+  function targetTop() {
+    const w = iframe.clientWidth;
+    const offset = window.japanFlowTop || (w <= 480 ? 1010 : w <= 768 ? 730 : 475);
+    return iframe.getBoundingClientRect().top + window.scrollY + offset - 60;
+  }
+  function go() {
+    const top = targetTop();
+    if (Math.abs(top - window.scrollY) > 8) window.scrollTo({ top: top, behavior: 'smooth' });
+  }
+  go();
+
+  // 途中の画像や埋め込みが読み込まれると位置が動くので、合わせ直す。読者が操作したらやめる
+  const timers = [900, 1800, 3500].map(function (ms) { return setTimeout(go, ms); });
+  ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(function (type) {
+    window.addEventListener(type, function () { timers.forEach(clearTimeout); }, { once: true, passive: true });
   });
 }
 </script>

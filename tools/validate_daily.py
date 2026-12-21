@@ -845,13 +845,12 @@ def check_ship_count(html: str) -> None:
     elif age > SHIP_WARN_DAYS:
         head = f"日本関連船の隻数（{m.group(1)}隻）は {asof.isoformat()} の公表のまま（{age}日前）"
         sent = last_ship_inquiry()
-        since = None if sent is None else (date.fromisoformat(today_jst()) - sent).days
-        if since is not None and 0 <= since <= SHIP_WARN_DAYS:
-            ok(f"{head}。問い合わせは {sent.isoformat()} に送付済み（{since}日前）。"
-               f"回答が来ていれば {SHIP_INQUIRY_PATH} に記録する")
+        if sent is None:
+            status = f"問い合わせは未送付。{SHIP_INQUIRY_PATH} の下書きを報告に貼り、送付を頼む"
         else:
-            warn(f"{head}。tools/fetch_mlit_kaiken.py と tools/fetch_kokkai_ships.py で新しい公表が無いことを確かめ、"
-                 f"{SHIP_INQUIRY_PATH} の下書きを運営者に提示して問い合わせを提案すること")
+            status = (f"問い合わせは {sent.isoformat()} に送付済み。回答の有無を毎回の報告で運営者に確認し、"
+                      f"{SHIP_INQUIRY_PATH} に記録する")
+        warn(f"{head}。毎日の確認：tools/fetch_mlit_kaiken.py と tools/fetch_kokkai_ships.py で新しい公表を確かめる。{status}")
     else:
         ok(f"日本関連船の隻数 {m.group(1)}隻・{asof.isoformat()}の公表（{age}日前）")
 

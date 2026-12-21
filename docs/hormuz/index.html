@@ -5210,14 +5210,21 @@ function scrollToJapanFlow(e) {
     const offset = window.japanFlowTop || (w <= 480 ? 1010 : w <= 768 ? 730 : 475);
     return iframe.getBoundingClientRect().top + window.scrollY + offset - 60;
   }
-  function go() {
-    const top = targetTop();
-    if (Math.abs(top - window.scrollY) > 8) window.scrollTo({ top: top, behavior: 'smooth' });
-  }
-  go();
+  let goal = targetTop();
+  window.scrollTo({ top: goal, behavior: 'smooth' });
 
-  // 途中の画像や埋め込みが読み込まれると位置が動くので、合わせ直す。読者が操作したらやめる
-  const timers = [900, 1800, 3500].map(function (ms) { return setTimeout(go, ms); });
+  // 途中の画像や埋め込みが読み込まれると位置が動くので、カードの位置が動いたときだけ合わせ直す。
+  // 読者が操作したらやめる。埋め込みの中の操作は親に届かないので、着いた場所から離れていたら操作とみなす
+  function adjust(arrived) {
+    const top = targetTop();
+    if (Math.abs(top - goal) <= 8) return;
+    if (arrived && Math.abs(window.scrollY - goal) > 8) return;
+    goal = top;
+    window.scrollTo({ top: goal, behavior: 'smooth' });
+  }
+  const timers = [900, 1800, 3500].map(function (ms, i) {
+    return setTimeout(function () { adjust(i > 0); }, ms); // 900ms の時点はまだ飛んでいる途中のことがある
+  });
   ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(function (type) {
     window.addEventListener(type, function () { timers.forEach(clearTimeout); }, { once: true, passive: true });
   });

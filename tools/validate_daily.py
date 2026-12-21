@@ -809,6 +809,25 @@ def check_stockpile(html: str) -> None:
         warn(f"石油備蓄日数の{len(found)}か所が食い違っています: {detail}")
 
 
+SHIP_INQUIRY_PATH = "tools/inquiries/japan-ships.md"
+
+
+def last_ship_inquiry() -> date | None:
+    """問い合わせの記録の表から、いちばん新しい送付日を返す。記録が無ければ None。"""
+    try:
+        with open(SHIP_INQUIRY_PATH, encoding="utf-8") as f:
+            text = f.read()
+    except OSError:
+        return None
+    days = []
+    for s in re.findall(r"^\|\s*(\d{4}-\d{2}-\d{2})\s*\|", text, re.M):
+        try:
+            days.append(date.fromisoformat(s))
+        except ValueError:
+            warn(f"{SHIP_INQUIRY_PATH} の送付日が日付として読めません: {s}")
+    return max(days, default=None)
+
+
 def check_ship_count(html: str) -> None:
     """湾内に残る日本関係船の隻数の、公表の日が古すぎないか。
 
@@ -824,9 +843,15 @@ def check_ship_count(html: str) -> None:
     if age < 0:
         warn(f"日本関連船の隻数の公表日が未来です: {asof.isoformat()}")
     elif age > SHIP_WARN_DAYS:
-        warn(f"日本関連船の隻数（{m.group(1)}隻）は {asof.isoformat()} の公表のまま（{age}日前）。"
-             f"tools/fetch_mlit_kaiken.py と tools/fetch_kokkai_ships.py で新しい公表が無いことを確かめ、"
-             f"国土交通省海事局への問い合わせを運営者に提案すること（報告に1行書く）")
+        head = f"日本関連船の隻数（{m.group(1)}隻）は {asof.isoformat()} の公表のまま（{age}日前）"
+        sent = last_ship_inquiry()
+        since = None if sent is None else (date.fromisoformat(today_jst()) - sent).days
+        if since is not None and 0 <= since <= SHIP_WARN_DAYS:
+            ok(f"{head}。問い合わせは {sent.isoformat()} に送付済み（{since}日前）。"
+               f"回答が来ていれば {SHIP_INQUIRY_PATH} に記録する")
+        else:
+            warn(f"{head}。tools/fetch_mlit_kaiken.py と tools/fetch_kokkai_ships.py で新しい公表が無いことを確かめ、"
+                 f"{SHIP_INQUIRY_PATH} の下書きを運営者に提示して問い合わせを提案すること")
     else:
         ok(f"日本関連船の隻数 {m.group(1)}隻・{asof.isoformat()}の公表（{age}日前）")
 

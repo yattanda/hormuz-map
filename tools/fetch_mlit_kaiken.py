@@ -33,6 +33,37 @@ def fetch(url):
         return res.read().decode("utf-8", "replace")
 
 
+def fiscal_year(date):
+    return date.year if date.month >= 4 else date.year - 1
+
+
+def parse_links(listing):
+    pages = {}
+    for name, ymd in re.findall(r"(daijin(\d{6})[\w-]*\.html)", listing):
+        try:
+            pages[name] = datetime.datetime.strptime(ymd, "%y%m%d").date()
+        except ValueError:
+            continue
+    return pages
+
+
+def collect_pages(since):
+    """since 以降を覆う一覧から会見のリンクを集める。
+
+    daijin.html に載るのは今の年度だけで、前の年度は R7daijin.html（令和7年度）のような別の一覧に移る。
+    4月の初めに3月の会見を落とさないよう、足りない年度の一覧も読む。
+    """
+    pages = parse_links(fetch(LIST_URL))
+    if not pages:
+        raise ValueError("一覧に会見のリンクが無い（ページの形が変わった可能性）")
+    for year in range(fiscal_year(since), fiscal_year(min(pages.values()))):
+        archive = parse_links(fetch("{}R{}daijin.html".format(BASE_URL, year - 2018)))
+        if not archive:
+            raise ValueError("{}年度の一覧に会見のリンクが無い".format(year))
+        pages.update(archive)
+    return pages
+
+
 def to_text(page):
     page = re.sub(r"(?s)<(script|style)\b.*?</\1>", "", page)
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", page)))
@@ -62,19 +93,9 @@ def main():
 
     since = args.since or datetime.datetime.now(JST).date() - datetime.timedelta(days=args.days)
     try:
-        listing = fetch(LIST_URL)
-    except (urllib.error.URLError, OSError) as e:
-        print("取得できなかった：{}（{}）".format(e, LIST_URL), file=sys.stderr)
-        return 2
-
-    pages = {}
-    for name, ymd in re.findall(r"(daijin(\d{6})[\w-]*\.html)", listing):
-        try:
-            pages[name] = datetime.datetime.strptime(ymd, "%y%m%d").date()
-        except ValueError:
-            continue
-    if not pages:
-        print("取得できなかった：一覧に会見のリンクが無い（ページの形が変わった可能性。{}）".format(LIST_URL), file=sys.stderr)
+        pages = collect_pages(since)
+    except (urllib.error.URLError, OSError, ValueError) as e:
+        print("会見の一覧を取得できなかった：{}（{}）".format(e, LIST_URL), file=sys.stderr)
         return 2
 
     targets = sorted(((d, n) for n, d in pages.items() if d >= since), reverse=True)

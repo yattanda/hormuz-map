@@ -48,6 +48,18 @@ python tools/fetch_news_feeds.py --hours 30
 - 【経緯】2026-11-12 の日次で、WebSearch に 11/11〜12 の記事がほとんど出なかった（索引が数時間〜1日遅れる）。
   同じ朝に RSS では直近24時間の記事が400件以上取れた（Google ニュースの RSS は配信から数分で載る）
 
+### 日本関係船の隻数は国交相の会見要旨で確かめる（省略禁止。2026-12-21〜）
+
+```bash
+python tools/fetch_mlit_kaiken.py
+```
+
+- 直近14日の会見要旨（閣議後・週2回）から「日本関係船」「ホルムズ」「ペルシャ湾」の発言を抜き出す（読み取り専用）
+- 隻数の発言があれば `SHIP_CONFIG` の `totalShips` と `date`（会見の日）を合わせる。報道と食い違うときは会見要旨が正
+- **「変化なし」と書けるのは、終了コード 0 で隻数の発言が無かったときだけ。**終了コード 2 は「会見要旨は未確認」と書く
+- 14日より空いたときは `--since <前回確認した日>` で読む
+- 【経緯】9/18 の会見の「3隻」はニュース検索と RSS に出ず、12/21 まで「4隻・変化なし」と表示し続けた
+
 ### 毎日必ず叩く検索クエリ
 
 | # | クエリ | 反映先 |
@@ -63,7 +75,7 @@ python tools/fetch_news_feeds.py --hours 30
 | 9 | `US aircraft carrier Middle East Iran`（英語） | 地図の軍事レイヤー（`military.json`） |
 
 - 検索結果は**必ず日付を確認**する。数か月前の記事が上位に来ることがある
-- 1〜2で数値（足止め隻数・通過隻数）に変化がなくても、`dateConfirmed` に調査日時と「変更なし」を記録する
+- 1〜2と会見要旨で数値（湾内に残る隻数・通過隻数）に変化がなくても、`dateConfirmed` に調査日時と「変更なし」を記録する
 
 ### URL の扱い（絶対ルール）
 
@@ -431,7 +443,7 @@ Claude.ai で `tools/index_html_diffs.md` を生成し、`run.bat` またはス�
 ### セクション補足
 
 - **インフォグラフィック画像**：`docs/images/` に配置。追加時は `openLightbox('/images/xxx.png')` を参照（引数はルート相対パス。`<img src>` も `/images/…` と書く。ページ間のリンク `<a href>` は `../articles/…` のように文書相対）
-- **MAPタンカー可視化**：毎日、作業前に「日本関係船舶 ホルムズ海峡 通過 足止め」等を web 検索し、足止め数・通過数の変化を調査すること（省略禁止）。変化あり時は SHIP_CONFIG（totalShips・passableShips・date・dateConfirmed）を全て更新。変化なし時も dateConfirmed に調査日時（JST）と「変更なし」を記録すること。
+- **MAPタンカー可視化**：毎日、作業前に `python tools/fetch_mlit_kaiken.py` で国交相の会見要旨を読み、「日本関係船舶 ホルムズ海峡 通過 足止め」等も web 検索して、湾内に残る隻数・通過数の変化を調査すること（省略禁止）。表示は「足止め」ではなく「湾内に残る」と書く（残る理由は未公表）。変化あり時は SHIP_CONFIG（totalShips・passableShips・date・dateConfirmed）を全て更新。変化なし時も dateConfirmed に調査日時（JST）と「変更なし」を記録すること。
 - **シナリオ確率**：ページ読み込み時に `syncScenarioFromDashboard()` が hormuz-data- から自動上書きするため手動更新不要。ただし矢印（↑↓）・今日の見立て・要点・確率の補足は手動で情勢に合わせて更新する
   - 手動更新が不要なのは**確率の数値の転記**だけ。その数値は hormuz-data- の推計（Claude・2026-10-25 までは Gemini）が
     `data/context.json` の `timeline`（確定した経緯）を前提に算出しており、**`timeline` への事実の追記は手動**。

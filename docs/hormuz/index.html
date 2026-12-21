@@ -1661,14 +1661,14 @@ document.addEventListener('keydown', function(e) {
   <div id="tanker-overlay">
     <div id="tanker-title">
       <button id="tanker-toggle">折畳</button>
-      <span>日本関連船 足止め状況</span>
+      <span>日本関連船 湾内に残る船</span>
     </div>
     <div id="tanker-date"></div>
     <div id="tanker-date-confirmed" title="タップで全文表示"></div>
     <div id="ship-grid"></div>
     <div id="tanker-stats">
       <div class="stat-row">
-        <span>足止め中</span>
+        <span>湾内に残る</span>
         <span id="t-stuck">読み込み中…</span>
       </div>
       <div class="stat-row stat-row--breakdown">
@@ -1680,7 +1680,7 @@ document.addEventListener('keydown', function(e) {
         <span id="t-total">読み込み中…</span>
       </div>
     </div>
-    <div id="tanker-note">※上記の隻数はペルシャ湾内に残る足止め船舶数（開戦時45隻起算）。船種別内訳は一次情報で未公表。</div>
+    <div id="tanker-note">※上記の隻数は、国土交通相の会見によるペルシャ湾内に残る日本関係船舶の数（当初45隻）。残っている理由と船種別内訳は一次情報で未公表。</div>
     <div id="tanker-progress-wrap">
       <div id="tanker-progress-bar" style="width:100%"></div>
     </div>
@@ -2470,10 +2470,10 @@ function toggleTankerValuePopup() {
 // 日本関連タンカー足止め可視化 v2.1
 // ============================================================
 const SHIP_CONFIG = {
-  totalShips:    4,
+  totalShips:    3,
   passableShips: 0,
-  date:          '2026年7月10日',
-  dateConfirmed: '2026年12月16日 07:59 JST 確認・変化なし（4隻のまま。RSS（直近54時間）と検索に日本関係船の新規の発表は見当たらず。国交相の直近確定発言は7/10会見の「残り4隻」）'
+  date:          '2026年9月18日',
+  dateConfirmed: '2026年12月21日 13:15 JST 確認・3隻（9/18の国交相会見が最後の公表。9/25〜12/18の会見要旨25回に隻数への言及なし。今の隻数は公表なし）'
 };
 
 (function () {
@@ -2499,10 +2499,10 @@ const SHIP_CONFIG = {
     const breakdownEl = document.getElementById('t-breakdown');
     if (breakdownEl) breakdownEl.textContent = breakdown;
 
-    // 1隻ずつ A のタンカー（課題46 D3 PR 5b-2。絵の正本は /assets/icons/icons.svg）
-    const TANKER_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/icons.svg#a-tanker"/></svg>';
+    // 1隻ずつ A の錨。残る船は原油タンカーではないと報じられている（共同通信 7/14）ため、タンカーの絵は使わない（絵の正本は /assets/icons/icons.svg）
+    const SHIP_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/icons.svg#a-anchor"/></svg>';
     const SHIP_TYPES = [
-      { icon: TANKER_SVG, count: totalShips, label: '内訳は' + breakdown },
+      { icon: SHIP_SVG, count: totalShips, label: '内訳は' + breakdown },
     ];
 
     let idx = 0;
@@ -2512,7 +2512,7 @@ const SHIP_CONFIG = {
         const el       = document.createElement('span');
         el.className   = 'ship-icon';
         el.innerHTML   = type.icon;
-        el.title       = `#${idx}　${type.label}　足止め中`;
+        el.title       = `#${idx}　${type.label}　湾内に残る`;
         grid.appendChild(el);
       }
     });

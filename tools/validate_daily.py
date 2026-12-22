@@ -42,6 +42,8 @@ docs/ 配下の更新結果を読み取り専用で検査する。ファイル�
       記事ページ（datePublished / dateModified）と揃っていなければ WARN を出す
     - 地図の「日本関連船」の隻数は、確認した日だけが毎日新しくなり、公表の日が古いことに気づけなかった
       （2026-12-21 に発覚）。SHIP_CONFIG.date が実測の今日から 30日を超えたら WARN を出す
+    - 同じ欄の確認の日付（dateConfirmed）は、11/21〜12/21 の日次のうち10日で前の日付のまま公開されていた
+      （2026-12-22 に発覚。検査が無く OK で通っていた）。基準日と違えば NG を出す
 """
 from __future__ import annotations
 
@@ -198,6 +200,9 @@ STOCKPILE_WARN_DAYS = 40  # 月1回の更新で最長 約34日。PC が止まっ
 PAT_SHIP_CONFIG = re.compile(
     r"const SHIP_CONFIG = \{\s*totalShips:\s*(\d+),.*?\bdate:\s*'(\d{4})年(\d{1,2})月(\d{1,2})日'", re.S)
 SHIP_WARN_DAYS = 30
+# 確認した日。日次で毎回書き換える（取得できなかった日も「未確認」と書いて日付は当日にする）
+PAT_SHIP_CONFIRMED = re.compile(r"\bdateConfirmed:\s*'((\d{4})年(\d{1,2})月(\d{1,2})日[^'\n]*)'")
+SHIP_SOURCES = ("会見要旨", "国会会議録")
 
 # <body> に残してよいインライン style（JS が style.display / style.width を状態として読み書きする要素の初期値）
 STYLE_ALLOWED = {
@@ -825,10 +830,32 @@ def check_ship_count(html: str) -> None:
         warn(f"日本関連船の隻数の公表日が未来です: {asof.isoformat()}")
     elif age > SHIP_WARN_DAYS:
         warn(f"日本関連船の隻数（{m.group(1)}隻）は {asof.isoformat()} の公表のまま（{age}日前）。"
-             f"tools/fetch_mlit_kaiken.py と tools/fetch_kokkai_ships.py で新しい公表が無いことを確かめ、"
-             f"国土交通省海事局への問い合わせを運営者に提案すること（報告に1行書く）")
+             f"tools/fetch_mlit_kaiken.py と tools/fetch_kokkai_ships.py を今日も実行し、"
+             f"新しい公表の有無を報告に1行書くこと（毎日）")
     else:
         ok(f"日本関連船の隻数 {m.group(1)}隻・{asof.isoformat()}の公表（{age}日前）")
+
+
+def check_ship_confirmed(html: str, base: str) -> None:
+    """日本関係船の隻数を、今回の日次で確認したか。
+
+    確認の日付が基準日と違えば NG。隻数に変化が無い日ほど飛ばしやすく、飛ばしても見た目では分からない。
+    日付だけを書き換える抜けに気づけるよう、確かめた2つの出典の名前が無ければ WARN を出す。
+    """
+    m = PAT_SHIP_CONFIRMED.search(html)
+    if not m:
+        ng("日本関連船の確認の日付（SHIP_CONFIG の dateConfirmed）を検出できません（書式が変わった可能性）")
+        return
+    confirmed = ymd(*m.group(2, 3, 4))
+    if confirmed != base:
+        ng(f"日本関連船の確認が今回の日次で行われていません: 確認の日付 {confirmed}（基準 {base}）。"
+           f"tools/fetch_mlit_kaiken.py と tools/fetch_kokkai_ships.py を実行し、変化が無くても dateConfirmed を書き直す")
+        return
+    ok(f"日本関連船の確認の日付 {confirmed}")
+    missing = [s for s in SHIP_SOURCES if s not in m.group(1)]
+    if missing:
+        warn(f"日本関連船の確認の記録（dateConfirmed）に「{'」「'.join(missing)}」の結果がありません。"
+             f"読めなかったときも「未確認」と書く")
 
 
 def check_column_pills(html: str) -> None:
@@ -2335,6 +2362,7 @@ def main() -> int:
     check_oil_flow()
     check_stockpile(html)
     check_ship_count(html)
+    check_ship_confirmed(html, base)
     check_column_pills(html)
     check_glossary()
     check_glossary_zones(html)

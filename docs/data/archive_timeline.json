@@ -4928,6 +4928,34 @@
           "sourceLabel": "BBC（Daily Mirror転載・12/21）"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "2026/12/23 07:55",
+      "blockadeDay": 299,
+      "summary": "前回分の裏取り：解消1件（警報258の船はBani Yas・インド政府の確認）・継続11件（警報244〜254の船名、警報255とSHT2の同一性、バスラの送油、機雷と撃墜の主張、ジッダの被害、テヘランの爆発、イエメン政府軍の主張、封鎖突破の措置、クウェートの基地の被害、警報256・257の船名と258の攻撃主体、イラク空爆の米側の説明と死者数）・UKMTO公式は警報259〜264を出し、UAEのコール・ファッカン沖でLNG船と貨物船、イラク沖でタンカー、ジャザンで接岸中のタンカーの被弾などを伝えた（攻撃主体は不明）・米中央軍は12/22、オマーン湾で貨物船Ken Gを航行不能にし、針路変更175隻・無力化8隻とした・カタールのLNG船Al Shamalが損傷した（Gulf News）・IRGCはタンカー4隻の爆発とクウェートの米軍陣地への攻撃を主張し、クウェートは非難した（タンカーの爆発は独立した確認なし）・フーシ派はサウジ3施設への攻撃を主張した（サウジ側の確認なし）・国連幹部は肥料輸送の仕組みを巡るイランとの協議に進展があると述べた・米イスラエル首脳会談の結果は12/23朝の時点で確認できない・原油の12/22終値はブレント2月物93.90ドル（+3.29ドル）・WTI2月物84.34ドル（+2.67ドル）・速報インシデントに11件を追加し5件に追記・危機299日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し",
+      "relatedNews": [
+        {
+          "title": "コール・ファッカン沖でLNG船と貨物船が被弾——UKMTOが警報261・262・攻撃主体は不明",
+          "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360",
+          "sourceLabel": "UKMTO公式・Arab News（12/22）"
+        },
+        {
+          "title": "米軍がオマーン湾で貨物船Ken Gを航行不能に——針路変更175隻・無力化8隻とCENTCOM",
+          "url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
+          "sourceLabel": "CENTCOM（DVIDS・12/22）"
+        },
+        {
+          "title": "IRGCがクウェートの米軍パトリオット陣地を攻撃と主張——クウェートは非難",
+          "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+          "sourceLabel": "Al Jazeera（12/22）"
+        },
+        {
+          "title": "原油急騰——ブレント2月物93.90ドル・WTI2月物84.34ドル（12/22終値）",
+          "url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/",
+          "sourceLabel": "Rigzone（Bloomberg配信）・Reuters（12/22）"
+        }
+      ]
     }
   ]
 }

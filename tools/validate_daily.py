@@ -809,25 +809,6 @@ def check_stockpile(html: str) -> None:
         warn(f"石油備蓄日数の{len(found)}か所が食い違っています: {detail}")
 
 
-SHIP_INQUIRY_PATH = "tools/inquiries/japan-ships.md"
-
-
-def last_ship_inquiry() -> date | None:
-    """問い合わせの記録の表から、いちばん新しい送付日を返す。記録が無ければ None。"""
-    try:
-        with open(SHIP_INQUIRY_PATH, encoding="utf-8") as f:
-            text = f.read()
-    except OSError:
-        return None
-    days = []
-    for s in re.findall(r"^\|\s*(\d{4}-\d{2}-\d{2})\s*\|", text, re.M):
-        try:
-            days.append(date.fromisoformat(s))
-        except ValueError:
-            warn(f"{SHIP_INQUIRY_PATH} の送付日が日付として読めません: {s}")
-    return max(days, default=None)
-
-
 def check_ship_count(html: str) -> None:
     """湾内に残る日本関係船の隻数の、公表の日が古すぎないか。
 
@@ -843,14 +824,9 @@ def check_ship_count(html: str) -> None:
     if age < 0:
         warn(f"日本関連船の隻数の公表日が未来です: {asof.isoformat()}")
     elif age > SHIP_WARN_DAYS:
-        head = f"日本関連船の隻数（{m.group(1)}隻）は {asof.isoformat()} の公表のまま（{age}日前）"
-        sent = last_ship_inquiry()
-        if sent is None:
-            status = f"問い合わせは未送付。{SHIP_INQUIRY_PATH} の下書きを報告に貼り、送付を頼む"
-        else:
-            status = (f"問い合わせは {sent.isoformat()} に送付済み。回答の有無を毎回の報告で運営者に確認し、"
-                      f"{SHIP_INQUIRY_PATH} に記録する")
-        warn(f"{head}。毎日の確認：tools/fetch_mlit_kaiken.py と tools/fetch_kokkai_ships.py で新しい公表を確かめる。{status}")
+        warn(f"日本関連船の隻数（{m.group(1)}隻）は {asof.isoformat()} の公表のまま（{age}日前）。"
+             f"tools/fetch_mlit_kaiken.py と tools/fetch_kokkai_ships.py を今日も実行し、"
+             f"新しい公表の有無を報告に1行書くこと（毎日）")
     else:
         ok(f"日本関連船の隻数 {m.group(1)}隻・{asof.isoformat()}の公表（{age}日前）")
 

@@ -4956,6 +4956,34 @@
           "sourceLabel": "Rigzone（Bloomberg配信）・Reuters（12/22）"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "2026/12/24 07:30",
+      "blockadeDay": 300,
+      "summary": "前回分の裏取り：解消1件（米イスラエル首脳会談の結果＝当面の行動計画はないとトランプ氏・CNBC）・継続15件（警報244〜254の船名、警報255とSHT2の同一性、警報256〜258と259〜264の船名と攻撃主体、263とKen G、バスラの送油、機雷と撃墜の主張、ジッダの被害、テヘランの爆発、イエメン政府軍とフーシ派の主張、封鎖突破の措置、クウェートの基地の被害、イラク空爆の米側の説明、Al Shamalの時刻と場所）・バスラ沖でタンカー3隻がドローンの攻撃を受け、当日の原油輸出が止まったと治安筋が説明した・UKMTO公式は警報265・266で湾南部とバスラ南の被弾を伝えた・IRGCとイラン軍はタンカーの機雷接触を主張した（独立した確認なし）・カタールはAl Shamalへの攻撃でイランを非難した・トランプ氏は対イランで当面の行動計画はないと述べた・連合はリヤド方面などで迎撃を発表した・原油の12/23終値はブレント2月物90.65ドル（-3.25ドル）・WTI2月物81.29ドル（-3.05ドル）・速報インシデントに7件を追加し2件に追記・危機300日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し",
+      "relatedNews": [
+        {
+          "title": "バスラ沖でタンカー3隻にドローン攻撃——当日の原油輸出が停止と治安筋",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+          "sourceLabel": "Al Jazeera（12/23）"
+        },
+        {
+          "title": "原油反落——ブレント2月物90.65ドル・WTI2月物81.29ドル（12/23終値）",
+          "url": "https://www.rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article",
+          "sourceLabel": "Rigzone（Bloomberg配信）・Reuters（12/23）"
+        },
+        {
+          "title": "トランプ氏「対イランで当面の行動計画はない」——イスラエル首相と会談",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+          "sourceLabel": "CNBC（12/23）"
+        },
+        {
+          "title": "カタール、LNG船Al Shamalへの攻撃でイランを名指しで非難",
+          "url": "http://thepeninsulaqatar.com/article/23/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal",
+          "sourceLabel": "The Peninsula（QNA配信・12/23）"
+        }
+      ]
     }
   ]
 }

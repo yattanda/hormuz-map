@@ -1,49 +1,101 @@
 {
-  "updated": "2026年12月23日 07:55 日本時間JST",
+  "updated": "2026年12月24日 07:30 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-khorfakkan-1222",
-      "title": "コール・ファッカン沖でLNG船と貨物船が被弾——UKMTOが警報261・262・攻撃主体は不明",
-      "body": "UKMTO公式は12/22、UAEのコール・ファッカン沖でLNGタンカーと貨物船が不明の飛翔体に被弾したと伝えた。LNG船の火災は鎮火し、乗組員は無事。公式の本文に船名・攻撃主体の記載はなく、媒体はGasLog GreeceとCharlotte Maerskを挙げる。",
-      "sourceLabel": "UKMTO公式・Arab News（12/22）",
-      "date": "2026年12月22日（現地）",
+      "id": "latest-basra-1223",
+      "title": "バスラ沖でタンカー3隻にドローン攻撃——当日の原油輸出が停止と治安筋",
+      "body": "イラクの治安当局者によると、バスラ港の近くでタンカー3隻がドローンの攻撃を受けた。治安筋はイラクが12/23、原油を輸出できなかったと述べた。攻撃主体は不明。",
+      "sourceLabel": "Al Jazeera（12/23）",
+      "date": "2026年12月23日（現地）",
       "label": "海上",
-      "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360",
+      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
       "isLatest": true
     },
     {
-      "id": "latest-keng-1222",
-      "title": "米軍がオマーン湾で貨物船Ken Gを航行不能に——針路変更175隻・無力化8隻とCENTCOM",
-      "body": "米中央軍は12/22、バンダル・アッバースを出たパナマ船籍の貨物船Ken Gの船尾を米軍機が攻撃し、推進力を失わせたと発表した。乗組員に被害はない。7月以降、175隻の針路を変えさせ8隻を無力化したとする。",
-      "sourceLabel": "CENTCOM（DVIDS・12/22）",
-      "date": "2026年12月22日（現地）",
-      "label": "海上",
-      "url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
-      "isLatest": false
-    },
-    {
-      "id": "latest-kuwait-1222",
-      "title": "IRGCがクウェートの米軍パトリオット陣地を攻撃と主張——クウェートは非難",
-      "body": "IRGCはクウェートのアリ・アル・サレム基地のパトリオット陣地を攻撃したと主張した。クウェート軍は防空で対処し、爆発音は迎撃によるものと述べ、外務省はイランを強く非難した。被害は確認できない。",
-      "sourceLabel": "Al Jazeera（12/22）",
-      "date": "2026年12月22日（現地）",
-      "label": "攻撃",
-      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
-      "isLatest": false
-    },
-    {
-      "id": "latest-oil-1222",
-      "title": "原油急騰——ブレント2月物93.90ドル・WTI2月物84.34ドル（12/22終値）",
-      "body": "12/22の終値はブレント2月物が93.90ドル（+3.29ドル）、WTI2月物が84.34ドル（+2.67ドル）。フーシ派がサウジのエネルギー施設への攻撃を主張し、海峡周辺のタンカー攻撃が重なった。",
-      "sourceLabel": "Rigzone（Bloomberg配信）・Reuters（12/22）",
-      "date": "2026年12月22日（現地）",
+      "id": "latest-oil-1223",
+      "title": "原油反落——ブレント2月物90.65ドル・WTI2月物81.29ドル（12/23終値）",
+      "body": "トランプ氏が対イランの当面の行動を否定し、供給不安が和らいだ。ブレントは3.46%安、WTIは3.62%安。",
+      "sourceLabel": "Rigzone（Bloomberg配信）・Reuters（12/23）",
+      "date": "2026年12月23日（現地）",
       "label": "原油・市場",
-      "url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/",
+      "url": "https://www.rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article",
+      "isLatest": false
+    },
+    {
+      "id": "latest-trump-1222",
+      "title": "トランプ氏「対イランで当面の行動計画はない」——イスラエル首相と会談",
+      "body": "トランプ大統領はアイゼンコット首相との会談で、対イランについて当面の行動計画はないと述べた。",
+      "sourceLabel": "CNBC（12/23）",
+      "date": "2026年12月22日（現地）",
+      "label": "外交",
+      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "isLatest": false
+    },
+    {
+      "id": "latest-qatar-1223",
+      "title": "カタール、LNG船Al Shamalへの攻撃でイランを名指しで非難",
+      "body": "カタール外務省は、LNG船Al Shamalを狙ったとしてイランを強く非難し、敵対行為を直ちにやめるよう求めた。イラン側の反応は確認できない。",
+      "sourceLabel": "The Peninsula（QNA配信・12/23）",
+      "date": "2026年12月23日（現地）",
+      "label": "外交",
+      "url": "http://thepeninsulaqatar.com/article/23/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-aj-basra-1223",
+      "titleJa": "【Al Jazeera】バスラ沖でタンカー3隻にドローン攻撃、原油輸出が停止",
+      "titleEn": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "title": "【Al Jazeera】バスラ沖でタンカー3隻にドローン攻撃、原油輸出が停止",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年12月23日（現地）",
+      "summary": "イラクの治安筋は当日、原油を輸出できなかったと述べた。",
+      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+      "isLatest": true
+    },
+    {
+      "id": "osint-anadolu-mines-1223",
+      "titleJa": "【Anadolu】イラン「さらにタンカー2隻が機雷に触れた」と主張——独立した確認なし",
+      "titleEn": "Iran says 2 more oil tankers hit mines in Strait of Hormuz",
+      "title": "【Anadolu】イラン「さらにタンカー2隻が機雷に触れた」と主張——独立した確認なし",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月23日（現地）",
+      "summary": "IRGCは同日中に4隻になったと述べた。船名はない。",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-more-oil-tankers-hit-mines-in-strait-of-hormuz/4169071",
+      "isLatest": false
+    },
+    {
+      "id": "osint-peninsula-qatar-1223",
+      "titleJa": "【The Peninsula】カタール、LNG船Al Shamalへの攻撃でイランを非難",
+      "titleEn": "Qatar strongly condemns Iran's targeting of Qatari LNG carrier Al Shamal",
+      "title": "【The Peninsula】カタール、LNG船Al Shamalへの攻撃でイランを非難",
+      "country": "カタール",
+      "media": "The Peninsula",
+      "source": "The Peninsula",
+      "date": "2026年12月23日（現地）",
+      "summary": "QNA配信。敵対行為の停止を求めた。",
+      "url": "http://thepeninsulaqatar.com/article/23/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal",
+      "isLatest": false
+    },
+    {
+      "id": "osint-arabnews-riyadh-1223",
+      "titleJa": "【Arab News】サウジ防空、リヤド方面へのフーシ派のドローンを迎撃",
+      "titleEn": "Saudi air defenses intercept Houthi drones launched toward Riyadh",
+      "title": "【Arab News】サウジ防空、リヤド方面へのフーシ派のドローンを迎撃",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年12月23日（現地）",
+      "summary": "西部方面でもドローンと巡航ミサイルを迎撃した。",
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-launched-toward-riyadh-3017507",
+      "isLatest": false
+    },
     {
       "id": "osint-anadolu-irgc4-1222",
       "titleJa": "【Anadolu】IRGC「海峡の東西でタンカー4隻が爆発」と主張——独立した確認なし",
@@ -55,7 +107,7 @@
       "date": "2026年12月22日（現地）",
       "summary": "IRGCが12/22未明以降にタンカー4隻が爆発したと述べたと伝える。船名はない。",
       "url": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-reports-explosions-on-4-oil-tankers-near-strait-of-hormuz/4167537",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-anadolu-un-1222",
@@ -3065,6 +3117,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月24日",
+      "items": [
+        {
+          "id": "latest-khorfakkan-1222",
+          "title": "コール・ファッカン沖でLNG船と貨物船が被弾——UKMTOが警報261・262・攻撃主体は不明",
+          "body": "UKMTO公式は12/22、UAEのコール・ファッカン沖でLNGタンカーと貨物船が不明の飛翔体に被弾したと伝えた。LNG船の火災は鎮火し、乗組員は無事。公式の本文に船名・攻撃主体の記載はなく、媒体はGasLog GreeceとCharlotte Maerskを挙げる。",
+          "sourceLabel": "UKMTO公式・Arab News（12/22）",
+          "date": "2026年12月22日（現地）",
+          "label": "海上",
+          "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360",
+          "isLatest": false
+        },
+        {
+          "id": "latest-keng-1222",
+          "title": "米軍がオマーン湾で貨物船Ken Gを航行不能に——針路変更175隻・無力化8隻とCENTCOM",
+          "body": "米中央軍は12/22、バンダル・アッバースを出たパナマ船籍の貨物船Ken Gの船尾を米軍機が攻撃し、推進力を失わせたと発表した。乗組員に被害はない。7月以降、175隻の針路を変えさせ8隻を無力化したとする。",
+          "sourceLabel": "CENTCOM（DVIDS・12/22）",
+          "date": "2026年12月22日（現地）",
+          "label": "海上",
+          "url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
+          "isLatest": false
+        },
+        {
+          "id": "latest-kuwait-1222",
+          "title": "IRGCがクウェートの米軍パトリオット陣地を攻撃と主張——クウェートは非難",
+          "body": "IRGCはクウェートのアリ・アル・サレム基地のパトリオット陣地を攻撃したと主張した。クウェート軍は防空で対処し、爆発音は迎撃によるものと述べ、外務省はイランを強く非難した。被害は確認できない。",
+          "sourceLabel": "Al Jazeera（12/22）",
+          "date": "2026年12月22日（現地）",
+          "label": "攻撃",
+          "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+          "isLatest": false
+        },
+        {
+          "id": "latest-oil-1222",
+          "title": "原油急騰——ブレント2月物93.90ドル・WTI2月物84.34ドル（12/22終値）",
+          "body": "12/22の終値はブレント2月物が93.90ドル（+3.29ドル）、WTI2月物が84.34ドル（+2.67ドル）。フーシ派がサウジのエネルギー施設への攻撃を主張し、海峡周辺のタンカー攻撃が重なった。",
+          "sourceLabel": "Rigzone（Bloomberg配信）・Reuters（12/22）",
+          "date": "2026年12月22日（現地）",
+          "label": "原油・市場",
+          "url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月23日",
       "items": [

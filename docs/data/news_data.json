@@ -1,49 +1,101 @@
 {
-  "updated": "2026年12月24日 07:30 日本時間JST",
+  "updated": "2026年12月25日 07:27 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-basra-1223",
-      "title": "バスラ沖でタンカー3隻にドローン攻撃——当日の原油輸出が停止と治安筋",
-      "body": "イラクの治安当局者によると、バスラ港の近くでタンカー3隻がドローンの攻撃を受けた。治安筋はイラクが12/23、原油を輸出できなかったと述べた。攻撃主体は不明。",
-      "sourceLabel": "Al Jazeera（12/23）",
-      "date": "2026年12月23日（現地）",
+      "id": "latest-altarf-1224",
+      "title": "オマーン沖でタンカー被弾——インド人2人が行方不明、3人が負傷",
+      "body": "インド政府は、インド人13人が乗るニカラグア籍タンカーがオマーン沖で攻撃され、少なくとも2人が行方不明と発表した。攻撃主体は不明。",
+      "sourceLabel": "Al Jazeera（12/24）",
+      "date": "2026年12月24日（現地）",
       "label": "海上",
-      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
       "isLatest": true
     },
     {
-      "id": "latest-oil-1223",
-      "title": "原油反落——ブレント2月物90.65ドル・WTI2月物81.29ドル（12/23終値）",
-      "body": "トランプ氏が対イランの当面の行動を否定し、供給不安が和らいだ。ブレントは3.46%安、WTIは3.62%安。",
-      "sourceLabel": "Rigzone（Bloomberg配信）・Reuters（12/23）",
-      "date": "2026年12月23日（現地）",
+      "id": "latest-ukmto269-1225",
+      "title": "UKMTO、海峡を出るタンカーの事案を伝える——乗組員は無事",
+      "body": "UKMTOは、オマーンのハサブ北東で海峡を出る途中のタンカーが事案に遭ったと伝えた。被害の内容と攻撃主体は示されていない。",
+      "sourceLabel": "Anadolu（12/25）",
+      "date": "2026年12月25日（現地）",
+      "label": "海上",
+      "url": "https://aa.com.tr/en/world/tanker-reports-attack-off-oman-during-strait-of-hormuz-transit-uk-maritime-agency/4170350",
+      "isLatest": false
+    },
+    {
+      "id": "latest-macron-1224",
+      "title": "仏大統領、イラン大統領に海峡の航行の自由の回復を求める",
+      "body": "マクロン大統領はペゼシュキアン大統領との電話で、合意には海峡の航行の自由の完全な回復が必要だと述べた。",
+      "sourceLabel": "Anadolu（12/24）",
+      "date": "2026年12月24日（現地）",
+      "label": "外交",
+      "url": "https://www.aa.com.tr/en/world/macron-condemns-iran-s-hostile-actions-against-france-calls-for-immediate-halt/4170335",
+      "isLatest": false
+    },
+    {
+      "id": "latest-oil-1224",
+      "title": "原油はほぼ横ばい——ブレント2月物90.80ドル・WTI2月物80.93ドル（12/24終値）",
+      "body": "ブレントは0.17%高、WTIは0.44%安。米大統領が即時の軍事行動を否定し、供給不安は和らいだ。",
+      "sourceLabel": "Reuters（CNA掲載・12/24）",
+      "date": "2026年12月24日（現地）",
       "label": "原油・市場",
-      "url": "https://www.rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article",
-      "isLatest": false
-    },
-    {
-      "id": "latest-trump-1222",
-      "title": "トランプ氏「対イランで当面の行動計画はない」——イスラエル首相と会談",
-      "body": "トランプ大統領はアイゼンコット首相との会談で、対イランについて当面の行動計画はないと述べた。",
-      "sourceLabel": "CNBC（12/23）",
-      "date": "2026年12月22日（現地）",
-      "label": "外交",
-      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-      "isLatest": false
-    },
-    {
-      "id": "latest-qatar-1223",
-      "title": "カタール、LNG船Al Shamalへの攻撃でイランを名指しで非難",
-      "body": "カタール外務省は、LNG船Al Shamalを狙ったとしてイランを強く非難し、敵対行為を直ちにやめるよう求めた。イラン側の反応は確認できない。",
-      "sourceLabel": "The Peninsula（QNA配信・12/23）",
-      "date": "2026年12月23日（現地）",
-      "label": "外交",
-      "url": "http://thepeninsulaqatar.com/article/23/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal",
+      "url": "https://channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-aj-oman-1224",
+      "titleJa": "【Al Jazeera】オマーン沖でタンカー被弾、インド人2人が行方不明",
+      "titleEn": "Two Indian crew missing after tankers struck off Oman coast",
+      "title": "【Al Jazeera】オマーン沖でタンカー被弾、インド人2人が行方不明",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年12月24日（現地）",
+      "summary": "インド政府の発表を伝える。3人が負傷した。",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+      "isLatest": true
+    },
+    {
+      "id": "osint-anadolu-mines-1225",
+      "titleJa": "【Anadolu】イラン軍「さらにタンカー2隻が機雷に触れた」と主張——独立した確認なし",
+      "titleEn": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz",
+      "title": "【Anadolu】イラン軍「さらにタンカー2隻が機雷に触れた」と主張——独立した確認なし",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月25日（現地）",
+      "summary": "船名は示されていない。",
+      "url": "https://www.aa.com.tr/en/us-israel-iran-war/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/4170496",
+      "isLatest": false
+    },
+    {
+      "id": "osint-almonitor-arous-1224",
+      "titleJa": "【Al-Monitor】フーシ派がタイズ市を見下ろすアル・アロウス山を掌握（AFP配信）",
+      "titleEn": "Yemen's Houthis seize key peak overlooking besieged city",
+      "title": "【Al-Monitor】フーシ派がタイズ市を見下ろすアル・アロウス山を掌握（AFP配信）",
+      "country": "米国",
+      "media": "Al-Monitor",
+      "source": "Al-Monitor",
+      "date": "2026年12月24日（現地）",
+      "summary": "政府当局者も掌握されたと認めた。",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-seize-key-peak-overlooking-besieged-city",
+      "isLatest": false
+    },
+    {
+      "id": "osint-anadolu-macron-1224",
+      "titleJa": "【Anadolu】マクロン大統領、イランに敵対行為の停止を求める",
+      "titleEn": "Macron condemns Iran's hostile actions against France, calls for immediate halt",
+      "title": "【Anadolu】マクロン大統領、イランに敵対行為の停止を求める",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月24日（現地）",
+      "summary": "海峡の航行の自由の完全な回復も必要だと述べた。",
+      "url": "https://www.aa.com.tr/en/world/macron-condemns-iran-s-hostile-actions-against-france-calls-for-immediate-halt/4170335",
+      "isLatest": false
+    },
     {
       "id": "osint-aj-basra-1223",
       "titleJa": "【Al Jazeera】バスラ沖でタンカー3隻にドローン攻撃、原油輸出が停止",
@@ -55,7 +107,7 @@
       "date": "2026年12月23日（現地）",
       "summary": "イラクの治安筋は当日、原油を輸出できなかったと述べた。",
       "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-anadolu-mines-1223",
@@ -3117,6 +3169,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月25日",
+      "items": [
+        {
+          "id": "latest-basra-1223",
+          "title": "バスラ沖でタンカー3隻にドローン攻撃——当日の原油輸出が停止と治安筋",
+          "body": "イラクの治安当局者によると、バスラ港の近くでタンカー3隻がドローンの攻撃を受けた。治安筋はイラクが12/23、原油を輸出できなかったと述べた。攻撃主体は不明。",
+          "sourceLabel": "Al Jazeera（12/23）",
+          "date": "2026年12月23日（現地）",
+          "label": "海上",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+          "isLatest": false
+        },
+        {
+          "id": "latest-oil-1223",
+          "title": "原油反落——ブレント2月物90.65ドル・WTI2月物81.29ドル（12/23終値）",
+          "body": "トランプ氏が対イランの当面の行動を否定し、供給不安が和らいだ。ブレントは3.46%安、WTIは3.62%安。",
+          "sourceLabel": "Rigzone（Bloomberg配信）・Reuters（12/23）",
+          "date": "2026年12月23日（現地）",
+          "label": "原油・市場",
+          "url": "https://www.rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article",
+          "isLatest": false
+        },
+        {
+          "id": "latest-trump-1222",
+          "title": "トランプ氏「対イランで当面の行動計画はない」——イスラエル首相と会談",
+          "body": "トランプ大統領はアイゼンコット首相との会談で、対イランについて当面の行動計画はないと述べた。",
+          "sourceLabel": "CNBC（12/23）",
+          "date": "2026年12月22日（現地）",
+          "label": "外交",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+          "isLatest": false
+        },
+        {
+          "id": "latest-qatar-1223",
+          "title": "カタール、LNG船Al Shamalへの攻撃でイランを名指しで非難",
+          "body": "カタール外務省は、LNG船Al Shamalを狙ったとしてイランを強く非難し、敵対行為を直ちにやめるよう求めた。イラン側の反応は確認できない。",
+          "sourceLabel": "The Peninsula（QNA配信・12/23）",
+          "date": "2026年12月23日（現地）",
+          "label": "外交",
+          "url": "http://thepeninsulaqatar.com/article/23/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月24日",
       "items": [

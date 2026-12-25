@@ -1,49 +1,88 @@
 {
-  "updated": "2026年12月25日 07:27 日本時間JST",
+  "updated": "2026年12月26日 07:01 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-altarf-1224",
-      "title": "オマーン沖でタンカー被弾——インド人2人が行方不明、3人が負傷",
-      "body": "インド政府は、インド人13人が乗るニカラグア籍タンカーがオマーン沖で攻撃され、少なくとも2人が行方不明と発表した。攻撃主体は不明。",
-      "sourceLabel": "Al Jazeera（12/24）",
-      "date": "2026年12月24日（現地）",
-      "label": "海上",
-      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
-      "isLatest": true
-    },
-    {
-      "id": "latest-ukmto269-1225",
-      "title": "UKMTO、海峡を出るタンカーの事案を伝える——乗組員は無事",
-      "body": "UKMTOは、オマーンのハサブ北東で海峡を出る途中のタンカーが事案に遭ったと伝えた。被害の内容と攻撃主体は示されていない。",
+      "id": "latest-ukmto270-1225",
+      "title": "サウジのジュベイル北東でタンカー被弾——乗組員は全員無事",
+      "body": "UKMTOは、不明の飛翔体による火災は消し止められたと伝えた。船名と攻撃主体は示されていない。",
       "sourceLabel": "Anadolu（12/25）",
       "date": "2026年12月25日（現地）",
       "label": "海上",
-      "url": "https://aa.com.tr/en/world/tanker-reports-attack-off-oman-during-strait-of-hormuz-transit-uk-maritime-agency/4170350",
+      "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179",
+      "isLatest": true
+    },
+    {
+      "id": "latest-mines-1226",
+      "title": "イラン軍、さらにタンカー2隻の機雷接触を主張——独立した確認なし",
+      "body": "イラン軍は12/25夜、ホルムズ海峡の東でタンカー2隻が機雷に触れて炎上したと述べた。船名はない。",
+      "sourceLabel": "Anadolu（12/26）",
+      "date": "2026年12月25日（現地）",
+      "label": "海上",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-tankers-hit-mines-catch-fire-east-of-strait-of-hormuz/4171379",
       "isLatest": false
     },
     {
-      "id": "latest-macron-1224",
-      "title": "仏大統領、イラン大統領に海峡の航行の自由の回復を求める",
-      "body": "マクロン大統領はペゼシュキアン大統領との電話で、合意には海峡の航行の自由の完全な回復が必要だと述べた。",
-      "sourceLabel": "Anadolu（12/24）",
-      "date": "2026年12月24日（現地）",
+      "id": "latest-rasisa-1225",
+      "title": "イエメンのラス・イサ港で燃料船に空爆",
+      "body": "フーシ派系テレビは2人死亡・10人負傷と伝えた。サウジ主導の連合は民間人を狙ったことを否定した。",
+      "sourceLabel": "Al Jazeera（12/25）",
+      "date": "2026年12月25日（現地）",
+      "label": "攻撃",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+      "isLatest": false
+    },
+    {
+      "id": "latest-trump-1225",
+      "title": "トランプ氏がイランに警告——イラン外相は条件の受け入れを要求",
+      "body": "トランプ大統領はイランが行動を改めなければ長くは続かないという趣旨の発言をした。",
+      "sourceLabel": "Al Jazeera（12/25）",
+      "date": "2026年12月25日（現地）",
       "label": "外交",
-      "url": "https://www.aa.com.tr/en/world/macron-condemns-iran-s-hostile-actions-against-france-calls-for-immediate-halt/4170335",
-      "isLatest": false
-    },
-    {
-      "id": "latest-oil-1224",
-      "title": "原油はほぼ横ばい——ブレント2月物90.80ドル・WTI2月物80.93ドル（12/24終値）",
-      "body": "ブレントは0.17%高、WTIは0.44%安。米大統領が即時の軍事行動を否定し、供給不安は和らいだ。",
-      "sourceLabel": "Reuters（CNA掲載・12/24）",
-      "date": "2026年12月24日（現地）",
-      "label": "原油・市場",
-      "url": "https://channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-aj-rasisa-1225",
+      "titleJa": "【Al Jazeera】ラス・イサ港で燃料船に空爆、フーシ派はタイズでの前進を主張",
+      "titleEn": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "title": "【Al Jazeera】ラス・イサ港で燃料船に空爆、フーシ派はタイズでの前進を主張",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年12月25日（現地）",
+      "summary": "イエメンの軍事筋とフーシ派系テレビの説明を伝える。",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+      "isLatest": true
+    },
+    {
+      "id": "osint-aawsat-australia-1225",
+      "titleJa": "【Asharq Al-Awsat】イランが豪海軍を「テロ組織」に指定",
+      "titleEn": "Iran Designates Australian Navy as ‘Terrorist Organization’ in Reciprocal Move",
+      "title": "【Asharq Al-Awsat】イランが豪海軍を「テロ組織」に指定",
+      "country": "サウジアラビア",
+      "media": "Asharq Al-Awsat",
+      "source": "Asharq Al-Awsat",
+      "date": "2026年12月25日（現地）",
+      "summary": "豪州のIRGC指定への対抗措置。",
+      "url": "https://english.aawsat.com/world/5356787-iran-designates-australian-navy-%E2%80%98terrorist-organization%E2%80%99-reciprocal-move",
+      "isLatest": false
+    },
+    {
+      "id": "osint-iranintl-china-1225",
+      "titleJa": "【Iran International】イラン国会議長「中国船には海峡通過の特別な手配をした」",
+      "titleEn": "Iran gave Chinese ships special passage through Hormuz, speaker says",
+      "title": "【Iran International】イラン国会議長「中国船には海峡通過の特別な手配をした」",
+      "country": "英国",
+      "media": "Iran International",
+      "source": "Iran International",
+      "date": "2026年12月25日（現地）",
+      "summary": "中国メディアのインタビューの抜粋として伝える。",
+      "url": "https://www.iranintl.com/en/202612257294",
+      "isLatest": false
+    },
     {
       "id": "osint-aj-oman-1224",
       "titleJa": "【Al Jazeera】オマーン沖でタンカー被弾、インド人2人が行方不明",
@@ -55,7 +94,7 @@
       "date": "2026年12月24日（現地）",
       "summary": "インド政府の発表を伝える。3人が負傷した。",
       "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-anadolu-mines-1225",
@@ -3169,6 +3208,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月26日",
+      "items": [
+        {
+          "id": "latest-altarf-1224",
+          "title": "オマーン沖でタンカー被弾——インド人2人が行方不明、3人が負傷",
+          "body": "インド政府は、インド人13人が乗るニカラグア籍タンカーがオマーン沖で攻撃され、少なくとも2人が行方不明と発表した。攻撃主体は不明。",
+          "sourceLabel": "Al Jazeera（12/24）",
+          "date": "2026年12月24日（現地）",
+          "label": "海上",
+          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+          "isLatest": false
+        },
+        {
+          "id": "latest-ukmto269-1225",
+          "title": "UKMTO、海峡を出るタンカーの事案を伝える——乗組員は無事",
+          "body": "UKMTOは、オマーンのハサブ北東で海峡を出る途中のタンカーが事案に遭ったと伝えた。被害の内容と攻撃主体は示されていない。",
+          "sourceLabel": "Anadolu（12/25）",
+          "date": "2026年12月25日（現地）",
+          "label": "海上",
+          "url": "https://aa.com.tr/en/world/tanker-reports-attack-off-oman-during-strait-of-hormuz-transit-uk-maritime-agency/4170350",
+          "isLatest": false
+        },
+        {
+          "id": "latest-macron-1224",
+          "title": "仏大統領、イラン大統領に海峡の航行の自由の回復を求める",
+          "body": "マクロン大統領はペゼシュキアン大統領との電話で、合意には海峡の航行の自由の完全な回復が必要だと述べた。",
+          "sourceLabel": "Anadolu（12/24）",
+          "date": "2026年12月24日（現地）",
+          "label": "外交",
+          "url": "https://www.aa.com.tr/en/world/macron-condemns-iran-s-hostile-actions-against-france-calls-for-immediate-halt/4170335",
+          "isLatest": false
+        },
+        {
+          "id": "latest-oil-1224",
+          "title": "原油はほぼ横ばい——ブレント2月物90.80ドル・WTI2月物80.93ドル（12/24終値）",
+          "body": "ブレントは0.17%高、WTIは0.44%安。米大統領が即時の軍事行動を否定し、供給不安は和らいだ。",
+          "sourceLabel": "Reuters（CNA掲載・12/24）",
+          "date": "2026年12月24日（現地）",
+          "label": "原油・市場",
+          "url": "https://channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月25日",
       "items": [

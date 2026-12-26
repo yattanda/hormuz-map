@@ -1,49 +1,114 @@
 {
-  "updated": "2026年12月26日 07:01 日本時間JST",
+  "updated": "2026年12月27日 07:42 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-ukmto270-1225",
-      "title": "サウジのジュベイル北東でタンカー被弾——乗組員は全員無事",
-      "body": "UKMTOは、不明の飛翔体による火災は消し止められたと伝えた。船名と攻撃主体は示されていない。",
-      "sourceLabel": "Anadolu（12/25）",
-      "date": "2026年12月25日（現地）",
-      "label": "海上",
-      "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179",
+      "id": "latest-riyadh-1226",
+      "title": "リヤドで迎撃ミサイルの破片により2人死亡",
+      "body": "サウジ当局は24人が負傷したと発表した。フーシ派は発電所などへの攻撃を主張している。",
+      "sourceLabel": "Al Jazeera（12/26）",
+      "date": "2026年12月26日（現地）",
+      "label": "攻撃",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
       "isLatest": true
     },
     {
-      "id": "latest-mines-1226",
-      "title": "イラン軍、さらにタンカー2隻の機雷接触を主張——独立した確認なし",
-      "body": "イラン軍は12/25夜、ホルムズ海峡の東でタンカー2隻が機雷に触れて炎上したと述べた。船名はない。",
-      "sourceLabel": "Anadolu（12/26）",
-      "date": "2026年12月25日（現地）",
-      "label": "海上",
-      "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-tankers-hit-mines-catch-fire-east-of-strait-of-hormuz/4171379",
+      "id": "latest-baghdad-1226",
+      "title": "バグダッドで治安部隊を展開——武装組織が米大使館周辺の退避を警告",
+      "body": "カタイブ・ヒズボラの警告を受け、イラク当局が部隊の展開を命じた。",
+      "sourceLabel": "Iran International（12/26）",
+      "date": "2026年12月26日（現地）",
+      "label": "軍事",
+      "url": "https://www.iranintl.com/en/liveblog/202612267802",
       "isLatest": false
     },
     {
-      "id": "latest-rasisa-1225",
-      "title": "イエメンのラス・イサ港で燃料船に空爆",
-      "body": "フーシ派系テレビは2人死亡・10人負傷と伝えた。サウジ主導の連合は民間人を狙ったことを否定した。",
-      "sourceLabel": "Al Jazeera（12/25）",
-      "date": "2026年12月25日（現地）",
-      "label": "攻撃",
-      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
-      "isLatest": false
-    },
-    {
-      "id": "latest-trump-1225",
-      "title": "トランプ氏がイランに警告——イラン外相は条件の受け入れを要求",
-      "body": "トランプ大統領はイランが行動を改めなければ長くは続かないという趣旨の発言をした。",
-      "sourceLabel": "Al Jazeera（12/25）",
-      "date": "2026年12月25日（現地）",
+      "id": "latest-iraqdeleg-1226",
+      "title": "イラク代表団がテヘラン訪問——タンカー攻撃が議題",
+      "body": "ハディ・アル・アメリ氏が団長。攻撃の原因と動機を確かめる任務とされる。",
+      "sourceLabel": "Iran International（12/26）",
+      "date": "2026年12月26日（現地）",
       "label": "外交",
-      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+      "url": "https://www.iranintl.com/en/202612264901",
+      "isLatest": false
+    },
+    {
+      "id": "latest-mines-west-1226",
+      "title": "イラン側が機雷接触の主張を追加——独立した確認なし",
+      "body": "IRGC海軍は海峡の西で2隻が炎上したと述べた。船名はない。",
+      "sourceLabel": "Africanews（AP配信・12/26）",
+      "date": "2026年12月26日（現地）",
+      "label": "海上",
+      "url": "https://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-aj-riyadh-1226",
+      "titleJa": "【Al Jazeera】リヤドで迎撃破片により2人死亡、イエメンの戦闘が激化",
+      "titleEn": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "title": "【Al Jazeera】リヤドで迎撃破片により2人死亡、イエメンの戦闘が激化",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年12月26日（現地）",
+      "summary": "サウジ当局の発表を伝える。",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+      "isLatest": true
+    },
+    {
+      "id": "osint-iranintl-iraq-1226",
+      "titleJa": "【Iran International】イラク代表団がテヘラン入り、タンカー攻撃が焦点",
+      "titleEn": "Iraqi delegation arrives in Tehran over tanker attacks",
+      "title": "【Iran International】イラク代表団がテヘラン入り、タンカー攻撃が焦点",
+      "country": "英国",
+      "media": "Iran International",
+      "source": "Iran International",
+      "date": "2026年12月26日（現地）",
+      "summary": "攻撃の原因と動機を確かめる任務と伝える。",
+      "url": "https://www.iranintl.com/en/202612264901",
+      "isLatest": false
+    },
+    {
+      "id": "osint-aawsat-taiz-1226",
+      "titleJa": "【Asharq Al-Awsat】タイズの学校にドローン攻撃、7人死亡・60人負傷（政府側の説明）",
+      "titleEn": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, govt says",
+      "title": "【Asharq Al-Awsat】タイズの学校にドローン攻撃、7人死亡・60人負傷（政府側の説明）",
+      "country": "サウジアラビア",
+      "media": "Asharq Al-Awsat",
+      "source": "Asharq Al-Awsat",
+      "date": "2026年12月26日（現地）",
+      "summary": "政府側はフーシ派の攻撃としている。",
+      "url": "https://english.aawsat.com/arab-world/5357172-seven-killed-60-wounded-houthi-drone-strike-school-yemen%E2%80%99s-taiz-govt-says",
+      "isLatest": false
+    },
+    {
+      "id": "osint-africanews-mines-1226",
+      "titleJa": "【Africanews】IRGC「さらにタンカーが機雷に触れた」と主張（AP配信）",
+      "titleEn": "Iran says more tankers caught fire after hitting mines in Hormuz Strait",
+      "title": "【Africanews】IRGC「さらにタンカーが機雷に触れた」と主張（AP配信）",
+      "country": "コンゴ共和国",
+      "media": "Africanews",
+      "source": "Africanews",
+      "date": "2026年12月26日（現地）",
+      "summary": "独立した確認はない。",
+      "url": "https://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
+      "isLatest": false
+    },
+    {
+      "id": "osint-arabnews-coalition-1226",
+      "titleJa": "【Arab News】連合が密輸を理由に船4隻へ措置",
+      "titleEn": "Coalition takes action against four vessels accused of smuggling supplies to Houthis",
+      "title": "【Arab News】連合が密輸を理由に船4隻へ措置",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年12月26日（現地）",
+      "summary": "措置の内容は示されていない。",
+      "url": "https://www.arabnews.com/saudi-arabia/coalition-takes-action-against-four-vessels-accused-of-smuggling-supplies-to-houthis-3017861",
+      "isLatest": false
+    },
     {
       "id": "osint-aj-rasisa-1225",
       "titleJa": "【Al Jazeera】ラス・イサ港で燃料船に空爆、フーシ派はタイズでの前進を主張",
@@ -55,7 +120,7 @@
       "date": "2026年12月25日（現地）",
       "summary": "イエメンの軍事筋とフーシ派系テレビの説明を伝える。",
       "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-aawsat-australia-1225",
@@ -3208,6 +3273,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月27日 07:42 JST 更新で移動",
+      "items": [
+        {
+          "id": "latest-ukmto270-1225",
+          "title": "サウジのジュベイル北東でタンカー被弾——乗組員は全員無事",
+          "body": "UKMTOは、不明の飛翔体による火災は消し止められたと伝えた。船名と攻撃主体は示されていない。",
+          "sourceLabel": "Anadolu（12/25）",
+          "date": "2026年12月25日（現地）",
+          "label": "海上",
+          "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179",
+          "isLatest": false
+        },
+        {
+          "id": "latest-mines-1226",
+          "title": "イラン軍、さらにタンカー2隻の機雷接触を主張——独立した確認なし",
+          "body": "イラン軍は12/25夜、ホルムズ海峡の東でタンカー2隻が機雷に触れて炎上したと述べた。船名はない。",
+          "sourceLabel": "Anadolu（12/26）",
+          "date": "2026年12月25日（現地）",
+          "label": "海上",
+          "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-tankers-hit-mines-catch-fire-east-of-strait-of-hormuz/4171379",
+          "isLatest": false
+        },
+        {
+          "id": "latest-rasisa-1225",
+          "title": "イエメンのラス・イサ港で燃料船に空爆",
+          "body": "フーシ派系テレビは2人死亡・10人負傷と伝えた。サウジ主導の連合は民間人を狙ったことを否定した。",
+          "sourceLabel": "Al Jazeera（12/25）",
+          "date": "2026年12月25日（現地）",
+          "label": "攻撃",
+          "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+          "isLatest": false
+        },
+        {
+          "id": "latest-trump-1225",
+          "title": "トランプ氏がイランに警告——イラン外相は条件の受け入れを要求",
+          "body": "トランプ大統領はイランが行動を改めなければ長くは続かないという趣旨の発言をした。",
+          "sourceLabel": "Al Jazeera（12/25）",
+          "date": "2026年12月25日（現地）",
+          "label": "外交",
+          "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月26日",
       "items": [

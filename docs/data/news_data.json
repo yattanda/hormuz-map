@@ -1,49 +1,88 @@
 {
-  "updated": "2026年12月27日 07:42 日本時間JST",
+  "updated": "2026年12月28日 07:15 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-riyadh-1226",
-      "title": "リヤドで迎撃ミサイルの破片により2人死亡",
-      "body": "サウジ当局は24人が負傷したと発表した。フーシ派は発電所などへの攻撃を主張している。",
-      "sourceLabel": "Al Jazeera（12/26）",
-      "date": "2026年12月26日（現地）",
-      "label": "攻撃",
-      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+      "id": "latest-ukmto273-1228",
+      "title": "ハサブ北東でタンカーが被弾——UKMTO",
+      "body": "海峡に入るタンカーが飛翔体を受けた。乗組員は全員無事で、攻撃主体は不明。",
+      "sourceLabel": "Anadolu（12/28）",
+      "date": "2026年12月27日（現地）",
+      "label": "海上",
+      "url": "https://aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-near-oman-in-strait-of-hormuz-ukmto/4172797",
       "isLatest": true
     },
     {
-      "id": "latest-baghdad-1226",
-      "title": "バグダッドで治安部隊を展開——武装組織が米大使館周辺の退避を警告",
-      "body": "カタイブ・ヒズボラの警告を受け、イラク当局が部隊の展開を命じた。",
-      "sourceLabel": "Iran International（12/26）",
-      "date": "2026年12月26日（現地）",
-      "label": "軍事",
-      "url": "https://www.iranintl.com/en/liveblog/202612267802",
-      "isLatest": false
-    },
-    {
-      "id": "latest-iraqdeleg-1226",
-      "title": "イラク代表団がテヘラン訪問——タンカー攻撃が議題",
-      "body": "ハディ・アル・アメリ氏が団長。攻撃の原因と動機を確かめる任務とされる。",
-      "sourceLabel": "Iran International（12/26）",
-      "date": "2026年12月26日（現地）",
+      "id": "latest-directtalks-1228",
+      "title": "米国がイランに直接協議を提案と報道——イランは未返答",
+      "body": "アクシオスの報道として共同通信が伝えた。イラン高官は未返答とロイターに述べたという。",
+      "sourceLabel": "日本経済新聞（共同通信・12/28）",
+      "date": "2026年12月28日",
       "label": "外交",
-      "url": "https://www.iranintl.com/en/202612264901",
+      "url": "https://www.nikkei.com/article/DGXZQOGN2801O0Y6A221C2000000/",
       "isLatest": false
     },
     {
-      "id": "latest-mines-west-1226",
-      "title": "イラン側が機雷接触の主張を追加——独立した確認なし",
-      "body": "IRGC海軍は海峡の西で2隻が炎上したと述べた。船名はない。",
-      "sourceLabel": "Africanews（AP配信・12/26）",
-      "date": "2026年12月26日（現地）",
+      "id": "latest-iraqalert-1227",
+      "title": "イラクが軍を最高度の警戒態勢に——武装組織の期限は何も起きず",
+      "body": "カタイブ・ヒズボラの示した期限は過ぎ、仲介が続くと伝わる。",
+      "sourceLabel": "Al Jazeera（12/27）",
+      "date": "2026年12月27日（現地）",
+      "label": "軍事",
+      "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff",
+      "isLatest": false
+    },
+    {
+      "id": "latest-mines4-1227",
+      "title": "イラン側がタンカー4隻の機雷接触を主張——独立した確認なし",
+      "body": "イラン側は海峡付近で4隻が機雷に触れたと述べた。",
+      "sourceLabel": "Anadolu（12/27）",
+      "date": "2026年12月27日（現地）",
       "label": "海上",
-      "url": "https://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-says-4-oil-tankers-hit-naval-mines-near-strait-of-hormuz/4172207",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-aj-iraq-1227",
+      "titleJa": "【Al Jazeera】イラク首相、カタイブ・ヒズボラとの対立で綱渡り",
+      "titleEn": "Iraq's PM walks a tightrope in escalating Kataib Hezbollah standoff",
+      "title": "【Al Jazeera】イラク首相、カタイブ・ヒズボラとの対立で綱渡り",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年12月27日（現地）",
+      "summary": "イラクの緊張と仲介を伝える。",
+      "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff",
+      "isLatest": true
+    },
+    {
+      "id": "osint-aa-mines-1227",
+      "titleJa": "【Anadolu】イラン、タンカー4隻が海峡付近で機雷に接触と主張",
+      "titleEn": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
+      "title": "【Anadolu】イラン、タンカー4隻が海峡付近で機雷に接触と主張",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月27日（現地）",
+      "summary": "イラン側の主張を伝える。",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-says-4-oil-tankers-hit-naval-mines-near-strait-of-hormuz/4172207",
+      "isLatest": false
+    },
+    {
+      "id": "osint-arabnews-jeddah-1227",
+      "titleJa": "【Arab News】フーシ派がジッダの電力施設を攻撃、連合が発表",
+      "titleEn": "Houthis target power facility in Jeddah, coalition says",
+      "title": "【Arab News】フーシ派がジッダの電力施設を攻撃、連合が発表",
+      "country": "サウジアラビア",
+      "media": "Arab News",
+      "source": "Arab News",
+      "date": "2026年12月27日（現地）",
+      "summary": "連合の発表を伝える。",
+      "url": "https://www.arabnews.com/saudi-arabia/houthis-target-power-facility-in-jeddah-coalition-says-3017944",
+      "isLatest": false
+    },
     {
       "id": "osint-aj-riyadh-1226",
       "titleJa": "【Al Jazeera】リヤドで迎撃破片により2人死亡、イエメンの戦闘が激化",
@@ -55,7 +94,7 @@
       "date": "2026年12月26日（現地）",
       "summary": "サウジ当局の発表を伝える。",
       "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-iranintl-iraq-1226",
@@ -3276,6 +3315,46 @@
     {
       "batchLabel": "2026年12月27日 07:42 JST 更新で移動",
       "items": [
+        {
+          "id": "latest-riyadh-1226",
+          "title": "リヤドで迎撃ミサイルの破片により2人死亡",
+          "body": "サウジ当局は24人が負傷したと発表した。フーシ派は発電所などへの攻撃を主張している。",
+          "sourceLabel": "Al Jazeera（12/26）",
+          "date": "2026年12月26日（現地）",
+          "label": "攻撃",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+          "isLatest": false
+        },
+        {
+          "id": "latest-baghdad-1226",
+          "title": "バグダッドで治安部隊を展開——武装組織が米大使館周辺の退避を警告",
+          "body": "カタイブ・ヒズボラの警告を受け、イラク当局が部隊の展開を命じた。",
+          "sourceLabel": "Iran International（12/26）",
+          "date": "2026年12月26日（現地）",
+          "label": "軍事",
+          "url": "https://www.iranintl.com/en/liveblog/202612267802",
+          "isLatest": false
+        },
+        {
+          "id": "latest-iraqdeleg-1226",
+          "title": "イラク代表団がテヘラン訪問——タンカー攻撃が議題",
+          "body": "ハディ・アル・アメリ氏が団長。攻撃の原因と動機を確かめる任務とされる。",
+          "sourceLabel": "Iran International（12/26）",
+          "date": "2026年12月26日（現地）",
+          "label": "外交",
+          "url": "https://www.iranintl.com/en/202612264901",
+          "isLatest": false
+        },
+        {
+          "id": "latest-mines-west-1226",
+          "title": "イラン側が機雷接触の主張を追加——独立した確認なし",
+          "body": "IRGC海軍は海峡の西で2隻が炎上したと述べた。船名はない。",
+          "sourceLabel": "Africanews（AP配信・12/26）",
+          "date": "2026年12月26日（現地）",
+          "label": "海上",
+          "url": "https://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
+          "isLatest": false
+        },
         {
           "id": "latest-ukmto270-1225",
           "title": "サウジのジュベイル北東でタンカー被弾——乗組員は全員無事",

@@ -11,7 +11,7 @@
     python tools/pending_items.py list --for V1            # サブエージェントに渡す一覧（V1・V2・V3。省略で全部）
     python tools/pending_items.py close <id> --result 確定した内容 --media 媒体 --url URL --quote 原文 --about 記事が誰の何の話か
     python tools/pending_items.py withdraw <id> --reason 理由
-    python tools/pending_items.py note <id> --known 途中まで分かったこと   # 新しい資料が出たが、まだ解消しない
+    python tools/pending_items.py note <id> --known 途中まで分かったこと [--left 残る問い]   # 新しい資料が出たが、まだ解消しない
     python tools/pending_items.py expire --write           # 発生から14日を過ぎ、今回 note の無い項目を打ち切る
     python tools/pending_items.py add <id> --subject … --question … --resolve-when … --must-name … --label … --origin … --url … --for V3
     python tools/pending_items.py add-ukmto <番号> --origin YYYY-MM-DD --place 場所と船種
@@ -134,6 +134,11 @@ def overdue(data: dict, on: date) -> list[dict]:
             and (on - date.fromisoformat(i["origin_date"])).days > EXPIRE_DAYS]
 
 
+def remaining(item: dict) -> str:
+    """残っている問い。途中まで分かったとき（note --left）はそちら"""
+    return item.get("left") or item["question"]
+
+
 # ---- 文を作る ----------------------------------------------------------------
 
 def number_range(nums: list[int]) -> str:
@@ -147,17 +152,18 @@ def number_range(nums: list[int]) -> str:
 
 
 def names(data: dict, items: list[dict], status: str, keep: int | None = None) -> list[str]:
-    """読者に見せる名前。解消は1件ずつ、ほかは group ごとに番号の範囲でまとめる。
+    """読者に見せる名前。解消は1件ずつ、ほかは group と残っている問いが同じものを番号の範囲でまとめる
+    （問いの違うものを混ぜると、分かった船名が未確認に戻って見える）。
     keep を渡すと、まとめない項目を新しい順に keep 件だけ出し、残りは「ほかN件」にする"""
     out, single = [], []
-    grouped: dict[str, list[int]] = {}
+    grouped: dict[tuple[str, str], list[int]] = {}
     for i in items:
         if i.get("group") and status != "resolved":
-            grouped.setdefault(i["group"], []).append(int(i["id"].rsplit("-", 1)[1]))
+            grouped.setdefault((i["group"], remaining(i)), []).append(int(i["id"].rsplit("-", 1)[1]))
         else:
             single.append(i)
-    for g, nums in grouped.items():
-        label = data["groups"][g]["label"].replace("{range}", number_range(nums))
+    for (g, question), nums in grouped.items():
+        label = data["groups"][g]["label"].replace("{range}", number_range(nums)).replace("{question}", question)
         out.append(label + (f"（{len(nums)}件）" if len(nums) > 1 else ""))
     single.sort(key=lambda i: i["origin_date"], reverse=True)
     shown = single if keep is None else single[:keep]
@@ -382,12 +388,12 @@ def cmd_list(data, a):
     for g, v in shared.items():
         print(f"■ {data['groups'][g]['title']}（{len(v)}件）解消の条件：{v[0]['resolve_when']}")
         for i in v:
-            print(f"- [{i['id']}] {i['subject']}｜問い：{i['question']}" + (f"｜分かっていること：{i['known']}" if i.get("known") else ""))
+            print(f"- [{i['id']}] {i['subject']}｜問い：{remaining(i)}" + (f"｜分かっていること：{i['known']}" if i.get("known") else ""))
     rest = [i for i in items if not i.get("group")]
     if rest:
         print(f"■ そのほか（{len(rest)}件）")
     for i in rest:
-        print(f"- [{i['id']}] {i['subject']}（{i['origin_date']}）｜問い：{i['question']}｜解消の条件：{i['resolve_when']}"
+        print(f"- [{i['id']}] {i['subject']}（{i['origin_date']}）｜問い：{remaining(i)}｜解消の条件：{i['resolve_when']}"
               + (f"｜分かっていること：{i['known']}" if i.get("known") else ""))
     return False
 
@@ -417,7 +423,7 @@ def cmd_add_ukmto(data, a):
     g = data["groups"]["ukmto"]
     new_item(data, id=f"ukmto-{a.number}", subject=f"UKMTO 警報{a.number}の船（{a.place}）",
              question="攻撃主体" if a.known else "船名と攻撃主体", resolve_when=g["resolve_when"],
-             must_name=[str(a.number)], label=f"警報{a.number}の{'攻撃主体' if a.known else '船名か攻撃主体'}",
+             must_name=[str(a.number)], label=f"警報{a.number}の{'攻撃主体' if a.known else '船名と攻撃主体'}",
              group="ukmto", verifier="V1", origin_date=a.origin, source_url=g["source_url"], known=a.known)
     return True
 
@@ -453,6 +459,11 @@ def cmd_note(data, a):
     it = find_open(data, a.id)
     need(known=a.known)
     it.update(known=a.known, material_run=data["run"]["prev"])
+    if a.left:
+        it["left"] = a.left
+        if it.get("group"):
+            n = it["id"].rsplit("-", 1)[1]
+            it["label"] = data["groups"][it["group"]]["label"].replace("{range}", n).replace("{question}", a.left)
     print(f"控えました：{a.id}（今回は打ち切りの対象から外れる）")
     return True
 
@@ -536,7 +547,7 @@ def main(argv=None) -> int:
     cmd("add-ukmto", cmd_add_ukmto, ("number", {"type": int}), ("--origin", req), ("--place", req), ("--known", {"default": ""}))
     cmd("close", cmd_close, *((f"--{k}", req) for k in EVIDENCE), item=True)
     cmd("withdraw", cmd_withdraw, ("--reason", req), item=True)
-    cmd("note", cmd_note, ("--known", req), item=True)
+    cmd("note", cmd_note, ("--known", req), ("--left", {"default": ""}), item=True)
     cmd("expire", cmd_expire, write)
     cmd("reopen", cmd_reopen, item=True)
     cmd("render", cmd_render, write)

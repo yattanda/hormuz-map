@@ -806,15 +806,17 @@
    "must_name": [
     "274"
    ],
-   "label": "警報274の攻撃主体",
+   "label": "警報274の船名と攻撃主体",
    "group": "ukmto",
    "verifier": "V1",
    "origin_date": "2026-12-26",
    "source_url": "https://www.ukmto.org/recent-incidents",
-   "known": "IMOの一覧の12/26の被害船は SPM Colossus（番号の記載なし。同じ船かは未確認）",
+   "known": "同じ船かは、警報番号を挙げた資料が出るまで未確認",
    "opened": "2026-12-29",
    "opened_run": "2026-12-28 07:15",
-   "status": "open"
+   "status": "open",
+   "material_run": "2026-12-28 07:15",
+   "left": "船名と攻撃主体"
   },
   {
    "id": "ukmto-275",
@@ -824,15 +826,17 @@
    "must_name": [
     "275"
    ],
-   "label": "警報275の攻撃主体",
+   "label": "警報275の船名と攻撃主体",
    "group": "ukmto",
    "verifier": "V1",
    "origin_date": "2026-12-28",
    "source_url": "https://www.ukmto.org/recent-incidents",
-   "known": "IMOの一覧の12/28の被害船は Ocean Freedom（負傷1人・番号の記載なし）",
+   "known": "同じ船かは、警報番号を挙げた資料が出るまで未確認",
    "opened": "2026-12-29",
    "opened_run": "2026-12-28 07:15",
-   "status": "open"
+   "status": "open",
+   "material_run": "2026-12-28 07:15",
+   "left": "船名と攻撃主体"
   },
   {
    "id": "ukmto-276",

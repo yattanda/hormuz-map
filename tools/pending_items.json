@@ -1,0 +1,777 @@
+{
+ "_comment": [
+  "日次更新の未確認の項目。tools/pending_items.py で変える（手で書き換えない）。サイトには配信されないが、リポジトリは公開",
+  "1件1問。当事者の主張だけのもの（機雷接触・戦果・撃墜）は入れず、本文の「独立した確認なし」で示す（運営者・2026-12-28）",
+  "opened_run・closed_run・material_run は、その回から見た「前回の更新」の日時"
+ ],
+ "first_run": "2026-12-28 07:15",
+ "run": {
+  "prev": "2026-12-27 07:42"
+ },
+ "groups": {
+  "ukmto": {
+   "title": "UKMTO の警報の船",
+   "label": "警報{range}の{question}",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "source_url": "https://www.ukmto.org/recent-incidents"
+  }
+ },
+ "items": [
+  {
+   "id": "ukmto-244",
+   "subject": "UKMTO 警報244の船（海峡内・タンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "244"
+   ],
+   "label": "警報244の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-15",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-16",
+   "opened_run": "2026-12-15 07:19",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-245",
+   "subject": "UKMTO 警報245の船（Khasab西11海里・LNGタンカー）",
+   "question": "攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "245"
+   ],
+   "label": "警報245の攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-15",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "船名は Al Kharsaah（gCaptain）",
+   "opened": "2026-12-16",
+   "opened_run": "2026-12-15 07:19",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-246",
+   "subject": "UKMTO 警報246の船（アデン湾・バルク船への乗り込み）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "246"
+   ],
+   "label": "警報246の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-15",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-16",
+   "opened_run": "2026-12-15 07:19",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-247",
+   "subject": "UKMTO 警報247の船（Khasab北東17海里・バルク船）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "247"
+   ],
+   "label": "警報247の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-15",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-16",
+   "opened_run": "2026-12-15 07:19",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-248",
+   "subject": "UKMTO 警報248の船（Ras Al Khafji東96海里・タンカー）",
+   "question": "攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "248"
+   ],
+   "label": "警報248の攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-16",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "船名は Mulberry（Maritime Executive）。TWZ は米当局者の話として、イランの飛翔体を受けたと伝える",
+   "opened": "2026-12-17",
+   "opened_run": "2026-12-16 07:59",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-249",
+   "subject": "UKMTO 警報249の船（フジャイラ投錨地・複数の船）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "249"
+   ],
+   "label": "警報249の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-17",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "Al Jazeera はフジャイラ港で Ocean Loyalty などタンカー3隻が攻撃されたと伝えるが、同じ事案かは不明",
+   "opened": "2026-12-17",
+   "opened_run": "2026-12-16 07:59",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-250",
+   "subject": "UKMTO 警報250の船（ジブチ北東33海里・タンカー）",
+   "question": "攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "250"
+   ],
+   "label": "警報250の攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-17",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "船名は Lilac（gCaptain・Vanguard）。フーシ派の関与は確認されていない",
+   "opened": "2026-12-17",
+   "opened_run": "2026-12-16 07:59",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-251",
+   "subject": "UKMTO 警報251の船（バスラ港近く・タンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "251"
+   ],
+   "label": "警報251の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-17",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "Maritime Executive はバスラ沖の2隻を Pure Point と Sumer と伝えるが、どちらが251かは不明",
+   "opened": "2026-12-17",
+   "opened_run": "2026-12-16 07:59",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-252",
+   "subject": "UKMTO 警報252の船（海峡内・外向きのタンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "252"
+   ],
+   "label": "警報252の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-17",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "12/17 の被弾として Diamond Shine（Euronews）・NAVIG8 PRESTIGE JKB（Times of Oman）の名があるが、252・254のどちらかは不明",
+   "opened": "2026-12-18",
+   "opened_run": "2026-12-17 07:58",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-253",
+   "subject": "UKMTO 警報253の船（バスラ南・タンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "253"
+   ],
+   "label": "警報253の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-17",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-18",
+   "opened_run": "2026-12-17 07:58",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-254",
+   "subject": "UKMTO 警報254の船（海峡内・タンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "254"
+   ],
+   "label": "警報254の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-17",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "12/17 の被弾として Diamond Shine（Euronews）・NAVIG8 PRESTIGE JKB（Times of Oman）の名があるが、252・254のどちらかは不明",
+   "opened": "2026-12-18",
+   "opened_run": "2026-12-17 07:58",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-256",
+   "subject": "UKMTO 警報256の船（海峡内・バルク船）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "256"
+   ],
+   "label": "警報256の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-21",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-22",
+   "opened_run": "2026-12-21 07:22",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-257",
+   "subject": "UKMTO 警報257の船（海峡内・タンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "257"
+   ],
+   "label": "警報257の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-21",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "Sheng Hai Long とする媒体情報があるが未確定",
+   "opened": "2026-12-22",
+   "opened_run": "2026-12-21 07:22",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-258",
+   "subject": "UKMTO 警報258の船（ソハール北8海里・タンカー）",
+   "question": "攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "258"
+   ],
+   "label": "警報258の攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-21",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "船名は Bani Yas（インド政府が確認・Gulf News）",
+   "opened": "2026-12-22",
+   "opened_run": "2026-12-21 07:22",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-259",
+   "subject": "UKMTO 警報259の船（ファオ南東32海里・タンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "259"
+   ],
+   "label": "警報259の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-22",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-23",
+   "opened_run": "2026-12-22 07:25",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-260",
+   "subject": "UKMTO 警報260の船（ジャザン・接岸中のタンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "260"
+   ],
+   "label": "警報260の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-22",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-23",
+   "opened_run": "2026-12-22 07:25",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-261",
+   "subject": "UKMTO 警報261の船（コール・ファッカン南東7海里・LNGタンカー）",
+   "question": "攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "261"
+   ],
+   "label": "警報261の攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-22",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "船名は GasLog Greece（Maritime Executive）",
+   "opened": "2026-12-23",
+   "opened_run": "2026-12-22 07:25",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-262",
+   "subject": "UKMTO 警報262の船（コール・ファッカン東10海里・貨物船）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "262"
+   ],
+   "label": "警報262の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-22",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "Charlotte Maersk との対応は媒体の突き合わせで、公式の確認はない",
+   "opened": "2026-12-23",
+   "opened_run": "2026-12-22 07:25",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-264",
+   "subject": "UKMTO 警報264の船（バスラ石油ターミナル付近・タンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "264"
+   ],
+   "label": "警報264の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-23",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-23",
+   "opened_run": "2026-12-22 07:25",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-265",
+   "subject": "UKMTO 警報265の船（ペルシャ湾・LNGタンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "265"
+   ],
+   "label": "警報265の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-23",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "Al Shamal と同じ事案かは不明",
+   "opened": "2026-12-24",
+   "opened_run": "2026-12-23 07:55",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-266",
+   "subject": "UKMTO 警報266の船（バスラ南・タンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "266"
+   ],
+   "label": "警報266の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-24",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-24",
+   "opened_run": "2026-12-23 07:55",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-267",
+   "subject": "UKMTO 警報267の船（シナス付近・タンカー随伴の曳船）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "267"
+   ],
+   "label": "警報267の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-24",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-25",
+   "opened_run": "2026-12-24 07:30",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-268",
+   "subject": "UKMTO 警報268の船（ソハール北22海里・錨泊中のタンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "268"
+   ],
+   "label": "警報268の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-24",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-25",
+   "opened_run": "2026-12-24 07:30",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-269",
+   "subject": "UKMTO 警報269の船（ハサブ北東19海里・外向きのタンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "269"
+   ],
+   "label": "警報269の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-25",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-25",
+   "opened_run": "2026-12-24 07:30",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-270",
+   "subject": "UKMTO 警報270の船（ジュベイル北東66海里・タンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "270"
+   ],
+   "label": "警報270の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-26",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-26",
+   "opened_run": "2026-12-25 07:27",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-271",
+   "subject": "UKMTO 警報271の船（ジュベイル北東69海里・タンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "271"
+   ],
+   "label": "警報271の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-27",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-28",
+   "opened_run": "2026-12-27 07:42",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-272",
+   "subject": "UKMTO 警報272の船（海峡に入るタンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "272"
+   ],
+   "label": "警報272の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-27",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-28",
+   "opened_run": "2026-12-27 07:42",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-273",
+   "subject": "UKMTO 警報273の船（ハサブ北東18海里・海峡に入るタンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "273"
+   ],
+   "label": "警報273の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-28",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-28",
+   "opened_run": "2026-12-27 07:42",
+   "status": "open"
+  },
+  {
+   "id": "sht2-255",
+   "subject": "UKMTO 警報255の船（ファオ南22.5海里）とタンカー SHT2",
+   "question": "同じ船か",
+   "resolve_when": "UKMTO か船主・イラク当局が、警報255の船を SHT2 と書くか、別の船と書く",
+   "must_name": [
+    "SHT2"
+   ],
+   "label": "警報255とSHT2が同じ船か",
+   "verifier": "V1",
+   "origin_date": "2026-12-20",
+   "source_url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+   "known": "Riviera は同じ事案として扱う。UKMTO の本文に船名はない",
+   "opened": "2026-12-21",
+   "opened_run": "2026-12-20 07:31",
+   "status": "open"
+  },
+  {
+   "id": "keng-263",
+   "subject": "UKMTO 警報263のばら積み船（オマーン湾）と米軍が航行不能にした貨物船 Ken G",
+   "question": "同じ船か",
+   "resolve_when": "UKMTO か CENTCOM、主要媒体が、警報263の船を Ken G と書くか、別の船と書く",
+   "must_name": [
+    "Ken G"
+   ],
+   "label": "警報263とKen Gが同じ船か",
+   "verifier": "V1",
+   "origin_date": "2026-12-22",
+   "source_url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
+   "opened": "2026-12-23",
+   "opened_run": "2026-12-22 07:25",
+   "status": "open"
+  },
+  {
+   "id": "oman-missing-crew",
+   "subject": "オマーン沖で 12/24 に被弾したニカラグア籍タンカー",
+   "question": "行方不明のインド人乗組員2人の安否と、対応する警報番号",
+   "resolve_when": "インド政府かオマーン当局、主要媒体が、この船の行方不明者の安否を書く",
+   "must_name": [
+    "ニカラグア",
+    "Nicaragua"
+   ],
+   "label": "オマーン沖の不明者の安否",
+   "verifier": "V1",
+   "origin_date": "2026-12-24",
+   "source_url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+   "opened": "2026-12-25",
+   "opened_run": "2026-12-24 07:30",
+   "status": "open"
+  },
+  {
+   "id": "basra-export",
+   "subject": "イラク・バスラの原油輸出",
+   "question": "12/23 の停止が続いた期間と量",
+   "resolve_when": "イラク石油省・バスラ石油会社・主要媒体が、再開の時期か輸出量を書く",
+   "must_name": [
+    "バスラ",
+    "Basra",
+    "イラク",
+    "Iraq"
+   ],
+   "label": "バスラの輸出の再開と量",
+   "verifier": "V3",
+   "origin_date": "2026-12-23",
+   "source_url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+   "opened": "2026-12-24",
+   "opened_run": "2026-12-23 07:55",
+   "status": "open"
+  },
+  {
+   "id": "basra-3ships",
+   "subject": "12/23 にバスラ沖でドローン攻撃を受けたタンカー3隻（Floria・Wildbeast・Stella）",
+   "question": "攻撃主体",
+   "resolve_when": "イラク政府か主要媒体が、この3隻への攻撃の主体を書く",
+   "must_name": [
+    "バスラ",
+    "Basra"
+   ],
+   "label": "バスラ沖3隻の攻撃主体",
+   "verifier": "V1",
+   "origin_date": "2026-12-23",
+   "source_url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+   "opened": "2026-12-24",
+   "opened_run": "2026-12-23 07:55",
+   "status": "open"
+  },
+  {
+   "id": "jeddah-gas",
+   "subject": "フーシ派のドローン攻撃を受けたとされるジッダの Khazeen ガス会社（12/20・連合の発表）",
+   "question": "被害",
+   "resolve_when": "サウジ当局・同社・主要媒体が、この施設の被害か、被害が無いことを書く。12/27 の変電所への攻撃は当たらない",
+   "must_name": [
+    "ガス",
+    "gas",
+    "Khazeen"
+   ],
+   "label": "ジッダのガス会社の被害",
+   "verifier": "V3",
+   "origin_date": "2026-12-20",
+   "source_url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+   "opened": "2026-12-21",
+   "opened_run": "2026-12-20 07:31",
+   "status": "open"
+  },
+  {
+   "id": "jeddah-port",
+   "subject": "フーシ派が 12/15 に攻撃したと主張したジッダ港",
+   "question": "攻撃と被害の有無",
+   "resolve_when": "サウジ当局・港の運営者・主要媒体が、この港の被害か、攻撃が無かったことを書く。市内の別の施設は当たらない",
+   "must_name": [
+    "港",
+    "port"
+   ],
+   "label": "ジッダ港の被害",
+   "verifier": "V3",
+   "origin_date": "2026-12-15",
+   "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
+   "opened": "2026-12-16",
+   "opened_run": "2026-12-15 07:19",
+   "status": "open"
+  },
+  {
+   "id": "kuwait-base",
+   "subject": "イランが攻撃したと主張したクウェートのアリ・アル・サレム基地（12/14・12/22）",
+   "question": "被害",
+   "resolve_when": "クウェート軍・米軍・主要媒体が、この基地の被害か、被害が無いことを書く",
+   "must_name": [
+    "アリ・アル・サレム",
+    "Ali Al Salem",
+    "クウェートの基地"
+   ],
+   "label": "クウェート基地の被害",
+   "verifier": "V1",
+   "origin_date": "2026-12-14",
+   "source_url": "https://www.stripes.com/theaters/middle_east/2026-12-14/iran-trump-veto-ndaa-drone-attack-kuwait-23755321.html",
+   "known": "CENTCOM 報道官は 12/14 分をすべて迎撃と述べたと Daily Wire が伝える",
+   "opened": "2026-12-15",
+   "opened_run": "2026-12-14 07:58",
+   "status": "open"
+  },
+  {
+   "id": "tehran-car",
+   "subject": "テヘラン西方サファダシュトの車の爆発（12/20・2人死亡）",
+   "question": "原因",
+   "resolve_when": "イラン当局の公式な説明か主要媒体の独自の確認。イラン側メディアの「暗殺」の主張だけでは当たらない",
+   "must_name": [
+    "テヘラン",
+    "Tehran",
+    "サファダシュト"
+   ],
+   "label": "テヘランの爆発の原因",
+   "verifier": "V1",
+   "origin_date": "2026-12-20",
+   "source_url": "https://chokepointlab.com/hormuz/",
+   "known": "Jerusalem Post（Reuters 配信・12/20）",
+   "opened": "2026-12-21",
+   "opened_run": "2026-12-20 07:31",
+   "status": "open"
+  },
+  {
+   "id": "iran-blockade-measures",
+   "subject": "イラン（最高国家安全保障会議のレザイ書記の 12/15 の発言）",
+   "question": "米国の海上封鎖を破る「具体的な措置」の中身",
+   "resolve_when": "イラン側の措置の中身を書いた公式発表か主要媒体。サウジ・連合・米国の行動や、イエメンの港への攻撃は当たらない",
+   "must_name": [
+    "イラン",
+    "Iran",
+    "レザイ",
+    "Rezaei"
+   ],
+   "label": "イランの「封鎖を破る措置」の中身",
+   "verifier": "V1",
+   "origin_date": "2026-12-15",
+   "source_url": "https://www.arabnews.com/middle-east/iran-taking-concrete-steps-to-break-us-blockade-top-security-official-rezaei-says-3016611",
+   "opened": "2026-12-16",
+   "opened_run": "2026-12-15 07:19",
+   "status": "open"
+  },
+  {
+   "id": "iraq-strike",
+   "subject": "イラク南部ジーカール県の車両空爆（12/21・4人死亡）",
+   "question": "米政府の公式の説明",
+   "resolve_when": "米政府か米中央軍が、この空爆への関与を認めるか否定する",
+   "must_name": [
+    "イラク",
+    "Iraq"
+   ],
+   "label": "イラク空爆の米側の説明",
+   "verifier": "V1",
+   "origin_date": "2026-12-21",
+   "source_url": "https://www.iranintl.com/en/202612211687",
+   "known": "米当局者は匿名で米軍の攻撃と認めたと報じられた。中央軍はコメントを控えた",
+   "opened": "2026-12-22",
+   "opened_run": "2026-12-21 07:22",
+   "status": "open"
+  },
+  {
+   "id": "al-shamal",
+   "subject": "カタールの LNG 船 Al Shamal（12/22・ペルシャ湾）",
+   "question": "損傷した時刻と位置",
+   "resolve_when": "Nakilat・カタール政府・UKMTO・主要媒体が、この船の時刻か位置を書く",
+   "must_name": [
+    "Al Shamal"
+   ],
+   "label": "Al Shamalの時刻と位置",
+   "verifier": "V1",
+   "origin_date": "2026-12-22",
+   "source_url": "https://gulfnews.com/world/gulf/qatar/qatar-lng-carrier-al-shamal-hit-by-unidentified-object-in-arabian-gulf-1.500793197",
+   "known": "カタール政府はイランの攻撃と非難",
+   "opened": "2026-12-23",
+   "opened_run": "2026-12-22 07:25",
+   "status": "open"
+  },
+  {
+   "id": "us-iran-talks-reply",
+   "subject": "米国がイランに提案したと報じられた直接協議",
+   "question": "イランの返答",
+   "resolve_when": "イラン政府か主要媒体が、この提案への返答を書く",
+   "must_name": [
+    "イラン",
+    "Iran"
+   ],
+   "label": "直接協議へのイランの返答",
+   "verifier": "V1",
+   "origin_date": "2026-12-27",
+   "source_url": "https://www.nikkei.com/article/DGXZQOGN2801O0Y6A221C2000000/",
+   "opened": "2026-12-28",
+   "opened_run": "2026-12-27 07:42",
+   "status": "open"
+  },
+  {
+   "id": "us-iran-talks-official",
+   "subject": "米国がイランに提案したと報じられた直接協議",
+   "question": "米政府が提案を認めたか",
+   "resolve_when": "米政府が、提案を認めるか否定する",
+   "must_name": [
+    "米国",
+    "米政府",
+    "United States",
+    "U.S."
+   ],
+   "label": "直接協議の提案の米政府の説明",
+   "verifier": "V1",
+   "origin_date": "2026-12-27",
+   "source_url": "https://www.nikkei.com/article/DGXZQOGN2801O0Y6A221C2000000/",
+   "known": "アクシオスの報道が元",
+   "opened": "2026-12-28",
+   "opened_run": "2026-12-27 07:42",
+   "status": "open"
+  },
+  {
+   "id": "taiz-market",
+   "subject": "イエメン・タイズの市場への攻撃（12/27）",
+   "question": "攻撃主体と死者数",
+   "resolve_when": "国連・現地の医療機関・主要媒体の独自の確認。フーシ派か政府軍の一方の主張だけでは当たらない。12/26 の学校への攻撃は当たらない",
+   "must_name": [
+    "市場",
+    "market"
+   ],
+   "label": "タイズの市場の攻撃主体と死者数",
+   "verifier": "V3",
+   "origin_date": "2026-12-27",
+   "source_url": "https://chokepointlab.com/hormuz/",
+   "known": "Middle East Eye（12/27）。双方が相手の仕業と主張",
+   "opened": "2026-12-28",
+   "opened_run": "2026-12-27 07:42",
+   "status": "open"
+  }
+ ]
+}

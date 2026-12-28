@@ -1,49 +1,75 @@
 {
-  "updated": "2026年12月28日 07:15 日本時間JST",
+  "updated": "2026年12月29日 06:55 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-ukmto273-1228",
-      "title": "ハサブ北東でタンカーが被弾——UKMTO",
-      "body": "海峡に入るタンカーが飛翔体を受けた。乗組員は全員無事で、攻撃主体は不明。",
-      "sourceLabel": "Anadolu（12/28）",
-      "date": "2026年12月27日（現地）",
+      "id": "latest-ukmto275-1229",
+      "title": "海峡を出るタンカーが被弾し1人負傷——UKMTO",
+      "body": "クムザール東で被弾したが、自力で航行を続けた。UKMTOは続けてハサブ北でも被弾の警報276を出した。",
+      "sourceLabel": "Middle East Eye（12/28）",
+      "date": "2026年12月28日（現地）",
       "label": "海上",
-      "url": "https://aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-near-oman-in-strait-of-hormuz-ukmto/4172797",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz",
       "isLatest": true
     },
     {
-      "id": "latest-directtalks-1228",
-      "title": "米国がイランに直接協議を提案と報道——イランは未返答",
-      "body": "アクシオスの報道として共同通信が伝えた。イラン高官は未返答とロイターに述べたという。",
-      "sourceLabel": "日本経済新聞（共同通信・12/28）",
-      "date": "2026年12月28日",
+      "id": "latest-iran-talks-1229",
+      "title": "イラン、封鎖終了と制裁解除なしの直接協議を拒否",
+      "body": "外務省報道官が、米国の提案は海上封鎖と制裁を議題にしないとされているとして批判した。",
+      "sourceLabel": "gCaptain（Reuters配信・12/28）",
+      "date": "2026年12月28日（現地）",
       "label": "外交",
-      "url": "https://www.nikkei.com/article/DGXZQOGN2801O0Y6A221C2000000/",
+      "url": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/",
       "isLatest": false
     },
     {
-      "id": "latest-iraqalert-1227",
-      "title": "イラクが軍を最高度の警戒態勢に——武装組織の期限は何も起きず",
-      "body": "カタイブ・ヒズボラの示した期限は過ぎ、仲介が続くと伝わる。",
-      "sourceLabel": "Al Jazeera（12/27）",
-      "date": "2026年12月27日（現地）",
-      "label": "軍事",
-      "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff",
-      "isLatest": false
-    },
-    {
-      "id": "latest-mines4-1227",
-      "title": "イラン側がタンカー4隻の機雷接触を主張——独立した確認なし",
-      "body": "イラン側は海峡付近で4隻が機雷に触れたと述べた。",
-      "sourceLabel": "Anadolu（12/27）",
-      "date": "2026年12月27日（現地）",
+      "id": "latest-irgc-tankers-1229",
+      "title": "IRGC海軍、ハサブ北方でタンカー2隻が爆発と発表",
+      "body": "船名や原因の説明はなく、独立した確認はない。",
+      "sourceLabel": "Anadolu（12/28）",
+      "date": "2026年12月28日（現地）",
       "label": "海上",
-      "url": "https://www.aa.com.tr/en/middle-east/iran-says-4-oil-tankers-hit-naval-mines-near-strait-of-hormuz/4172207",
+      "url": "https://aa.com.tr/en/middle-east/iran-reports-explosion-of-2-oil-tankers-north-of-oman-s-khasab/4173440",
+      "isLatest": false
+    },
+    {
+      "id": "latest-oil-1229",
+      "title": "原油は下落——ブレント2月物90.15ドル",
+      "body": "12/28の終値。WTI2月物は79.89ドル。薄商いのなかドル高が重しになった。",
+      "sourceLabel": "Bloomberg（Rigzone・12/28）",
+      "date": "2026年12月28日（現地）",
+      "label": "原油・市場",
+      "url": "https://www.rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article/",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-aj-taiz-1228",
+      "titleJa": "【Al Jazeera】タイズで政府軍の司令官が死亡",
+      "titleEn": "Yemeni army commander leading troops against Houthis killed in Taiz",
+      "title": "【Al Jazeera】タイズで政府軍の司令官が死亡",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年12月28日（現地）",
+      "summary": "政府の発表とフーシ派の主張を伝える。",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
+      "isLatest": true
+    },
+    {
+      "id": "osint-aa-khasab-1228",
+      "titleJa": "【Anadolu】IRGC海軍、タンカー2隻の爆発を発表",
+      "titleEn": "Iran reports explosion of 2 oil tankers north of Oman’s Khasab",
+      "title": "【Anadolu】IRGC海軍、タンカー2隻の爆発を発表",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月28日（現地）",
+      "summary": "イラン側の発表を伝える。",
+      "url": "https://aa.com.tr/en/middle-east/iran-reports-explosion-of-2-oil-tankers-north-of-oman-s-khasab/4173440",
+      "isLatest": false
+    },
     {
       "id": "osint-aj-iraq-1227",
       "titleJa": "【Al Jazeera】イラク首相、カタイブ・ヒズボラとの対立で綱渡り",
@@ -55,7 +81,7 @@
       "date": "2026年12月27日（現地）",
       "summary": "イラクの緊張と仲介を伝える。",
       "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-aa-mines-1227",
@@ -3312,6 +3338,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月29日 06:55 JST 更新で移動",
+      "items": [
+        {
+          "id": "latest-ukmto273-1228",
+          "title": "ハサブ北東でタンカーが被弾——UKMTO",
+          "body": "海峡に入るタンカーが飛翔体を受けた。乗組員は全員無事で、攻撃主体は不明。",
+          "sourceLabel": "Anadolu（12/28）",
+          "date": "2026年12月27日（現地）",
+          "label": "海上",
+          "url": "https://aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-near-oman-in-strait-of-hormuz-ukmto/4172797",
+          "isLatest": false
+        },
+        {
+          "id": "latest-directtalks-1228",
+          "title": "米国がイランに直接協議を提案と報道——イランは未返答",
+          "body": "アクシオスの報道として共同通信が伝えた。イラン高官は未返答とロイターに述べたという。",
+          "sourceLabel": "日本経済新聞（共同通信・12/28）",
+          "date": "2026年12月28日",
+          "label": "外交",
+          "url": "https://www.nikkei.com/article/DGXZQOGN2801O0Y6A221C2000000/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-iraqalert-1227",
+          "title": "イラクが軍を最高度の警戒態勢に——武装組織の期限は何も起きず",
+          "body": "カタイブ・ヒズボラの示した期限は過ぎ、仲介が続くと伝わる。",
+          "sourceLabel": "Al Jazeera（12/27）",
+          "date": "2026年12月27日（現地）",
+          "label": "軍事",
+          "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff",
+          "isLatest": false
+        },
+        {
+          "id": "latest-mines4-1227",
+          "title": "イラン側がタンカー4隻の機雷接触を主張——独立した確認なし",
+          "body": "イラン側は海峡付近で4隻が機雷に触れたと述べた。",
+          "sourceLabel": "Anadolu（12/27）",
+          "date": "2026年12月27日（現地）",
+          "label": "海上",
+          "url": "https://www.aa.com.tr/en/middle-east/iran-says-4-oil-tankers-hit-naval-mines-near-strait-of-hormuz/4172207",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月27日 07:42 JST 更新で移動",
       "items": [

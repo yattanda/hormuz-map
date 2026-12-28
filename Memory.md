@@ -40,6 +40,7 @@
 | 危機N日目 | 2026-02-28 を1日目とし、日付から計算する（`docs/archive/index.html` の `calcBlockadeDay()`） | `tools/blockade-term-policy.md`・`tools/history/memory-blockade-day-2026-08-07.md` |
 | AIS 通航船舶数 | 実測は見送り（2026-09-05）。AI 推計のみ、出自を明示。`update_ais.yml` は `if: false` のまま | `hormuz-data-/tools/README.md`・`tools/history/memory-ais-2026-09.md` |
 | 日次更新の検証 | `tools/validate_daily.py`（読み取り専用・終了コードで判定。`--check-urls` で URL を叩く） | `tools/history/memory-daily-ops-migration-2026-09.md` |
+| 日次の未確認の項目 | `tools/pending_items.json`（1件1問の一覧）・`tools/pending_items.py`（一覧を変え、「前回の裏取り」の文を作る） | `/daily-site-update` |
 | UKMTO の警報 | `tools/fetch_ukmto.py`（公式の一覧ページが読む公開 API） | `/daily-site-update` |
 | 日本関係船の隻数（国交相の会見要旨・国会会議録） | `tools/fetch_mlit_kaiken.py`・`tools/fetch_kokkai_ships.py` | `/daily-site-update` |
 | 直近の記事（索引の遅れ対策） | `tools/fetch_news_feeds.py`（Google ニュース・Bing ニュース・媒体の RSS。Google の転送用 URL を元記事に戻す） | `/daily-site-update` |

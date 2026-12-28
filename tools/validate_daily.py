@@ -44,6 +44,8 @@ docs/ 配下の更新結果を読み取り専用で検査する。ファイル�
       （2026-12-21 に発覚）。SHIP_CONFIG.date が実測の今日から 30日を超えたら WARN を出す
     - 同じ欄の確認の日付（dateConfirmed）は、11/21〜12/21 の日次のうち10日で前の日付のまま公開されていた
       （2026-12-22 に発覚。検査が無く OK で通っていた）。基準日と違えば NG を出す
+    - 「前回の裏取り」の項目は、名前を毎日書き直すうちに主語が落ち、別の件の記事で「解消」と誤った（2026-12-28。公開前に修正）。
+      tools/pending_items.json の一覧と行を照合する。始めの7日は WARN、その後 PENDING_STRICT を True にする
 """
 from __future__ import annotations
 
@@ -53,6 +55,8 @@ import re
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+
+import pending_items
 
 JST = timezone(timedelta(hours=9))
 
@@ -1250,6 +1254,24 @@ def check_verify_row(html: str) -> None:
         ok("「前回の裏取り」の行は前回の更新（{}/{} {}:{:02d}）を指している".format(*prev))
 
 
+# 未確認の項目の一覧（2026-12-28 追加）。始めの7日は WARN で見て、直しが要らなければ True にする（運営者）。
+# True にしても NG になるのは「根拠のない解消」と「件数の不一致」だけ
+PENDING_STRICT = False
+
+
+def check_pending(html: str, log, tl, base: str) -> None:
+    """「前回の裏取り」の行・更新履歴の先頭が、未確認の項目の一覧（tools/pending_items.json）と合っているか。"""
+    try:
+        found, state = pending_items.problems(pending_items.load(), html, log, tl, base, pending_items.published())
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+        warn(f"未確認の項目の一覧（tools/pending_items.json）を読めません（{type(e).__name__}: {e}）")
+        return
+    for kind, msg in found:
+        (ng if PENDING_STRICT and kind in ("evidence", "count") else warn)(f"未確認の項目：{msg}")
+    if not found:
+        ok(f"未確認の項目：{state}")
+
+
 # 文字数の目安（2026-10-11 追加）。厳密な上限ではなく、超えたら WARN で知らせる。
 # 10/11 の 30秒カラム（いま何が 766字・海峡の今 661字）がスマホで読む気がしない長さだったため、
 # 運営者の指示で約4割減を目安にした。シナリオの補足も 🅒 が 610字あった
@@ -2341,6 +2363,7 @@ def main() -> int:
     check_unresolved(html)
     check_incident_archive(html, base)
     check_verify_row(html)
+    check_pending(html, log, tl, base)
     check_text_lengths(html)
     check_glance_leads(html, base)
     check_route_leads(html)

@@ -6,7 +6,7 @@
  ],
  "first_run": "2026-12-28 07:15",
  "run": {
-  "prev": "2026-12-27 07:42"
+  "prev": "2026-12-28 07:15"
  },
  "groups": {
   "ukmto": {
@@ -112,15 +112,17 @@
    "must_name": [
     "249"
    ],
-   "label": "警報249の船名と攻撃主体",
+   "label": "警報249の攻撃主体",
    "group": "ukmto",
    "verifier": "V1",
    "origin_date": "2026-12-17",
    "source_url": "https://www.ukmto.org/recent-incidents",
-   "known": "Al Jazeera はフジャイラ港で Ocean Loyalty などタンカー3隻が攻撃されたと伝えるが、同じ事案かは不明",
+   "known": "船名は MOONI と OCEAN LOYALTY（IMOの一覧の12/16・フジャイラ投錨地。警報番号の記載なし）",
    "opened": "2026-12-17",
    "opened_run": "2026-12-16 07:59",
-   "status": "open"
+   "status": "open",
+   "material_run": "2026-12-28 07:15",
+   "left": "攻撃主体"
   },
   {
    "id": "ukmto-250",
@@ -324,15 +326,17 @@
    "must_name": [
     "262"
    ],
-   "label": "警報262の船名と攻撃主体",
+   "label": "警報262の攻撃主体",
    "group": "ukmto",
    "verifier": "V1",
    "origin_date": "2026-12-22",
    "source_url": "https://www.ukmto.org/recent-incidents",
-   "known": "Charlotte Maersk との対応は媒体の突き合わせで、公式の確認はない",
+   "known": "船名は Charlotte Maersk（IMOの一覧の日付・位置が一致）",
    "opened": "2026-12-23",
    "opened_run": "2026-12-22 07:25",
-   "status": "open"
+   "status": "open",
+   "material_run": "2026-12-28 07:15",
+   "left": "攻撃主体"
   },
   {
    "id": "ukmto-264",
@@ -342,14 +346,17 @@
    "must_name": [
     "264"
    ],
-   "label": "警報264の船名と攻撃主体",
+   "label": "警報264の攻撃主体",
    "group": "ukmto",
    "verifier": "V1",
    "origin_date": "2026-12-23",
    "source_url": "https://www.ukmto.org/recent-incidents",
    "opened": "2026-12-23",
    "opened_run": "2026-12-22 07:25",
-   "status": "open"
+   "status": "open",
+   "known": "船名は Trident 9（IMOの一覧の日付・場所が一致）",
+   "material_run": "2026-12-28 07:15",
+   "left": "攻撃主体"
   },
   {
    "id": "ukmto-265",
@@ -428,14 +435,17 @@
    "must_name": [
     "269"
    ],
-   "label": "警報269の船名と攻撃主体",
+   "label": "警報269の攻撃主体",
    "group": "ukmto",
    "verifier": "V1",
    "origin_date": "2026-12-25",
    "source_url": "https://www.ukmto.org/recent-incidents",
    "opened": "2026-12-25",
    "opened_run": "2026-12-24 07:30",
-   "status": "open"
+   "status": "open",
+   "known": "船名は Fei Jing（IMOの一覧の日付・位置が一致）",
+   "material_run": "2026-12-28 07:15",
+   "left": "攻撃主体"
   },
   {
    "id": "ukmto-270",
@@ -517,10 +527,11 @@
    "verifier": "V1",
    "origin_date": "2026-12-20",
    "source_url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
-   "known": "Riviera は同じ事案として扱う。UKMTO の本文に船名はない",
+   "known": "IMOの一覧は12/20、ファオ南22.5海里の被害船を SHT2 と記載（警報番号の記載なし）",
    "opened": "2026-12-21",
    "opened_run": "2026-12-20 07:31",
-   "status": "open"
+   "status": "open",
+   "material_run": "2026-12-28 07:15"
   },
   {
    "id": "keng-263",
@@ -553,7 +564,9 @@
    "source_url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
    "opened": "2026-12-25",
    "opened_run": "2026-12-24 07:30",
-   "status": "open"
+   "status": "open",
+   "known": "IMOはこの船を Al Tarf とし、死亡2人・負傷3人と記載（gCaptain 12/27）。インドが不明とした2人と同じかは書かれていない",
+   "material_run": "2026-12-28 07:15"
   },
   {
    "id": "basra-export",
@@ -643,7 +656,9 @@
    "known": "CENTCOM 報道官は 12/14 分をすべて迎撃と述べたと Daily Wire が伝える",
    "opened": "2026-12-15",
    "opened_run": "2026-12-14 07:58",
-   "status": "open"
+   "status": "expired",
+   "closed": "2026-12-29",
+   "closed_run": "2026-12-28 07:15"
   },
   {
    "id": "tehran-car",
@@ -733,7 +748,16 @@
    "source_url": "https://www.nikkei.com/article/DGXZQOGN2801O0Y6A221C2000000/",
    "opened": "2026-12-28",
    "opened_run": "2026-12-27 07:42",
-   "status": "open"
+   "status": "resolved",
+   "closed": "2026-12-29",
+   "closed_run": "2026-12-28 07:15",
+   "evidence": {
+    "result": "制裁の解除と米軍の海上封鎖の終了がなければ交渉しないと、イラン外務省の報道官が述べた",
+    "media": "gCaptain（Reuters配信）",
+    "url": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/",
+    "quote": "Iran will not negotiate with the United States unless sanctions are lifted and a US naval blockade ends, Iran’s Foreign Ministry spokesperson Esmaeil Baghaei said on Monday, after Washington offered direct talks that excluded both issues.",
+    "about": "12/28、イラン外務省のバガイ報道官が、米国が提案した直接協議について、制裁解除と海上封鎖の終了がなければ交渉しないと会見で述べた話"
+   }
   },
   {
    "id": "us-iran-talks-official",
@@ -768,9 +792,63 @@
    "verifier": "V3",
    "origin_date": "2026-12-27",
    "source_url": "https://chokepointlab.com/hormuz/",
-   "known": "Middle East Eye（12/27）。双方が相手の仕業と主張",
+   "known": "死者は12人（AP・フーシ派側の保健省）から18人以上（The National・政府軍）まで幅がある。独立した確認はない",
    "opened": "2026-12-28",
    "opened_run": "2026-12-27 07:42",
+   "status": "open",
+   "material_run": "2026-12-28 07:15"
+  },
+  {
+   "id": "ukmto-274",
+   "subject": "UKMTO 警報274の船（海峡内・外向きのタンカー）",
+   "question": "攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "274"
+   ],
+   "label": "警報274の攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-26",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "IMOの一覧の12/26の被害船は SPM Colossus（番号の記載なし。同じ船かは未確認）",
+   "opened": "2026-12-29",
+   "opened_run": "2026-12-28 07:15",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-275",
+   "subject": "UKMTO 警報275の船（クムザール東9海里・タンカー・乗組員1人負傷）",
+   "question": "攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "275"
+   ],
+   "label": "警報275の攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-28",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "IMOの一覧の12/28の被害船は Ocean Freedom（負傷1人・番号の記載なし）",
+   "opened": "2026-12-29",
+   "opened_run": "2026-12-28 07:15",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-276",
+   "subject": "UKMTO 警報276の船（ハサブ北7海里・外向きのタンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "276"
+   ],
+   "label": "警報276の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-29",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-29",
+   "opened_run": "2026-12-28 07:15",
    "status": "open"
   }
  ]

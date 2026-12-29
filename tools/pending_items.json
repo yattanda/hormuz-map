@@ -6,7 +6,7 @@
  ],
  "first_run": "2026-12-28 07:15",
  "run": {
-  "prev": "2026-12-28 07:15"
+  "prev": "2026-12-29 06:55"
  },
  "groups": {
   "ukmto": {
@@ -32,7 +32,9 @@
    "source_url": "https://www.ukmto.org/recent-incidents",
    "opened": "2026-12-16",
    "opened_run": "2026-12-15 07:19",
-   "status": "open"
+   "status": "expired",
+   "closed": "2026-12-30",
+   "closed_run": "2026-12-29 06:55"
   },
   {
    "id": "ukmto-245",
@@ -50,7 +52,9 @@
    "known": "船名は Al Kharsaah（gCaptain）",
    "opened": "2026-12-16",
    "opened_run": "2026-12-15 07:19",
-   "status": "open"
+   "status": "expired",
+   "closed": "2026-12-30",
+   "closed_run": "2026-12-29 06:55"
   },
   {
    "id": "ukmto-246",
@@ -67,7 +71,9 @@
    "source_url": "https://www.ukmto.org/recent-incidents",
    "opened": "2026-12-16",
    "opened_run": "2026-12-15 07:19",
-   "status": "open"
+   "status": "expired",
+   "closed": "2026-12-30",
+   "closed_run": "2026-12-29 06:55"
   },
   {
    "id": "ukmto-247",
@@ -84,7 +90,9 @@
    "source_url": "https://www.ukmto.org/recent-incidents",
    "opened": "2026-12-16",
    "opened_run": "2026-12-15 07:19",
-   "status": "open"
+   "status": "expired",
+   "closed": "2026-12-30",
+   "closed_run": "2026-12-29 06:55"
   },
   {
    "id": "ukmto-248",
@@ -513,7 +521,10 @@
    "source_url": "https://www.ukmto.org/recent-incidents",
    "opened": "2026-12-28",
    "opened_run": "2026-12-27 07:42",
-   "status": "open"
+   "status": "open",
+   "known": "An Lan との特定がある（Baird Maritime。位置は一致するが時刻は公式の日時欄と約2時間違う）",
+   "material_run": "2026-12-29 06:55",
+   "left": "船名と攻撃主体"
   },
   {
    "id": "sht2-255",
@@ -637,7 +648,9 @@
    "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
    "opened": "2026-12-16",
    "opened_run": "2026-12-15 07:19",
-   "status": "open"
+   "status": "expired",
+   "closed": "2026-12-30",
+   "closed_run": "2026-12-29 06:55"
   },
   {
    "id": "kuwait-base",
@@ -696,7 +709,9 @@
    "source_url": "https://www.arabnews.com/middle-east/iran-taking-concrete-steps-to-break-us-blockade-top-security-official-rezaei-says-3016611",
    "opened": "2026-12-16",
    "opened_run": "2026-12-15 07:19",
-   "status": "open"
+   "status": "expired",
+   "closed": "2026-12-30",
+   "closed_run": "2026-12-29 06:55"
   },
   {
    "id": "iraq-strike",
@@ -806,17 +821,17 @@
    "must_name": [
     "274"
    ],
-   "label": "警報274の船名と攻撃主体",
+   "label": "警報274の攻撃主体",
    "group": "ukmto",
    "verifier": "V1",
    "origin_date": "2026-12-26",
    "source_url": "https://www.ukmto.org/recent-incidents",
-   "known": "同じ船かは、警報番号を挙げた資料が出るまで未確認",
+   "known": "船名は Egypt Prosperity（VLCC。Baird Maritime が伝える Orbital Risk の特定。日時が公式と一致）",
    "opened": "2026-12-29",
    "opened_run": "2026-12-28 07:15",
    "status": "open",
-   "material_run": "2026-12-28 07:15",
-   "left": "船名と攻撃主体"
+   "material_run": "2026-12-29 06:55",
+   "left": "攻撃主体"
   },
   {
    "id": "ukmto-275",
@@ -826,17 +841,17 @@
    "must_name": [
     "275"
    ],
-   "label": "警報275の船名と攻撃主体",
+   "label": "警報275の攻撃主体",
    "group": "ukmto",
    "verifier": "V1",
    "origin_date": "2026-12-28",
    "source_url": "https://www.ukmto.org/recent-incidents",
-   "known": "同じ船かは、警報番号を挙げた資料が出るまで未確認",
+   "known": "船名は Ocean Freedom（ばら積み船。Baird Maritime が伝える Orbital Risk の特定。日時と位置が公式と一致）",
    "opened": "2026-12-29",
    "opened_run": "2026-12-28 07:15",
    "status": "open",
-   "material_run": "2026-12-28 07:15",
-   "left": "船名と攻撃主体"
+   "material_run": "2026-12-29 06:55",
+   "left": "攻撃主体"
   },
   {
    "id": "ukmto-276",
@@ -853,6 +868,56 @@
    "source_url": "https://www.ukmto.org/recent-incidents",
    "opened": "2026-12-29",
    "opened_run": "2026-12-28 07:15",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-277",
+   "subject": "UKMTO 警報277の船（アルファウ南42海里・タンカー）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "277"
+   ],
+   "label": "警報277の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-29",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-30",
+   "opened_run": "2026-12-29 06:55",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-278",
+   "subject": "UKMTO 警報278の船（海峡内・外向きのタンカー・火災）",
+   "question": "船名と攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "278"
+   ],
+   "label": "警報278の船名と攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-29",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "opened": "2026-12-30",
+   "opened_run": "2026-12-29 06:55",
+   "status": "open"
+  },
+  {
+   "id": "bu-samra",
+   "subject": "カタールの LNG 船 Bu Samra（12/28・ホルムズ海峡）",
+   "question": "時刻・位置と対応する警報番号",
+   "resolve_when": "Nakilat・カタール政府・UKMTO・主要媒体が、この船の時刻か位置、または対応する警報番号を書く。Al Shamal など別の船の記事は当たらない",
+   "must_name": [
+    "Bu Samra"
+   ],
+   "label": "Bu Samraの被弾の時刻と位置",
+   "verifier": "V1",
+   "origin_date": "2026-12-28",
+   "source_url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+   "opened": "2026-12-30",
+   "opened_run": "2026-12-29 06:55",
    "status": "open"
   }
  ]

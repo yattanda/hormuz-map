@@ -1,49 +1,75 @@
 {
-  "updated": "2026年12月29日 06:55 日本時間JST",
+  "updated": "2026年12月30日 07:05 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-ukmto275-1229",
-      "title": "海峡を出るタンカーが被弾し1人負傷——UKMTO",
-      "body": "クムザール東で被弾したが、自力で航行を続けた。UKMTOは続けてハサブ北でも被弾の警報276を出した。",
-      "sourceLabel": "Middle East Eye（12/28）",
-      "date": "2026年12月28日（現地）",
+      "id": "latest-seafarer-1230",
+      "title": "海峡の被弾でインド人船員1人が死亡",
+      "body": "インド政府が、商船Ocean Freedomへの12/28の攻撃で1人が死亡し、残る16人は無事と発表した。",
+      "sourceLabel": "gCaptain（Reuters配信・12/29）",
+      "date": "2026年12月29日（現地）",
       "label": "海上",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz",
+      "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/",
       "isLatest": true
     },
     {
-      "id": "latest-iran-talks-1229",
-      "title": "イラン、封鎖終了と制裁解除なしの直接協議を拒否",
-      "body": "外務省報道官が、米国の提案は海上封鎖と制裁を議題にしないとされているとして批判した。",
-      "sourceLabel": "gCaptain（Reuters配信・12/28）",
-      "date": "2026年12月28日（現地）",
-      "label": "外交",
-      "url": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/",
-      "isLatest": false
-    },
-    {
-      "id": "latest-irgc-tankers-1229",
-      "title": "IRGC海軍、ハサブ北方でタンカー2隻が爆発と発表",
-      "body": "船名や原因の説明はなく、独立した確認はない。",
-      "sourceLabel": "Anadolu（12/28）",
-      "date": "2026年12月28日（現地）",
+      "id": "latest-busamra-1230",
+      "title": "カタールのLNG船Bu Samraが被弾",
+      "body": "運航会社Nakilatが12/28の被弾と船体の損傷を確認した。乗組員は無事。",
+      "sourceLabel": "gCaptain（12/29）",
+      "date": "2026年12月29日（現地）",
       "label": "海上",
-      "url": "https://aa.com.tr/en/middle-east/iran-reports-explosion-of-2-oil-tankers-north-of-oman-s-khasab/4173440",
+      "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
       "isLatest": false
     },
     {
-      "id": "latest-oil-1229",
-      "title": "原油は下落——ブレント2月物90.15ドル",
-      "body": "12/28の終値。WTI2月物は79.89ドル。薄商いのなかドル高が重しになった。",
-      "sourceLabel": "Bloomberg（Rigzone・12/28）",
-      "date": "2026年12月28日（現地）",
+      "id": "latest-drone-1230",
+      "title": "米軍、機雷敷設を狙ったとする無人艇を破壊",
+      "body": "米中央軍が12/28の攻撃を発表した。機雷が敷かれたことは確認されていない。",
+      "sourceLabel": "gCaptain（12/29）",
+      "date": "2026年12月29日（現地）",
+      "label": "軍事",
+      "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+      "isLatest": false
+    },
+    {
+      "id": "latest-oil-1230",
+      "title": "原油は下落——ブレント2月物89.37ドル",
+      "body": "12/29の終値。WTI2月物は78.93ドル。",
+      "sourceLabel": "Bloomberg（Rigzone・12/29）",
+      "date": "2026年12月29日（現地）",
       "label": "原油・市場",
-      "url": "https://www.rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article/",
+      "url": "https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-aa-mine-1229",
+      "titleJa": "【Anadolu】イラン海軍、タンカーの機雷接触を主張",
+      "titleEn": "‘Non-compliant’ tanker catches fire after hitting naval mine in Strait of Hormuz: Iran",
+      "title": "【Anadolu】イラン海軍、タンカーの機雷接触を主張",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月29日（現地）",
+      "summary": "イラン側の発表を伝える。独立した確認はない。",
+      "url": "https://www.aa.com.tr/en/middle-east/-non-compliant-tanker-catches-fire-after-hitting-naval-mine-in-strait-of-hormuz-iran/4175006",
+      "isLatest": true
+    },
+    {
+      "id": "osint-mee-houthi-1229",
+      "titleJa": "【Middle East Eye】フーシ派がサウジ4か所への攻撃を主張",
+      "titleEn": "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia",
+      "title": "【Middle East Eye】フーシ派がサウジ4か所への攻撃を主張",
+      "country": "英国",
+      "media": "Middle East Eye",
+      "source": "Middle East Eye",
+      "date": "2026年12月29日（現地）",
+      "summary": "サウジ当局は確認していないと伝える。",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
+      "isLatest": false
+    },
     {
       "id": "osint-aj-taiz-1228",
       "titleJa": "【Al Jazeera】タイズで政府軍の司令官が死亡",
@@ -55,7 +81,7 @@
       "date": "2026年12月28日（現地）",
       "summary": "政府の発表とフーシ派の主張を伝える。",
       "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-aa-khasab-1228",
@@ -3338,6 +3364,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月30日 07:05 JST 更新で移動",
+      "items": [
+        {
+          "id": "latest-ukmto275-1229",
+          "title": "海峡を出るタンカーが被弾し1人負傷——UKMTO",
+          "body": "クムザール東で被弾したが、自力で航行を続けた。UKMTOは続けてハサブ北でも被弾の警報276を出した。",
+          "sourceLabel": "Middle East Eye（12/28）",
+          "date": "2026年12月28日（現地）",
+          "label": "海上",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz",
+          "isLatest": false
+        },
+        {
+          "id": "latest-iran-talks-1229",
+          "title": "イラン、封鎖終了と制裁解除なしの直接協議を拒否",
+          "body": "外務省報道官が、米国の提案は海上封鎖と制裁を議題にしないとされているとして批判した。",
+          "sourceLabel": "gCaptain（Reuters配信・12/28）",
+          "date": "2026年12月28日（現地）",
+          "label": "外交",
+          "url": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-irgc-tankers-1229",
+          "title": "IRGC海軍、ハサブ北方でタンカー2隻が爆発と発表",
+          "body": "船名や原因の説明はなく、独立した確認はない。",
+          "sourceLabel": "Anadolu（12/28）",
+          "date": "2026年12月28日（現地）",
+          "label": "海上",
+          "url": "https://aa.com.tr/en/middle-east/iran-reports-explosion-of-2-oil-tankers-north-of-oman-s-khasab/4173440",
+          "isLatest": false
+        },
+        {
+          "id": "latest-oil-1229",
+          "title": "原油は下落——ブレント2月物90.15ドル",
+          "body": "12/28の終値。WTI2月物は79.89ドル。薄商いのなかドル高が重しになった。",
+          "sourceLabel": "Bloomberg（Rigzone・12/28）",
+          "date": "2026年12月28日（現地）",
+          "label": "原油・市場",
+          "url": "https://www.rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article/",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月29日 06:55 JST 更新で移動",
       "items": [

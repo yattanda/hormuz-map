@@ -6,7 +6,7 @@
  ],
  "first_run": "2026-12-28 07:15",
  "run": {
-  "prev": "2026-12-29 06:55"
+  "prev": "2026-12-30 07:05"
  },
  "groups": {
   "ukmto": {
@@ -110,7 +110,9 @@
    "known": "船名は Mulberry（Maritime Executive）。TWZ は米当局者の話として、イランの飛翔体を受けたと伝える",
    "opened": "2026-12-17",
    "opened_run": "2026-12-16 07:59",
-   "status": "open"
+   "status": "expired",
+   "closed": "2026-12-31",
+   "closed_run": "2026-12-30 07:05"
   },
   {
    "id": "ukmto-249",
@@ -236,7 +238,9 @@
    "source_url": "https://www.ukmto.org/recent-incidents",
    "opened": "2026-12-22",
    "opened_run": "2026-12-21 07:22",
-   "status": "open"
+   "status": "open",
+   "known": "船名の候補は Dara（IMOの一覧の12/20。船種は未確認）",
+   "material_run": "2026-12-30 07:05"
   },
   {
    "id": "ukmto-257",
@@ -251,10 +255,11 @@
    "verifier": "V1",
    "origin_date": "2026-12-21",
    "source_url": "https://www.ukmto.org/recent-incidents",
-   "known": "Sheng Hai Long とする媒体情報があるが未確定",
+   "known": "Sheng Hai Long とする媒体情報があるが未確定／IMOの一覧は12/20に Sheng Hai Long（ハサブ北8海里）と記すが、警報と日付が合わない",
    "opened": "2026-12-22",
    "opened_run": "2026-12-21 07:22",
-   "status": "open"
+   "status": "open",
+   "material_run": "2026-12-30 07:05"
   },
   {
    "id": "ukmto-258",
@@ -282,14 +287,17 @@
    "must_name": [
     "259"
    ],
-   "label": "警報259の船名と攻撃主体",
+   "label": "警報259の攻撃主体",
    "group": "ukmto",
    "verifier": "V1",
    "origin_date": "2026-12-22",
    "source_url": "https://www.ukmto.org/recent-incidents",
    "opened": "2026-12-23",
    "opened_run": "2026-12-22 07:25",
-   "status": "open"
+   "status": "open",
+   "known": "船名は Chang An（IMOの一覧の12/21。日付と位置が一致）",
+   "material_run": "2026-12-30 07:05",
+   "left": "攻撃主体"
   },
   {
    "id": "ukmto-260",
@@ -463,14 +471,17 @@
    "must_name": [
     "270"
    ],
-   "label": "警報270の船名と攻撃主体",
+   "label": "警報270の攻撃主体",
    "group": "ukmto",
    "verifier": "V1",
    "origin_date": "2026-12-26",
    "source_url": "https://www.ukmto.org/recent-incidents",
    "opened": "2026-12-26",
    "opened_run": "2026-12-25 07:27",
-   "status": "open"
+   "status": "open",
+   "known": "船名は Vera（IMOの一覧の12/25。日付と位置が一致）",
+   "material_run": "2026-12-30 07:05",
+   "left": "攻撃主体"
   },
   {
    "id": "ukmto-271",
@@ -558,7 +569,9 @@
    "source_url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
    "opened": "2026-12-23",
    "opened_run": "2026-12-22 07:25",
-   "status": "open"
+   "status": "open",
+   "known": "Gulf News は時刻・場所・状況から同じ出来事とみる（UKMTOは船名を出していない）",
+   "material_run": "2026-12-30 07:05"
   },
   {
    "id": "oman-missing-crew",
@@ -576,8 +589,8 @@
    "opened": "2026-12-25",
    "opened_run": "2026-12-24 07:30",
    "status": "open",
-   "known": "IMOはこの船を Al Tarf とし、死亡2人・負傷3人と記載（gCaptain 12/27）。インドが不明とした2人と同じかは書かれていない",
-   "material_run": "2026-12-28 07:15"
+   "known": "IMOはこの船を Al Tarf とし、死亡2人・負傷3人と記載（gCaptain 12/27）。インドが不明とした2人と同じかは書かれていない／India's News.Net は Al Tarf のインド人船員1人が負傷し治療中と伝える（行方不明2人の安否の記載なし）",
+   "material_run": "2026-12-30 07:05"
   },
   {
    "id": "basra-export",
@@ -918,6 +931,77 @@
    "source_url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
    "opened": "2026-12-30",
    "opened_run": "2026-12-29 06:55",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-279",
+   "subject": "UKMTO 警報279の船（海峡内・入るタンカー）",
+   "question": "攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "279"
+   ],
+   "label": "警報279の攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-30",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "TradeWinds は保安会社の特定として Ay-21 の被弾を伝えるが、警報番号と時刻の記載がなく同じ船かは不明",
+   "opened": "2026-12-31",
+   "opened_run": "2026-12-30 07:05",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-280",
+   "subject": "UKMTO 警報280の船（ジャザン製油所・停泊中のタンカー）",
+   "question": "攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "280"
+   ],
+   "label": "警報280の攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-30",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "船名は URSUS ARCTOS（Gulf News が伝える Vanguard の特定）",
+   "opened": "2026-12-31",
+   "opened_run": "2026-12-30 07:05",
+   "status": "open"
+  },
+  {
+   "id": "ukmto-281",
+   "subject": "UKMTO 警報281の船（フジャイラ東5海里・自動車運搬船）",
+   "question": "攻撃主体",
+   "resolve_when": "その警報番号を挙げた、または日時と位置が一致する公式発表か主要媒体が、船名と攻撃主体を書く。近い場所の別の警報や、番号を挙げない攻撃の記事は当たらない",
+   "must_name": [
+    "281"
+   ],
+   "label": "警報281の攻撃主体",
+   "group": "ukmto",
+   "verifier": "V1",
+   "origin_date": "2026-12-30",
+   "source_url": "https://www.ukmto.org/recent-incidents",
+   "known": "船名は YT Victory（gCaptain。UKMTOは特定していない）",
+   "opened": "2026-12-31",
+   "opened_run": "2026-12-30 07:05",
+   "status": "open"
+  },
+  {
+   "id": "us-strike-decision",
+   "subject": "米政府が12/30（米東部時間）の閣僚級の会合で検討したと報じられた、対イラン大規模攻撃の再開",
+   "question": "会合の結果（決定の有無）",
+   "resolve_when": "米政府の発表か主要媒体が、この会合で何が決まったか、決定が無かったかを書く。会合の前の検討の報道は当たらない",
+   "must_name": [
+    "Iran",
+    "イラン"
+   ],
+   "label": "米国の対イラン閣僚級会合の結果",
+   "verifier": "V3",
+   "origin_date": "2026-12-30",
+   "source_url": "https://investinglive.com/commodities/trump-weighs-resuming-major-iran-strikes-in-days-as-security-team-meets/",
+   "opened": "2026-12-31",
+   "opened_run": "2026-12-30 07:05",
    "status": "open"
   }
  ]

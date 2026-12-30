@@ -941,7 +941,7 @@
    "must_name": [
     "279"
    ],
-   "label": "警報279の攻撃主体",
+   "label": "警報279の船名と攻撃主体",
    "group": "ukmto",
    "verifier": "V1",
    "origin_date": "2026-12-30",
@@ -949,7 +949,8 @@
    "known": "TradeWinds は保安会社の特定として Ay-21 の被弾を伝えるが、警報番号と時刻の記載がなく同じ船かは不明",
    "opened": "2026-12-31",
    "opened_run": "2026-12-30 07:05",
-   "status": "open"
+   "status": "open",
+   "left": "船名と攻撃主体"
   },
   {
    "id": "ukmto-280",

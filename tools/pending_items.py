@@ -11,7 +11,9 @@
     python tools/pending_items.py list --for V1            # サブエージェントに渡す一覧（V1・V2・V3。省略で全部）
     python tools/pending_items.py close <id> --result 確定した内容 --media 媒体 --url URL --quote 原文 --about 記事が誰の何の話か
     python tools/pending_items.py withdraw <id> --reason 理由
-    python tools/pending_items.py note <id> --known 途中まで分かったこと [--left 残る問い]   # 新しい資料が出たが、まだ解消しない
+    python tools/pending_items.py note <id> --known 途中まで分かったこと [--left 残る問い]   # 新しい資料が出たが、まだ解消しない。前の控えの後ろに足す
+    python tools/pending_items.py note <id> --left 残る問い                    # 残る問いだけを直す（控えと打ち切りの扱いは変えない）
+    python tools/pending_items.py note <id> --known 正しい控え --replace       # 前の控えが誤りだったときだけ、書き換える
     python tools/pending_items.py expire --write           # 発生から14日を過ぎ、今回 note の無い項目を打ち切る
     python tools/pending_items.py add <id> --subject … --question … --resolve-when … --must-name … --label … --origin … --url … --for V3
     python tools/pending_items.py add-ukmto <番号> --origin YYYY-MM-DD --place 場所と船種
@@ -44,6 +46,7 @@ HTML = ROOT / "docs" / "hormuz" / "index.html"
 JST = timezone(timedelta(hours=9))
 
 EXPIRE_DAYS = 14      # 発生日からこの日数を過ぎたら打ち切る（運営者・2026-11-13）
+KNOWN_SEP = "／"       # 控え（known）を足すときの区切り
 KEEP_DAYS = 30        # 閉じた項目を残す日数（start のときに消す。git の履歴には残る）
 TEXT_LIMIT = 250      # 全文の目安。validate_daily.py の TEXT_LIMITS_GLANCE と同じ
 FROZEN = ("subject", "question", "resolve_when", "must_name", "group", "origin_date", "opened_run")
@@ -455,16 +458,34 @@ def cmd_withdraw(data, a):
     return True
 
 
+def add_known(old: str, new: str) -> str:
+    """前の控えを残して足す。上書きすると、食い違う船名の候補が消える（警報274・2026-12-29）"""
+    parts = old.split(KNOWN_SEP) if old else []
+    if new in parts:
+        return old
+    return KNOWN_SEP.join(parts + [new])
+
+
 def cmd_note(data, a):
     it = find_open(data, a.id)
-    need(known=a.known)
-    it.update(known=a.known, material_run=data["run"]["prev"])
-    if a.left:
+    if not a.known.strip() and not a.left.strip():
+        raise Refused("--known か --left のどちらかが要ります")
+    if a.replace and not a.known.strip():
+        raise Refused("--replace は --known と一緒に使う")
+    if a.known.strip():
+        old = it.get("known") or ""
+        it.update(known=a.known.strip() if a.replace else add_known(old, a.known.strip()),
+                  material_run=data["run"]["prev"])
+        if a.replace and old:
+            print(f"書き換える前の控え：{old}")
+        print(f"いまの控え：{it['known']}")
+    if a.left.strip():
         it["left"] = a.left
         if it.get("group"):
             n = it["id"].rsplit("-", 1)[1]
             it["label"] = data["groups"][it["group"]]["label"].replace("{range}", n).replace("{question}", a.left)
-    print(f"控えました：{a.id}（今回は打ち切りの対象から外れる）")
+    print(f"控えました：{a.id}（今回は打ち切りの対象から外れる）" if a.known.strip()
+          else f"残る問いを直しました：{a.id}（打ち切りの扱いは変わらない）")
     return True
 
 
@@ -547,7 +568,7 @@ def main(argv=None) -> int:
     cmd("add-ukmto", cmd_add_ukmto, ("number", {"type": int}), ("--origin", req), ("--place", req), ("--known", {"default": ""}))
     cmd("close", cmd_close, *((f"--{k}", req) for k in EVIDENCE), item=True)
     cmd("withdraw", cmd_withdraw, ("--reason", req), item=True)
-    cmd("note", cmd_note, ("--known", req), ("--left", {"default": ""}), item=True)
+    cmd("note", cmd_note, ("--known", {"default": ""}), ("--left", {"default": ""}), ("--replace", {"action": "store_true"}), item=True)
     cmd("expire", cmd_expire, write)
     cmd("reopen", cmd_reopen, item=True)
     cmd("render", cmd_render, write)

@@ -1,49 +1,75 @@
 {
-  "updated": "2026年12月30日 07:05 日本時間JST",
+  "updated": "2026年12月31日 07:19 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-seafarer-1230",
-      "title": "海峡の被弾でインド人船員1人が死亡",
-      "body": "インド政府が、商船Ocean Freedomへの12/28の攻撃で1人が死亡し、残る16人は無事と発表した。",
-      "sourceLabel": "gCaptain（Reuters配信・12/29）",
-      "date": "2026年12月29日（現地）",
+      "id": "latest-carrier-1231",
+      "title": "海峡とフジャイラ沖で被弾、自動車運搬船が火災",
+      "body": "フジャイラ東5海里の自動車運搬船が飛翔体を受け火災になったと、UKMTOが伝えた。海峡内のタンカーの被弾も伝えた。",
+      "sourceLabel": "gCaptain（12/30）",
+      "date": "2026年12月30日（現地）",
       "label": "海上",
-      "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/",
+      "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
       "isLatest": true
     },
     {
-      "id": "latest-busamra-1230",
-      "title": "カタールのLNG船Bu Samraが被弾",
-      "body": "運航会社Nakilatが12/28の被弾と船体の損傷を確認した。乗組員は無事。",
-      "sourceLabel": "gCaptain（12/29）",
-      "date": "2026年12月29日（現地）",
+      "id": "latest-mine-1231",
+      "title": "イラン側がタンカー6隻の炎上を主張",
+      "body": "イラン海軍は24時間で6隻が炎上したと述べた。独立した確認はない。",
+      "sourceLabel": "Anadolu（12/30）",
+      "date": "2026年12月30日（現地）",
       "label": "海上",
-      "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+      "url": "https://www.aa.com.tr/en/middle-east/another-non-compliant-oil-tanker-catches-fire-in-strait-of-hormuz-iranian-navy/4176265",
       "isLatest": false
     },
     {
-      "id": "latest-drone-1230",
-      "title": "米軍、機雷敷設を狙ったとする無人艇を破壊",
-      "body": "米中央軍が12/28の攻撃を発表した。機雷が敷かれたことは確認されていない。",
-      "sourceLabel": "gCaptain（12/29）",
-      "date": "2026年12月29日（現地）",
+      "id": "latest-cabinet-1231",
+      "title": "米政府がイラン対応を閣僚級で協議と伝わる",
+      "body": "攻撃再開を検討中とされ、決定は伝えられていない。",
+      "sourceLabel": "investingLive（12/30）",
+      "date": "2026年12月30日（現地）",
       "label": "軍事",
-      "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+      "url": "https://investinglive.com/commodities/trump-weighs-resuming-major-iran-strikes-in-days-as-security-team-meets/",
       "isLatest": false
     },
     {
-      "id": "latest-oil-1230",
-      "title": "原油は下落——ブレント2月物89.37ドル",
-      "body": "12/29の終値。WTI2月物は78.93ドル。",
-      "sourceLabel": "Bloomberg（Rigzone・12/29）",
-      "date": "2026年12月29日（現地）",
+      "id": "latest-oil-1231",
+      "title": "原油は下落——ブレント2月物87.03ドル",
+      "body": "12/30の終値。米原油在庫の増加が下げ要因と伝わる。",
+      "sourceLabel": "Rigzone（Bloomberg配信・12/30）",
+      "date": "2026年12月30日（現地）",
       "label": "原油・市場",
-      "url": "https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/",
+      "url": "https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-aa-mine-1230",
+      "titleJa": "【Anadolu】イラン海軍、タンカー炎上は24時間で6隻と主張",
+      "titleEn": "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy",
+      "title": "【Anadolu】イラン海軍、タンカー炎上は24時間で6隻と主張",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月30日（現地）",
+      "summary": "イラン側の発表を伝える。独立した確認はない。",
+      "url": "https://www.aa.com.tr/en/middle-east/another-non-compliant-oil-tanker-catches-fire-in-strait-of-hormuz-iranian-navy/4176265",
+      "isLatest": true
+    },
+    {
+      "id": "osint-aj-ports-1230",
+      "titleJa": "【Al Jazeera】フーシ派がサウジ施設への攻撃を主張し、紅海の港に警告",
+      "titleEn": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "title": "【Al Jazeera】フーシ派がサウジ施設への攻撃を主張し、紅海の港に警告",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2026年12月30日（現地）",
+      "summary": "サウジ当局は直ちには確認していないと伝える。",
+      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+      "isLatest": false
+    },
     {
       "id": "osint-aa-mine-1229",
       "titleJa": "【Anadolu】イラン海軍、タンカーの機雷接触を主張",
@@ -55,7 +81,7 @@
       "date": "2026年12月29日（現地）",
       "summary": "イラン側の発表を伝える。独立した確認はない。",
       "url": "https://www.aa.com.tr/en/middle-east/-non-compliant-tanker-catches-fire-after-hitting-naval-mine-in-strait-of-hormuz-iran/4175006",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-mee-houthi-1229",
@@ -3364,6 +3390,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2026年12月31日 07:19 JST 更新で移動",
+      "items": [
+        {
+          "id": "latest-seafarer-1230",
+          "title": "海峡の被弾でインド人船員1人が死亡",
+          "body": "インド政府が、商船Ocean Freedomへの12/28の攻撃で1人が死亡し、残る16人は無事と発表した。",
+          "sourceLabel": "gCaptain（Reuters配信・12/29）",
+          "date": "2026年12月29日（現地）",
+          "label": "海上",
+          "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-busamra-1230",
+          "title": "カタールのLNG船Bu Samraが被弾",
+          "body": "運航会社Nakilatが12/28の被弾と船体の損傷を確認した。乗組員は無事。",
+          "sourceLabel": "gCaptain（12/29）",
+          "date": "2026年12月29日（現地）",
+          "label": "海上",
+          "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-drone-1230",
+          "title": "米軍、機雷敷設を狙ったとする無人艇を破壊",
+          "body": "米中央軍が12/28の攻撃を発表した。機雷が敷かれたことは確認されていない。",
+          "sourceLabel": "gCaptain（12/29）",
+          "date": "2026年12月29日（現地）",
+          "label": "軍事",
+          "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-oil-1230",
+          "title": "原油は下落——ブレント2月物89.37ドル",
+          "body": "12/29の終値。WTI2月物は78.93ドル。",
+          "sourceLabel": "Bloomberg（Rigzone・12/29）",
+          "date": "2026年12月29日（現地）",
+          "label": "原油・市場",
+          "url": "https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月30日 07:05 JST 更新で移動",
       "items": [

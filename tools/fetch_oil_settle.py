@@ -73,6 +73,13 @@ def to_eastern_date(ts):
     return (utc_dt + us_eastern_offset(utc_dt)).date()
 
 
+def us_today():
+    """いまの米国東部の日付。日本時間の朝はまだ前日で、その日の期近を選ぶ（PC の日付で選ぶと、
+    取引最終日の翌朝に次の限月を期近と読む）"""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    return (now + us_eastern_offset(now)).date()
+
+
 def business_days_back(day, n):
     """day から n 営業日（土日のみ除く。祝日は考慮しない）さかのぼった日。"""
     while n > 0:
@@ -85,7 +92,9 @@ def business_days_back(day, n):
 def last_trade_day(product, year, month):
     """限月の取引最終日の目安（祝日は考慮しない）。
 
-    ブレント：受渡月の2か月前の月の最終営業日（12月物なら10月末）
+    ブレント：受渡月の2か月前の月の最終営業日（12月物なら10月末）。それが元日の前の営業日になる2月物は、
+      さらに1営業日前（ICE の決まり。2027年2月物は 2026-12-30 に終わった。12/31 まで期近と読むと、
+      3月物の終値に「2月物」の名前と2月物からの前日比が付く）
     WTI：受渡月の前月25日の3営業日前（25日が休日なら、その前の営業日から3営業日前）
     """
     if product == "BZ":
@@ -93,7 +102,7 @@ def last_trade_day(product, year, month):
         day = datetime.date(y + (m == 12), m % 12 + 1, 1) - datetime.timedelta(days=1)
         while day.weekday() >= 5:
             day -= datetime.timedelta(days=1)
-        return day
+        return business_days_back(day, 1) if m == 12 else day
     y, m = (year, month - 1) if month > 1 else (year - 1, 12)
     day = datetime.date(y, m, 25)
     while day.weekday() >= 5:
@@ -385,7 +394,7 @@ def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
 
-    on_date = datetime.date.fromisoformat(args.date) if args.date else datetime.date.today()
+    on_date = datetime.date.fromisoformat(args.date) if args.date else us_today()
     out, failed = [], []
     for label, product in PRODUCTS:
         if args.month:

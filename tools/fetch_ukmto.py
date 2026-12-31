@@ -18,6 +18,7 @@ ukmto.org の一覧ページは JS があとから本文を入れるため、Web
 import argparse
 import datetime
 import json
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -40,6 +41,37 @@ def fmt(dt):
     return "{} UTC（{} JST）".format(dt.strftime("%Y-%m-%d %H:%M"), dt.astimezone(JST).strftime("%m/%d %H:%M"))
 
 
+def warning_year(item):
+    """警報の番号の年。番号は年ごとに1から始まる（例：281-26）。日付が変わる前後は発行日の年と違うことがあるので、
+    PDF の名前か本文の「281-26」「281_26」を先に見て、無ければ発行日（UTC）の年にする"""
+    n = item.get("incidentNumber")
+    text = "{} {}".format((item.get("pdf") or "").split("?")[0], item.get("otherDetails") or "")
+    m = re.search(r"(?<!\d)0*{}[-_](?:20)?(\d\d)(?!\d)".format(n), text)
+    if m:
+        return 2000 + int(m.group(1))
+    created = parse_utc(item.get("utcDateCreated"))
+    return created.year if created else None
+
+
+def parse_number(value):
+    """「281」か「1-27」（年の下2桁つき）を (番号, 年または None) にする"""
+    m = re.fullmatch(r"0*(\d+)(?:-(?:20)?(\d\d))?", value)
+    if not m:
+        raise argparse.ArgumentTypeError("警報番号は 281 か 1-27 の形")
+    return int(m.group(1)), 2000 + int(m.group(2)) if m.group(2) else None
+
+
+def pick_numbers(items, wanted):
+    """番号の合う警報。年を省いたら、その番号のいちばん新しい年のものだけにする"""
+    out = []
+    for number, year in wanted:
+        same = [x for x in items if x.get("incidentNumber") == number]
+        if year is None:
+            year = max((warning_year(x) or 0 for x in same), default=0)
+        out += [x for x in same if (warning_year(x) or 0) == year and x not in out]
+    return out
+
+
 def fetch():
     req = urllib.request.Request(API_URL, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=30) as res:
@@ -49,7 +81,7 @@ def fetch():
 def main():
     ap = argparse.ArgumentParser(description="UKMTO の警報の本文を公式の公開 API から読む（読み取り専用）")
     ap.add_argument("--days", type=int, default=3, help="発行日が直近◯日のものを出す（既定 3）")
-    ap.add_argument("--number", type=int, action="append", help="警報番号（例：160）。複数指定可。指定すると --days は無視")
+    ap.add_argument("--number", type=parse_number, action="append", help="警報番号（例：281、年つきなら 1-27。年を省くと新しい年）。複数指定可。指定すると --days は無視")
     ap.add_argument("--json", action="store_true", help="JSON で出す")
     args = ap.parse_args()
 
@@ -68,7 +100,7 @@ def main():
 
     now = datetime.datetime.now(datetime.timezone.utc)
     if args.number:
-        picked = [x for x in items if x.get("incidentNumber") in args.number]
+        picked = pick_numbers(items, args.number)
     else:
         since = now - datetime.timedelta(days=args.days)
         picked = [x for x in items if (parse_utc(x.get("utcDateCreated")) or now) >= since]
@@ -84,7 +116,8 @@ def main():
     print("全 {} 件・最新の発行 {}・該当 {} 件".format(len(items), fmt(parse_utc(newest)), len(picked)))
     for x in picked:
         print("-" * 60)
-        print("警報 #{}（{}）".format(x.get("incidentNumber"), (x.get("incidentTypeName") or "").strip()))
+        year = warning_year(x)
+        print("警報 #{}{}（{}）".format(x.get("incidentNumber"), "-{:02d}".format(year % 100) if year else "", (x.get("incidentTypeName") or "").strip()))
         print("  発行（utcDateCreated）　　 : {}".format(fmt(parse_utc(x.get("utcDateCreated")))))
         print("  日時欄（utcDateOfIncident）: {}".format(fmt(parse_utc(x.get("utcDateOfIncident")))))
         print("  場所の欄：{}／緯度経度：{} {}／船種の欄：{}".format(

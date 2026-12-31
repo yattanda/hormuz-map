@@ -16,7 +16,7 @@
     python tools/pending_items.py note <id> --known 正しい控え --replace       # 前の控えが誤りだったときだけ、書き換える
     python tools/pending_items.py expire --write           # 発生から14日を過ぎ、今回 note の無い項目を打ち切る
     python tools/pending_items.py add <id> --subject … --question … --resolve-when … --must-name … --label … --origin … --url … --for V3
-    python tools/pending_items.py add-ukmto <番号> --origin YYYY-MM-DD --place 場所と船種
+    python tools/pending_items.py add-ukmto <番号-年> --origin YYYY-MM-DD --place 場所と船種   # 例 1-27。番号は年ごとに1から始まる
     python tools/pending_items.py render --write           # 30秒カラムの行を書き換え、更新履歴の先頭に置く文を出す
     python tools/pending_items.py reopen <id>              # 今回の終了を取り消す
     python tools/pending_items.py check                    # 検査（validate_daily.py からも呼ばれる）
@@ -55,6 +55,15 @@ REQUIRED = ("id", "subject", "question", "resolve_when", "must_name", "label", "
 STATUS = {"open": "継続", "resolved": "解消", "withdrawn": "取り下げ", "expired": "打ち切り"}
 EVIDENCE = ("result", "media", "url", "quote", "about")
 ORDER = ("resolved", "open", "withdrawn", "expired")
+
+FIRST_YEAR = 2026     # 一覧を始めた年。この年の警報だけ、id と名前に年を付けない
+PAT_WARNING_ID = re.compile(r"-(?:(\d\d)-)?(\d+)$")
+# 「警報281」「警報279・281」「warning 1-27」。続く番号も読む。日付や件数（1/2・1月2日・1件）は番号と読まない
+_NO = r"0*[1-9]\d*(?:-(?:20)?\d\d)?(?![\d/]|-\d|\s*[月日件隻本人時分年])"
+# 年は「1-27」のほか、「2027年の警報1」「警報1〜3（2027年）」の書き方も読む
+PAT_WARNING_LIST = re.compile(rf"(?:(?P<before>20\d\d)年の\s*(?:ukmto\s*)?(?:の\s*)?)?(?:警報|warnings?|advisory)\s*(?:番号|no\.?)?\s*#?\s*(?P<nums>{_NO}(?:\s*[・、,と〜~]\s*{_NO})*)"
+                              r"(?:\s*[（(]\s*(?P<after>20\d\d)年?\s*[）)])?")
+PAT_WARNING_NO = re.compile(r"0*(?P<n>[1-9]\d*)(?:-(?:20)?(?P<y>\d\d))?")
 
 PAT_RUN = re.compile(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}")
 PAT_LOG_DATE = re.compile(r'log-date">(\d{4})/(\d{2})/(\d{2})\s+(\d{1,2}):(\d{2})<')
@@ -154,19 +163,32 @@ def number_range(nums: list[int]) -> str:
     return "・".join(str(a) if a == b else f"{a}〜{b}" for a, b in runs)
 
 
+def warning_of(item_id: str) -> tuple[int, int]:
+    """警報の id から (年, 番号)。2026年は ukmto-281、2027年からは ukmto-27-1（番号は年ごとに1へ戻る）"""
+    m = PAT_WARNING_ID.search(item_id)
+    return 2000 + int(m[1]) if m[1] else FIRST_YEAR, int(m[2])
+
+
+def group_label(data: dict, group: str, year: int, nums: list[int], question: str) -> str:
+    """警報の名前。2027年からは「警報1〜3（2027年）の…」と年を添える"""
+    text = number_range(nums) + (f"（{year}年）" if year != FIRST_YEAR else "")
+    return data["groups"][group]["label"].replace("{range}", text).replace("{question}", question)
+
+
 def names(data: dict, items: list[dict], status: str, keep: int | None = None) -> list[str]:
     """読者に見せる名前。解消は1件ずつ、ほかは group と残っている問いが同じものを番号の範囲でまとめる
     （問いの違うものを混ぜると、分かった船名が未確認に戻って見える）。
     keep を渡すと、まとめない項目を新しい順に keep 件だけ出し、残りは「ほかN件」にする"""
     out, single = [], []
-    grouped: dict[tuple[str, str], list[int]] = {}
+    grouped: dict[tuple[str, int, str], list[int]] = {}
     for i in items:
         if i.get("group") and status != "resolved":
-            grouped.setdefault((i["group"], remaining(i)), []).append(int(i["id"].rsplit("-", 1)[1]))
+            year, n = warning_of(i["id"])
+            grouped.setdefault((i["group"], year, remaining(i)), []).append(n)
         else:
             single.append(i)
-    for (g, question), nums in grouped.items():
-        label = data["groups"][g]["label"].replace("{range}", number_range(nums)).replace("{question}", question)
+    for (g, year, question), nums in grouped.items():
+        label = group_label(data, g, year, nums, question)
         out.append(label + (f"（{len(nums)}件）" if len(nums) > 1 else ""))
     single.sort(key=lambda i: i["origin_date"], reverse=True)
     shown = single if keep is None else single[:keep]
@@ -251,7 +273,7 @@ def shape_problems(data: dict) -> list[tuple[str, str]]:
             continue
         if i["status"] not in STATUS:
             out.append(("form", f"{k}：status が不明です（{i['status']}）"))
-        if i.get("group") and (i["group"] not in data["groups"] or not re.search(r"-\d+$", k)):
+        if i.get("group") and (i["group"] not in data["groups"] or not PAT_WARNING_ID.search(k)):
             out.append(("form", f"{k}：group の決まりがないか、id が番号で終わっていません"))
         if i["status"] == "resolved":
             e = i.get("evidence") or {}
@@ -268,7 +290,18 @@ def shape_problems(data: dict) -> list[tuple[str, str]]:
 
 
 def names_match(item: dict, about: str) -> bool:
+    """記事の説明に、その件の名前が出てくるか。警報は「警報281」「warning 281-26」の形だけを認める
+    （番号だけで探すと、警報1 が「12/31」や「警報281」にも当たる）"""
     low = about.lower()
+    if item.get("group"):
+        year, n = warning_of(item["id"])
+        for run in PAT_WARNING_LIST.finditer(low):
+            stated = run["after"] or run["before"]   # 書いていなければ年は問わない
+            for m in PAT_WARNING_NO.finditer(run["nums"]):
+                y = 2000 + int(m["y"]) if m["y"] else int(stated) if stated else year
+                if int(m["n"]) == n and y == year:
+                    return True
+        return False
     return any(n.lower() in low for n in item["must_name"])
 
 
@@ -424,9 +457,23 @@ def cmd_add(data, a):
 
 def cmd_add_ukmto(data, a):
     g = data["groups"]["ukmto"]
-    new_item(data, id=f"ukmto-{a.number}", subject=f"UKMTO 警報{a.number}の船（{a.place}）",
-             question="攻撃主体" if a.known else "船名と攻撃主体", resolve_when=g["resolve_when"],
-             must_name=[str(a.number)], label=f"警報{a.number}の{'攻撃主体' if a.known else '船名と攻撃主体'}",
+    m = re.fullmatch(r"0*([1-9]\d*)(?:-(?:20)?(\d\d))?", a.number)
+    if not m:
+        raise Refused("警報番号は 1-27（番号-年の下2桁）の形")
+    n, origin = int(m[1]), date.fromisoformat(a.origin)
+    if not m[2] and (origin - timedelta(days=1)).year != FIRST_YEAR:
+        raise Refused(f"警報番号に年を付ける（例 {n}-{origin:%y}。fetch_ukmto.py の「警報 #…」のとおり）")
+    if not m[2] and origin.year != FIRST_YEAR:
+        raise Refused(f"年の変わり目なので、警報番号に年を付ける（{n}-26 か {n}-27。fetch_ukmto.py の「警報 #…」のとおり）")
+    year = 2000 + int(m[2]) if m[2] else FIRST_YEAR
+    if year not in {(origin + timedelta(days=k)).year for k in (-1, 0, 1)}:   # 発行日は JST、番号の年は現地
+        raise Refused(f"警報番号の年（{year}）が発行日（{a.origin}）と合いません")
+    no = str(n) if year == FIRST_YEAR else f"{n}-{year % 100:02d}"
+    question = "攻撃主体" if a.known else "船名と攻撃主体"
+    item_id = f"ukmto-{n}" if year == FIRST_YEAR else f"ukmto-{year % 100:02d}-{n}"
+    new_item(data, id=item_id, subject=f"UKMTO 警報{no}の船（{a.place}）",
+             question=question, resolve_when=g["resolve_when"],
+             must_name=[no], label=group_label(data, "ukmto", year, [n], question),
              group="ukmto", verifier="V1", origin_date=a.origin, source_url=g["source_url"], known=a.known)
     return True
 
@@ -439,7 +486,8 @@ def cmd_close(data, a):
     need_url(a.url)
     print(f"項目：{it['subject']}\n問い：{it['question']}\n条件：{it['resolve_when']}\n記事：{a.about}")
     if not names_match(it, a.about):
-        raise Refused(f"記事の説明に {'・'.join(it['must_name'])} が出てきません。別の件の記事なら「継続」のままにする")
+        word = "警報" if it.get("group") else ""
+        raise Refused(f"記事の説明に {word}{'・'.join(it['must_name'])} が出てきません。別の件の記事なら「継続」のままにする")
     it.update(status="resolved", closed=today().isoformat(), closed_run=data["run"]["prev"],
               evidence={k: getattr(a, k).strip() for k in EVIDENCE})
     print("→ 解消にしました。上の「項目・問い」と「記事」が同じ件か、もう一度見比べる（違えば reopen）")
@@ -482,8 +530,8 @@ def cmd_note(data, a):
     if a.left.strip():
         it["left"] = a.left
         if it.get("group"):
-            n = it["id"].rsplit("-", 1)[1]
-            it["label"] = data["groups"][it["group"]]["label"].replace("{range}", n).replace("{question}", a.left)
+            year, n = warning_of(it["id"])
+            it["label"] = group_label(data, it["group"], year, [n], a.left)
     print(f"控えました：{a.id}（今回は打ち切りの対象から外れる）" if a.known.strip()
           else f"残る問いを直しました：{a.id}（打ち切りの扱いは変わらない）")
     return True
@@ -565,7 +613,7 @@ def main(argv=None) -> int:
     cmd("add", cmd_add, ("--subject", req), ("--question", req), ("--resolve-when", req),
         ("--must-name", {"required": True, "nargs": "+"}), ("--label", req), ("--origin", req), ("--url", req),
         (who[0], {**who[1], "required": True}), ("--known", {"default": ""}), ("--no-expire", {"action": "store_true"}), item=True)
-    cmd("add-ukmto", cmd_add_ukmto, ("number", {"type": int}), ("--origin", req), ("--place", req), ("--known", {"default": ""}))
+    cmd("add-ukmto", cmd_add_ukmto, ("number", {"help": "番号-年の下2桁（例 1-27）"}), ("--origin", req), ("--place", req), ("--known", {"default": ""}))
     cmd("close", cmd_close, *((f"--{k}", req) for k in EVIDENCE), item=True)
     cmd("withdraw", cmd_withdraw, ("--reason", req), item=True)
     cmd("note", cmd_note, ("--known", {"default": ""}), ("--left", {"default": ""}), ("--replace", {"action": "store_true"}), item=True)

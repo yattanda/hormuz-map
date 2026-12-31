@@ -6,7 +6,7 @@
  ],
  "first_run": "2026-12-28 07:15",
  "run": {
-  "prev": "2026-12-30 07:05"
+  "prev": "2026-12-31 07:19"
  },
  "groups": {
   "ukmto": {
@@ -130,9 +130,11 @@
    "known": "船名は MOONI と OCEAN LOYALTY（IMOの一覧の12/16・フジャイラ投錨地。警報番号の記載なし）",
    "opened": "2026-12-17",
    "opened_run": "2026-12-16 07:59",
-   "status": "open",
+   "status": "expired",
    "material_run": "2026-12-28 07:15",
-   "left": "攻撃主体"
+   "left": "攻撃主体",
+   "closed": "2027-01-01",
+   "closed_run": "2026-12-31 07:19"
   },
   {
    "id": "ukmto-250",
@@ -150,7 +152,9 @@
    "known": "船名は Lilac（gCaptain・Vanguard）。フーシ派の関与は確認されていない",
    "opened": "2026-12-17",
    "opened_run": "2026-12-16 07:59",
-   "status": "open"
+   "status": "expired",
+   "closed": "2027-01-01",
+   "closed_run": "2026-12-31 07:19"
   },
   {
    "id": "ukmto-251",
@@ -168,7 +172,9 @@
    "known": "Maritime Executive はバスラ沖の2隻を Pure Point と Sumer と伝えるが、どちらが251かは不明",
    "opened": "2026-12-17",
    "opened_run": "2026-12-16 07:59",
-   "status": "open"
+   "status": "expired",
+   "closed": "2027-01-01",
+   "closed_run": "2026-12-31 07:19"
   },
   {
    "id": "ukmto-252",
@@ -186,7 +192,9 @@
    "known": "12/17 の被弾として Diamond Shine（Euronews）・NAVIG8 PRESTIGE JKB（Times of Oman）の名があるが、252・254のどちらかは不明",
    "opened": "2026-12-18",
    "opened_run": "2026-12-17 07:58",
-   "status": "open"
+   "status": "expired",
+   "closed": "2027-01-01",
+   "closed_run": "2026-12-31 07:19"
   },
   {
    "id": "ukmto-253",
@@ -203,7 +211,9 @@
    "source_url": "https://www.ukmto.org/recent-incidents",
    "opened": "2026-12-18",
    "opened_run": "2026-12-17 07:58",
-   "status": "open"
+   "status": "expired",
+   "closed": "2027-01-01",
+   "closed_run": "2026-12-31 07:19"
   },
   {
    "id": "ukmto-254",
@@ -221,7 +231,9 @@
    "known": "12/17 の被弾として Diamond Shine（Euronews）・NAVIG8 PRESTIGE JKB（Times of Oman）の名があるが、252・254のどちらかは不明",
    "opened": "2026-12-18",
    "opened_run": "2026-12-17 07:58",
-   "status": "open"
+   "status": "expired",
+   "closed": "2027-01-01",
+   "closed_run": "2026-12-31 07:19"
   },
   {
    "id": "ukmto-256",
@@ -965,10 +977,11 @@
    "verifier": "V1",
    "origin_date": "2026-12-30",
    "source_url": "https://www.ukmto.org/recent-incidents",
-   "known": "船名は URSUS ARCTOS（Gulf News が伝える Vanguard の特定）",
+   "known": "船名は URSUS ARCTOS（Gulf News が伝える Vanguard の特定）／フーシ派はサウジ4か所（2港を含む）の攻撃を主張（Reuters配信・12/30。このタンカーを狙ったと名指ししたかは未確認）",
    "opened": "2026-12-31",
    "opened_run": "2026-12-30 07:05",
-   "status": "open"
+   "status": "open",
+   "material_run": "2026-12-31 07:19"
   },
   {
    "id": "ukmto-281",
@@ -1003,6 +1016,31 @@
    "source_url": "https://investinglive.com/commodities/trump-weighs-resuming-major-iran-strikes-in-days-as-security-team-meets/",
    "opened": "2026-12-31",
    "opened_run": "2026-12-30 07:05",
+   "status": "resolved",
+   "closed": "2027-01-01",
+   "closed_run": "2026-12-31 07:19",
+   "evidence": {
+    "result": "トランプ氏が12/31、まだ決定していないと述べた",
+    "media": "Anadolu",
+    "url": "https://www.aa.com.tr/en/americas/trump-says-no-decision-yet-on-potential-resumption-of-iran-strikes/4177403",
+    "quote": "We haven't made a decision. No decisions yet,",
+    "about": "米大統領が12/31に、対イランの大規模攻撃を再開するかは決めていないと米Axiosに話した。前日の国家安全保障担当の側近との会合では案を検討し、一つに絞らなかった"
+   }
+  },
+  {
+   "id": "al-faya",
+   "subject": "12/31にホルムズ海峡で被弾したリベリア籍の超大型タンカー AL FAYA（インドの海運相が公表）",
+   "question": "行方不明の乗組員3人（うちインド人2人）の安否",
+   "resolve_when": "インド政府・オマーンや UAE の当局・主要媒体が、この船の行方不明者の安否を書く。12/24 の Al Tarf の行方不明者は当たらない",
+   "must_name": [
+    "AL FAYA"
+   ],
+   "label": "AL FAYAの行方不明3人の安否",
+   "verifier": "V1",
+   "origin_date": "2026-12-31",
+   "source_url": "https://www.tribuneindia.com/news/world/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/",
+   "opened": "2027-01-01",
+   "opened_run": "2026-12-31 07:19",
    "status": "open"
   }
  ]

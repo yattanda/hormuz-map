@@ -60,7 +60,9 @@ FIRST_YEAR = 2026     # 一覧を始めた年。この年の警報だけ、id �
 PAT_WARNING_ID = re.compile(r"-(?:(\d\d)-)?(\d+)$")
 # 「警報281」「警報279・281」「warning 1-27」。続く番号も読む。日付や件数（1/2・1月2日・1件）は番号と読まない
 _NO = r"0*[1-9]\d*(?:-(?:20)?\d\d)?(?![\d/]|-\d|\s*[月日件隻本人時分年])"
-PAT_WARNING_LIST = re.compile(rf"(?:警報|warnings?|advisory)\s*(?:番号|no\.?)?\s*#?\s*({_NO}(?:\s*[・、,と〜~]\s*{_NO})*)")
+# 年は「1-27」のほか、「2027年の警報1」「警報1〜3（2027年）」の書き方も読む
+PAT_WARNING_LIST = re.compile(rf"(?:(?P<before>20\d\d)年の\s*(?:ukmto\s*)?(?:の\s*)?)?(?:警報|warnings?|advisory)\s*(?:番号|no\.?)?\s*#?\s*(?P<nums>{_NO}(?:\s*[・、,と〜~]\s*{_NO})*)"
+                              r"(?:\s*[（(]\s*(?P<after>20\d\d)年?\s*[）)])?")
 PAT_WARNING_NO = re.compile(r"0*(?P<n>[1-9]\d*)(?:-(?:20)?(?P<y>\d\d))?")
 
 PAT_RUN = re.compile(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}")
@@ -293,8 +295,13 @@ def names_match(item: dict, about: str) -> bool:
     low = about.lower()
     if item.get("group"):
         year, n = warning_of(item["id"])
-        return any(int(m["n"]) == n and (not m["y"] or 2000 + int(m["y"]) == year)
-                   for run in PAT_WARNING_LIST.findall(low) for m in PAT_WARNING_NO.finditer(run))
+        for run in PAT_WARNING_LIST.finditer(low):
+            stated = run["after"] or run["before"]   # 書いていなければ年は問わない
+            for m in PAT_WARNING_NO.finditer(run["nums"]):
+                y = 2000 + int(m["y"]) if m["y"] else int(stated) if stated else year
+                if int(m["n"]) == n and y == year:
+                    return True
+        return False
     return any(n.lower() in low for n in item["must_name"])
 
 

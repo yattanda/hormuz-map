@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "checked": "2026-12-31",
+  "updated": "2027-01-01",
+  "checked": "2027-01-01",
   "comment": "地図の艦隊・港・海域の説明。日次更新で毎回見直す（daily-site-update スキル「地図の軍事レイヤー」）。checked は見直した日、updated は本文を変えた日。艦艇の位置と海域の範囲は公表されていないため座標は目安で、日次では id・type・emoji・座標・色を変えず、印の追加・削除もしない。",
   "fleets": [
     {
@@ -13,7 +13,8 @@
       "status": "対イラン海上封鎖を実施中・空母2隻体制",
       "detail": "米中央軍（CENTCOM）は4/13に対イラン海上封鎖を発動し、7/14に再発効させた。TWZ（12/21）は、空母ジョージ・H・W・ブッシュが展開を延長して（3度目）セオドア・ルーズベルトとともにアラビア海におり、揚陸艦マキン・アイランドの即応群もアラビア海にいると伝える。9/5にはIRGCが米空母へ弾道ミサイルを発射したとCENTCOMが発表した（被害なし）。艦艇の位置は公表されておらず、この印はおおよその展開海域を示す。",
       "source": "TWZ（12/21）・CENTCOM（9/5）",
-      "updated": "2026-12-22"
+      "updated": "2026-12-22",
+      "checked": "2027-01-01"
     }
   ],
   "ports": [
@@ -26,7 +27,8 @@
       "lng": 56.27,
       "status": "🔴 米軍の海上封鎖の対象",
       "detail": "イラン南部の主要な商業港で、IRGC海軍の拠点がある。イランの港に出入りする船を対象にした米軍の対イラン海上封鎖（4/13発動・7/14再発効）の対象。3/26にイスラエル軍の空爆でIRGC海軍司令官が死亡し（イスラエル国防相の発表）、5/25には付近でイラン船舶2隻を撃沈したとCENTCOMが発表。7/8夜にも米軍の空爆を受けた。",
-      "source": "Gulf News・AFP（3/26）・CENTCOM（5/25・7/8）"
+      "source": "Gulf News・AFP（3/26）・CENTCOM（5/25・7/8）",
+      "checked": "2027-01-01"
     },
     {
       "id": "bandar-imam",
@@ -37,7 +39,8 @@
       "lng": 49.08,
       "status": "🔴 米軍の海上封鎖の対象",
       "detail": "ペルシャ湾の奥にある、石油化学製品の主要な輸出港。イランの港に出入りする船を対象にした米軍の対イラン海上封鎖（4/13発動・7/14再発効）の対象。これとは別に、イランは4/13、国内向けの供給を優先するとして石油化学製品の輸出を当面止めるよう各社に指示したと伝えられた（イラン紙を引いた報道。イスラエル軍の攻撃による生産の乱れが理由とされた）。その後に再開されたかは確認できていない。",
-      "source": "CENTCOM（4/13・7/14）・Reuters（4/16・Baird Maritime 掲載）"
+      "source": "CENTCOM（4/13・7/14）・Reuters（4/16・Baird Maritime 掲載）",
+      "checked": "2027-01-01"
     },
     {
       "id": "bushehr",
@@ -48,7 +51,8 @@
       "lng": 50.84,
       "status": "🔴 米軍の海上封鎖の対象",
       "detail": "イラン南部の商業港。近くにブーシェフル原子力発電所がある。イランの港に出入りする船を対象にした米軍の対イラン海上封鎖（4/13発動・7/14再発効）の対象。7/8夜には、CENTCOMがブーシェフルを含む南部各地を空爆した。",
-      "source": "CENTCOM（4/13・7/14・7/8）"
+      "source": "CENTCOM（4/13・7/14・7/8）",
+      "checked": "2027-01-01"
     },
     {
       "id": "chabahar",
@@ -59,7 +63,8 @@
       "lng": 60.64,
       "status": "🟡 海峡の外・米軍の空爆あり",
       "detail": "オマーン湾に面し、ホルムズ海峡を通らずに外洋へ出られるイランの港。インドが開発を支援してきた。米軍は、対イラン海上封鎖を、国籍を問わずイランの港に出入りする全ての船に適用すると説明している（ケイン統合参謀本部議長・4/24）。7/8夜には、CENTCOMがチャーバハールを含む南部各地を空爆した。",
-      "source": "Reuters（4/24・Marine Insight 掲載）・CENTCOM（7/8）"
+      "source": "Reuters（4/24・Marine Insight 掲載）・CENTCOM（7/8）",
+      "checked": "2027-01-01"
     },
     {
       "id": "larak-island",
@@ -70,7 +75,8 @@
       "lng": 56.35,
       "status": "🔴 機雷・警戒海域",
       "detail": "ホルムズ海峡の内側にある島で、IRGC海軍の拠点と監視所がある。3月下旬には、イランが認めた船がケシュム島とララク島の間を通る航路へ誘導され、最大約200万ドルを支払った船があると伝えられた（Lloyd's List Intelligence の集計を引いた報道）。8/30、IRGCがこの島から機雷を積んだロケット弾の発射を準備していたとして、CENTCOMがロケットランチャー2基を攻撃した。通航料がいま徴収されているかは、公的な証拠がないとの見方もある（10/5）。",
-      "source": "The News（3/26）・Maritime Executive（5/5）・CENTCOM（8/30）・Al Jazeera（10/5）"
+      "source": "The News（3/26）・Maritime Executive（5/5）・CENTCOM（8/30）・Al Jazeera（10/5）",
+      "checked": "2027-01-01"
     }
   ],
   "blockadeZones": [
@@ -128,7 +134,8 @@
       ],
       "detail": "米中央軍（CENTCOM）が4/13に発動し、7/14に再発効させた対イラン海上封鎖の、おおよその実施海域（ホルムズ海峡〜オマーン湾）。国籍を問わず、イランの港に出入りする船が対象と説明されている（ケイン統合参謀本部議長・4/24）。境界は公表されておらず図は目安。CENTCOMは12/22、7月以降に175隻の針路を変えさせ、8隻を航行不能にしたと発表した。",
       "source": "Reuters（4/24・Marine Insight 掲載）・CENTCOM（12/22・DVIDS掲載）",
-      "updated": "2026-12-23"
+      "updated": "2026-12-23",
+      "checked": "2027-01-01"
     },
     {
       "id": "hormuz-surveillance-zone",
@@ -198,9 +205,10 @@
           56.5
         ]
       ],
-      "detail": "オマーン湾からアラビア海北部にかけての海域。12/30にはUKMTO公式が、フジャイラ東5海里で自動車運搬船が飛翔体を受けて火災になったと伝えた（警報281・攻撃主体は不明）。12/24にはソハール北22海里の錨泊タンカーの被弾を伝えた（警報268）。12/22には米軍機が貨物船Ken Gを航行不能にした（CENTCOM発表）。境界は公表されておらず、図は目安。",
-      "source": "UKMTO公式（12/31取得）・gCaptain（12/30）・CENTCOM（12/22）",
-      "updated": "2026-12-31"
+      "detail": "オマーン湾からアラビア海北部にかけての海域。インドの海運相は、12/31にフジャイラへ向かうタンカーAL FAYAが飛翔体を受けたと公表した（攻撃主体は不明）。12/30にはUKMTO公式がフジャイラ東5海里の自動車運搬船の火災を伝えた（警報281）。12/22には米軍機が貨物船Ken Gを航行不能にした（CENTCOM発表）。境界は公表されておらず、図は目安。",
+      "source": "Tribune（ANI配信・1/1）・UKMTO公式（1/1取得）・CENTCOM（12/22）",
+      "updated": "2027-01-01",
+      "checked": "2027-01-01"
     },
     {
       "id": "mine-warning-zone",
@@ -238,9 +246,10 @@
           56.8
         ]
       ],
-      "detail": "ララク島の周辺。イランが敷設したとされる機雷は位置不明で、米中央軍は主要航路は除去済みと述べた。IRGCとイラン軍は12月、機雷炎上を繰り返し主張し、12/30もイラン海軍が機雷接触などで24時間に6隻が炎上したと主張した（独立した確認なし）。米財務長官は12/24に主張は虚偽だと述べた。米中央軍は12/28、機雷敷設を狙った疑いのあるイランの無人艇を破壊したと発表した。図は警戒の目安で、機雷の位置ではない。",
-      "source": "BBC News（8/26）・Al Jazeera（10/17・10/22）・Fox News（10/29）・Gulf News（10/30・11/9）・AFP配信（Kashmir Reader 11/9）・Reuters配信（Jerusalem Post 11/8）・Arab News（11/10）・gCaptain（Reuters配信・11/13）・Arab News（AFP配信・11/14）・Gulf News（11/15）・Arab News（Reuters配信・11/15）・Arab News（11/16）・dpa（Yahoo 11/18）・Anadolu（11/20）・Al Jazeera（11/21）・The National（11/21）・Middle East Monitor（11/22）・Caspian Post・Operativ MM（11/23〜24）・Middle East Eye（11/24）・Arab News（11/26）・UKMTO公式（11/27取得）・AP配信（Asharq Al-Awsat 11/27）・IANS配信（National Herald 11/28）・Tasnim（11/29）・Anadolu（11/30）・Asharq Al-Awsat（11/29）・gCaptain（11/30）・Marine Log（11/30）・Arab News・Middle East Eye・UPI（12/1）・UKMTO公式（12/2取得）・Maritime Executive（12/4）・Apa.az（12/5〜6）・Arab News（12/6〜7）・Times of Israel（12/7）・Asharq Al-Awsat（Reuters配信・12/11）・Anadolu（12/12）・Times of Israel（Reuters配信・12/13）・CNBC（12/13）・UKMTO公式（12/14取得）・Marine Insight（12/14）・UKMTO公式（12/15取得）・Iran International（12/15）・Times of Israel（Reuters配信・12/16）・Korea Times（12/17）・Anadolu（12/18）・Al Jazeera（12/19）・Anadolu（12/21）・Anadolu（12/22取得・12/21の主張）・Anadolu（12/22）・Anadolu（12/23）・Iran International（12/23）・Maritime Executive（12/24）・Anadolu（12/25）・The Defense Post（12/25）・UKMTO公式（12/26取得）・Africanews（AP配信・12/26）・Al Jazeera（12/26）・UKMTO公式（12/27取得）・Anadolu（12/27）・Anadolu（12/28）・Asharq Al-Awsat（12/29）・Anadolu（12/29）・gCaptain（12/29）・Anadolu（12/30）",
-      "updated": "2026-12-31"
+      "detail": "ララク島の周辺。イランが敷設したとされる機雷は位置不明で、米中央軍は主要航路は除去済みと述べた。IRGCとイラン軍は12月、機雷炎上を繰り返し主張し、12/31も軍が2晩で13隻と主張した（独立した確認なし）。米財務長官は12/24に主張は虚偽だと述べた。米中央軍は12/28、機雷敷設を狙った疑いのあるイランの無人艇を破壊したと発表した。図は警戒の目安で、機雷の位置ではない。",
+      "source": "BBC News（8/26）・Arab News（12/31）・CENTCOM（12/28）・Anadolu（12/31）",
+      "updated": "2027-01-01",
+      "checked": "2027-01-01"
     }
   ]
 }

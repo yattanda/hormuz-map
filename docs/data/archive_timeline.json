@@ -5180,6 +5180,34 @@
           "sourceLabel": "Rigzone（Bloomberg配信・12/30）"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "dateLabel": "2027/01/01 08:30",
+      "blockadeDay": 308,
+      "summary": "【重大更新】前回分の裏取り：解消1件（米国の対イラン閣僚級会合の結果（トランプ氏が12/31、まだ決定していないと述べた・Anadolu））・継続37件（警報256〜257・260・265〜268・271〜273・276〜279の船名と攻撃主体（14件）、警報258〜259・261〜262・264・269〜270・274〜275・280〜281の攻撃主体（11件）、ほか12件）・打ち切り6件（警報249〜250の攻撃主体（2件）、警報251〜254の船名と攻撃主体（4件）。発生から14日・新しい資料なし）・インドの海運相はタンカーAL FAYAの被弾と3人の行方不明を公表した・トランプ氏は対イラン攻撃の再開は未決定と述べた・イラン外相は戦争を終える道はあるとしつつ攻撃に備えると述べた・イラン側はタンカーの機雷接触を主張した（独立した確認なし）・サウジ主導の連合軍はフーシ派が紅海南部に機雷を敷設したと発表した・原油の12/31終値はブレント3月物90.33ドル（+6.01ドル）・WTI2月物80.87ドル（+4.51ドル）・速報インシデントに7件を追加し、12/1以前の146件を退避した・危機308日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し",
+      "relatedNews": [
+        {
+          "title": "タンカーAL FAYAが被弾、3人が行方不明",
+          "url": "https://www.tribuneindia.com/news/world/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/",
+          "sourceLabel": "Tribune（ANI配信・1/1）"
+        },
+        {
+          "title": "トランプ氏、対イラン攻撃は「未決定」",
+          "url": "https://www.aa.com.tr/en/americas/trump-says-no-decision-yet-on-potential-resumption-of-iran-strikes/4177403",
+          "sourceLabel": "Anadolu（12/31）"
+        },
+        {
+          "title": "原油急騰——ブレント3月物90.33ドル",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "sourceLabel": "CNBC（12/31）"
+        },
+        {
+          "title": "連合軍「フーシ派が紅海南部に機雷」",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-accuses-houthis-of-planting-naval-mines-in-southern-red-sea-3018425",
+          "sourceLabel": "Arab News（12/31）"
+        }
+      ]
     }
   ]
 }

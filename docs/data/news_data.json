@@ -1,49 +1,75 @@
 {
-  "updated": "2026年12月31日 07:19 日本時間JST",
+  "updated": "2027年01月01日 08:30 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-carrier-1231",
-      "title": "海峡とフジャイラ沖で被弾、自動車運搬船が火災",
-      "body": "フジャイラ東5海里の自動車運搬船が飛翔体を受け火災になったと、UKMTOが伝えた。海峡内のタンカーの被弾も伝えた。",
-      "sourceLabel": "gCaptain（12/30）",
-      "date": "2026年12月30日（現地）",
+      "id": "latest-alfaya-0101",
+      "title": "タンカーAL FAYAが被弾、3人が行方不明",
+      "body": "インドの海運相は、海峡へ向かうタンカーが12/31に飛翔体を受け、インド人2人を含む3人が行方不明になったと公表した。",
+      "sourceLabel": "Tribune（ANI配信・1/1）",
+      "date": "2026年12月31日（現地）",
       "label": "海上",
-      "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
+      "url": "https://www.tribuneindia.com/news/world/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/",
       "isLatest": true
     },
     {
-      "id": "latest-mine-1231",
-      "title": "イラン側がタンカー6隻の炎上を主張",
-      "body": "イラン海軍は24時間で6隻が炎上したと述べた。独立した確認はない。",
-      "sourceLabel": "Anadolu（12/30）",
-      "date": "2026年12月30日（現地）",
-      "label": "海上",
-      "url": "https://www.aa.com.tr/en/middle-east/another-non-compliant-oil-tanker-catches-fire-in-strait-of-hormuz-iranian-navy/4176265",
-      "isLatest": false
-    },
-    {
-      "id": "latest-cabinet-1231",
-      "title": "米政府がイラン対応を閣僚級で協議と伝わる",
-      "body": "攻撃再開を検討中とされ、決定は伝えられていない。",
-      "sourceLabel": "investingLive（12/30）",
-      "date": "2026年12月30日（現地）",
+      "id": "latest-trump-0101",
+      "title": "トランプ氏、対イラン攻撃は「未決定」",
+      "body": "前日の会合では案を絞らなかったと伝わる。",
+      "sourceLabel": "Anadolu（12/31）",
+      "date": "2026年12月31日（現地）",
       "label": "軍事",
-      "url": "https://investinglive.com/commodities/trump-weighs-resuming-major-iran-strikes-in-days-as-security-team-meets/",
+      "url": "https://www.aa.com.tr/en/americas/trump-says-no-decision-yet-on-potential-resumption-of-iran-strikes/4177403",
       "isLatest": false
     },
     {
-      "id": "latest-oil-1231",
-      "title": "原油は下落——ブレント2月物87.03ドル",
-      "body": "12/30の終値。米原油在庫の増加が下げ要因と伝わる。",
-      "sourceLabel": "Rigzone（Bloomberg配信・12/30）",
-      "date": "2026年12月30日（現地）",
+      "id": "latest-oil-0101",
+      "title": "原油急騰——ブレント3月物90.33ドル",
+      "body": "12/31の終値。米の攻撃再開観測が材料と伝わる。",
+      "sourceLabel": "CNBC（12/31）",
+      "date": "2026年12月31日（現地）",
       "label": "原油・市場",
-      "url": "https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "isLatest": false
+    },
+    {
+      "id": "latest-redmine-0101",
+      "title": "連合軍「フーシ派が紅海南部に機雷」",
+      "body": "26個を除去したと発表した。独立した確認はない。",
+      "sourceLabel": "Arab News（12/31）",
+      "date": "2026年12月31日（現地）",
+      "label": "海上",
+      "url": "https://www.arabnews.com/saudi-arabia/coalition-accuses-houthis-of-planting-naval-mines-in-southern-red-sea-3018425",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-irintl-0101",
+      "titleJa": "【Iran International】アラグチ外相、米国が真剣なら戦争終結の道はある",
+      "titleEn": "Araghchi says US is not serious about negotiations",
+      "title": "【Iran International】アラグチ外相、米国が真剣なら戦争終結の道はある",
+      "country": "英国",
+      "media": "Iran International",
+      "source": "Iran International",
+      "date": "2026年12月31日（現地）",
+      "summary": "攻撃には備えていると述べたと伝える。",
+      "url": "https://www.iranintl.com/en/202612314029",
+      "isLatest": true
+    },
+    {
+      "id": "osint-aa-irgc-0101",
+      "titleJa": "【Anadolu】IRGC、タンカー4隻が炎上と主張",
+      "titleEn": "Iran’s Revolutionary Guards say 4 tankers caught fire in Strait of Hormuz",
+      "title": "【Anadolu】IRGC、タンカー4隻が炎上と主張",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2026年12月31日（現地）",
+      "summary": "独立した確認はないと伝える。",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guards-say-4-tankers-caught-fire-in-strait-of-hormuz/4177350",
+      "isLatest": false
+    },
     {
       "id": "osint-aa-mine-1230",
       "titleJa": "【Anadolu】イラン海軍、タンカー炎上は24時間で6隻と主張",
@@ -55,7 +81,7 @@
       "date": "2026年12月30日（現地）",
       "summary": "イラン側の発表を伝える。独立した確認はない。",
       "url": "https://www.aa.com.tr/en/middle-east/another-non-compliant-oil-tanker-catches-fire-in-strait-of-hormuz-iranian-navy/4176265",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-aj-ports-1230",
@@ -3390,6 +3416,47 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2027年1月1日 08:30更新分まで",
+      "items": [
+        {
+          "id": "latest-carrier-1231",
+          "title": "海峡とフジャイラ沖で被弾、自動車運搬船が火災",
+          "body": "フジャイラ東5海里の自動車運搬船が飛翔体を受け火災になったと、UKMTOが伝えた。海峡内のタンカーの被弾も伝えた。",
+          "sourceLabel": "gCaptain（12/30）",
+          "date": "2026年12月30日（現地）",
+          "label": "海上",
+          "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/"
+        },
+        {
+          "id": "latest-mine-1231",
+          "title": "イラン側がタンカー6隻の炎上を主張",
+          "body": "イラン海軍は24時間で6隻が炎上したと述べた。独立した確認はない。",
+          "sourceLabel": "Anadolu（12/30）",
+          "date": "2026年12月30日（現地）",
+          "label": "海上",
+          "url": "https://www.aa.com.tr/en/middle-east/another-non-compliant-oil-tanker-catches-fire-in-strait-of-hormuz-iranian-navy/4176265"
+        },
+        {
+          "id": "latest-cabinet-1231",
+          "title": "米政府がイラン対応を閣僚級で協議と伝わる",
+          "body": "攻撃再開を検討中とされ、決定は伝えられていない。",
+          "sourceLabel": "investingLive（12/30）",
+          "date": "2026年12月30日（現地）",
+          "label": "軍事",
+          "url": "https://investinglive.com/commodities/trump-weighs-resuming-major-iran-strikes-in-days-as-security-team-meets/"
+        },
+        {
+          "id": "latest-oil-1231",
+          "title": "原油は下落——ブレント2月物87.03ドル",
+          "body": "12/30の終値。米原油在庫の増加が下げ要因と伝わる。",
+          "sourceLabel": "Rigzone（Bloomberg配信・12/30）",
+          "date": "2026年12月30日（現地）",
+          "label": "原油・市場",
+          "url": "https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/"
+        }
+      ]
+    },
     {
       "batchLabel": "2026年12月31日 07:19 JST 更新で移動",
       "items": [

@@ -5208,6 +5208,34 @@
           "sourceLabel": "Arab News（12/31）"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "dateLabel": "2027/01/02 07:07",
+      "blockadeDay": 309,
+      "summary": "【重大更新】前回分の裏取り：継続38件（警報256〜257・260・265〜268・271〜273・276〜279の船名と攻撃主体（14件）、警報258〜259・261〜262・264・269〜270・274〜275・280〜281の攻撃主体（11件）、AL FAYAの行方不明3人の安否、Bu Samraの被弾の時刻と位置、直接協議の提案の米政府の説明、タイズの市場の攻撃主体と死者数、オマーン沖の不明者の安否、バスラの輸出の再開と量、バスラ沖3隻の攻撃主体、ほか6件）・米紙はトランプ氏が対イラン攻撃の再開を承認する見込みと報じた（時期は不明、ホワイトハウスは未確認）・英国はイランから大使館職員を一時退避させた・UKMTO公式は警報2（2027年）で海峡内のタンカー被弾、警報283と1でソハール沖のタンカー被害を伝えた・イランはサウジなど5カ国の外相を招く会合を発表した・イラン側はタンカーの機雷接触を主張した（独立した確認なし）・米中央軍は2026年に323隻の針路を変えたと公表した・イエメンではタイズのモスク砲撃と空爆をめぐり双方の主張が食い違う・原油は元日で休場（直近は12/31終値）・速報インシデントに9件を追加・危機309日目・ニュース更新・現地メディア視点を更新・地図の軍事レイヤーを見直し",
+      "relatedNews": [
+        {
+          "title": "米紙「トランプ氏が攻撃再開を承認へ」",
+          "url": "https://www.aa.com.tr/en/americas/trump-expected-to-authorize-renewed-airstrikes-on-iran-report/4178357",
+          "sourceLabel": "Anadolu（1/2）"
+        },
+        {
+          "title": "ソハール沖でタンカー2件の被害報告",
+          "url": "https://www.arabnews.com/middle-east/two-tanker-incidents-reported-off-omans-sohar-ukmto-says-3018516",
+          "sourceLabel": "Arab News（1/1）"
+        },
+        {
+          "title": "イラン、5カ国外相を招く会合を発表",
+          "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+          "sourceLabel": "Al Jazeera（1/1）"
+        },
+        {
+          "title": "英国、イランから大使館職員を一時退避",
+          "url": "https://www.arabnews.com/world/uk-pulls-diplomatic-staff-from-iran-on-security-grounds-3018519",
+          "sourceLabel": "Arab News（AFP配信・1/1）"
+        }
+      ]
     }
   ]
 }

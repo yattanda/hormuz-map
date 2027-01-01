@@ -1,49 +1,88 @@
 {
-  "updated": "2027年01月01日 08:30 日本時間JST",
+  "updated": "2027年01月02日 07:07 日本時間JST",
   "staleNotice": "",
   "latest": [
     {
-      "id": "latest-alfaya-0101",
-      "title": "タンカーAL FAYAが被弾、3人が行方不明",
-      "body": "インドの海運相は、海峡へ向かうタンカーが12/31に飛翔体を受け、インド人2人を含む3人が行方不明になったと公表した。",
-      "sourceLabel": "Tribune（ANI配信・1/1）",
-      "date": "2026年12月31日（現地）",
-      "label": "海上",
-      "url": "https://www.tribuneindia.com/news/world/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/",
+      "id": "latest-strike-0102",
+      "title": "米紙「トランプ氏が攻撃再開を承認へ」",
+      "body": "ニューヨーク・ポスト紙の報道で、時期は不明。ホワイトハウスは確認していない。",
+      "sourceLabel": "Anadolu（1/2）",
+      "date": "2027年1月1日（現地）",
+      "label": "軍事",
+      "url": "https://www.aa.com.tr/en/americas/trump-expected-to-authorize-renewed-airstrikes-on-iran-report/4178357",
       "isLatest": true
     },
     {
-      "id": "latest-trump-0101",
-      "title": "トランプ氏、対イラン攻撃は「未決定」",
-      "body": "前日の会合では案を絞らなかったと伝わる。",
-      "sourceLabel": "Anadolu（12/31）",
-      "date": "2026年12月31日（現地）",
-      "label": "軍事",
-      "url": "https://www.aa.com.tr/en/americas/trump-says-no-decision-yet-on-potential-resumption-of-iran-strikes/4177403",
-      "isLatest": false
-    },
-    {
-      "id": "latest-oil-0101",
-      "title": "原油急騰——ブレント3月物90.33ドル",
-      "body": "12/31の終値。米の攻撃再開観測が材料と伝わる。",
-      "sourceLabel": "CNBC（12/31）",
-      "date": "2026年12月31日（現地）",
-      "label": "原油・市場",
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "isLatest": false
-    },
-    {
-      "id": "latest-redmine-0101",
-      "title": "連合軍「フーシ派が紅海南部に機雷」",
-      "body": "26個を除去したと発表した。独立した確認はない。",
-      "sourceLabel": "Arab News（12/31）",
-      "date": "2026年12月31日（現地）",
+      "id": "latest-sohar-0102",
+      "title": "ソハール沖でタンカー2件の被害報告",
+      "body": "UKMTOは1件で爆発、1件で近くの海面への着弾を伝えた。死傷者の報告は無い。",
+      "sourceLabel": "Arab News（1/1）",
+      "date": "2027年1月1日（現地）",
       "label": "海上",
-      "url": "https://www.arabnews.com/saudi-arabia/coalition-accuses-houthis-of-planting-naval-mines-in-southern-red-sea-3018425",
+      "url": "https://www.arabnews.com/middle-east/two-tanker-incidents-reported-off-omans-sohar-ukmto-says-3018516",
+      "isLatest": false
+    },
+    {
+      "id": "latest-iranfm-0102",
+      "title": "イラン、5カ国外相を招く会合を発表",
+      "body": "サウジ、エジプト、トルコ、カタール、パキスタンを招き、テヘランで開くと発表した。",
+      "sourceLabel": "Al Jazeera（1/1）",
+      "date": "2027年1月1日（現地）",
+      "label": "外交",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+      "isLatest": false
+    },
+    {
+      "id": "latest-ukstaff-0102",
+      "title": "英国、イランから大使館職員を一時退避",
+      "body": "安全保障上の状況を理由に挙げた。大使館は遠隔で業務を続ける。",
+      "sourceLabel": "Arab News（AFP配信・1/1）",
+      "date": "2027年1月1日（現地）",
+      "label": "その他",
+      "url": "https://www.arabnews.com/world/uk-pulls-diplomatic-staff-from-iran-on-security-grounds-3018519",
       "isLatest": false
     }
   ],
   "osint": [
+    {
+      "id": "osint-irintl-0102",
+      "titleJa": "【Iran International】英国がテヘランの大使館職員を退避",
+      "titleEn": "UK pulls Tehran embassy staff as Trump weighs renewed strikes",
+      "title": "【Iran International】英国がテヘランの大使館職員を退避",
+      "country": "英国",
+      "media": "Iran International",
+      "source": "Iran International",
+      "date": "2027年1月1日（現地）",
+      "summary": "トランプ氏の「差し迫ったものはない」との発言とイラン側の警告も伝える。",
+      "url": "https://www.iranintl.com/en/202701018553",
+      "isLatest": true
+    },
+    {
+      "id": "osint-aj-talks-0102",
+      "titleJa": "【Al Jazeera】イランが5カ国の外相を招く会合を発表",
+      "titleEn": "Iran to host meeting with five regional countries: Why it matters",
+      "title": "【Al Jazeera】イランが5カ国の外相を招く会合を発表",
+      "country": "カタール",
+      "media": "Al Jazeera",
+      "source": "Al Jazeera",
+      "date": "2027年1月1日（現地）",
+      "summary": "テヘランで地域の安全保障を話し合うと伝える。",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+      "isLatest": false
+    },
+    {
+      "id": "osint-aa-cc-0102",
+      "titleJa": "【Anadolu】米中央軍、2026年に323隻の針路変更と公表",
+      "titleEn": "US says it redirected 323 vessels, disabled 17 others under naval blockade of Iran in 2026",
+      "title": "【Anadolu】米中央軍、2026年に323隻の針路変更と公表",
+      "country": "トルコ",
+      "media": "Anadolu",
+      "source": "Anadolu",
+      "date": "2027年1月1日（現地）",
+      "summary": "17隻を航行不能にしたとの発表を伝える。",
+      "url": "https://www.aa.com.tr/en/americas/us-says-it-redirected-323-vessels-disabled-17-others-under-naval-blockade-of-iran-in-2026/4178227",
+      "isLatest": false
+    },
     {
       "id": "osint-irintl-0101",
       "titleJa": "【Iran International】アラグチ外相、米国が真剣なら戦争終結の道はある",
@@ -55,7 +94,7 @@
       "date": "2026年12月31日（現地）",
       "summary": "攻撃には備えていると述べたと伝える。",
       "url": "https://www.iranintl.com/en/202612314029",
-      "isLatest": true
+      "isLatest": false
     },
     {
       "id": "osint-aa-irgc-0101",
@@ -3416,6 +3455,51 @@
     }
   ],
   "archive": [
+    {
+      "batchLabel": "2027年1月2日 07:07更新分まで",
+      "items": [
+        {
+          "id": "latest-alfaya-0101",
+          "title": "タンカーAL FAYAが被弾、3人が行方不明",
+          "body": "インドの海運相は、海峡へ向かうタンカーが12/31に飛翔体を受け、インド人2人を含む3人が行方不明になったと公表した。",
+          "sourceLabel": "Tribune（ANI配信・1/1）",
+          "date": "2026年12月31日（現地）",
+          "label": "海上",
+          "url": "https://www.tribuneindia.com/news/world/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/",
+          "isLatest": false
+        },
+        {
+          "id": "latest-trump-0101",
+          "title": "トランプ氏、対イラン攻撃は「未決定」",
+          "body": "前日の会合では案を絞らなかったと伝わる。",
+          "sourceLabel": "Anadolu（12/31）",
+          "date": "2026年12月31日（現地）",
+          "label": "軍事",
+          "url": "https://www.aa.com.tr/en/americas/trump-says-no-decision-yet-on-potential-resumption-of-iran-strikes/4177403",
+          "isLatest": false
+        },
+        {
+          "id": "latest-oil-0101",
+          "title": "原油急騰——ブレント3月物90.33ドル",
+          "body": "12/31の終値。米の攻撃再開観測が材料と伝わる。",
+          "sourceLabel": "CNBC（12/31）",
+          "date": "2026年12月31日（現地）",
+          "label": "原油・市場",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "isLatest": false
+        },
+        {
+          "id": "latest-redmine-0101",
+          "title": "連合軍「フーシ派が紅海南部に機雷」",
+          "body": "26個を除去したと発表した。独立した確認はない。",
+          "sourceLabel": "Arab News（12/31）",
+          "date": "2026年12月31日（現地）",
+          "label": "海上",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-accuses-houthis-of-planting-naval-mines-in-southern-red-sea-3018425",
+          "isLatest": false
+        }
+      ]
+    },
     {
       "batchLabel": "2027年1月1日 08:30更新分まで",
       "items": [
